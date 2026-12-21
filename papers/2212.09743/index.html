@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top Down Approach to Topological Duality Defects | Max Hübner</title>
+<meta name="description" content="How the endpoints of seven-brane cuts implement duality walls, why global form changes invertibility and when a local quiver operator acquires a line.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2212.09743/">
+<meta name="citation_title" content="Top Down Approach to Topological Duality Defects">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Ethan Torres">
+<meta name="citation_author" content="Xingyang Yu">
+<meta name="citation_author" content="Hao Y. Zhang">
+<meta name="citation_publication_date" content="2023/08/22">
+<meta name="citation_arxiv_id" content="2212.09743">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2212.09743">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/PhysRevD.108.046015">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="108">
+<meta name="citation_issue" content="4">
+<meta name="citation_firstpage" content="046015">
+<meta name="citation_online_date" content="2023/08/22">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2212.09743/#article", "@type": "ScholarlyArticle", "abstract": "Topological duality defects arise as codimension one generalized symmetry operators in quantum field theories (QFTs) with a duality symmetry. Recent investigations have shown that in the case of 4D $\\mathcal{N} = 4$ Super Yang-Mills (SYM) theory, an appropriate choice of (complexified) gauge coupling and global form of the gauge group can lead to a rather rich fusion algebra for the associated defects, leading to examples of non-invertible symmetries. In this work we present a top down construction of these duality defects which generalizes to QFTs with lower supersymmetry, where other 0-form symmetries are often present. We realize the QFTs of interest via D3-branes probing $X$ a Calabi-Yau threefold cone with an isolated singularity at the tip of the cone. The IIB duality group descends to dualities of the 4D worldvolume theory. Non-trivial codimension one topological interfaces arise from configurations of 7-branes \"at infinity\" which implement a suitable $SL(2, \\mathbb{Z})$ transformation when they are crossed. Reduction on the boundary topology $\\partial X$ results in a 5D symmetry TFT. Different realizations of duality defects, such as the gauging of 1-form symmetries with certain mixed anomalies and half-space gauging constructions, simply amount to distinct choices of where to place the branch cuts in the 5D bulk.", "author": [{"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Ethan Torres"}, {"@type": "Person", "name": "Xingyang Yu"}, {"@type": "Person", "name": "Hao Y. Zhang"}], "datePublished": "2023-08-22", "description": "How the endpoints of seven-brane cuts implement duality walls, why global form changes invertibility and when a local quiver operator acquires a line.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2212.09743v4", "encodingFormat": "application/pdf"}, "headline": "Top Down Approach to Topological Duality Defects", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2212.09743"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/PhysRevD.108.046015"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2023", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "108"}, "issueNumber": "4"}, "name": "Top Down Approach to Topological Duality Defects", "pagination": "046015", "sameAs": ["https://arxiv.org/abs/2212.09743", "https://inspirehep.net/literature/2616093", "https://doi.org/10.1103/PhysRevD.108.046015"], "url": "https://www.max-hubner.com/papers/2212.09743/", "version": "arXiv:2212.09743v4"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#wrapped-wall"><span aria-hidden="true">01</span>Seven-branes</a>
+<a href="#polarization"><span aria-hidden="true">02</span>Global form</a>
+<a href="#cut-endpoints"><span aria-hidden="true">03</span>Branch cut endpoints</a>
+<a href="#attached-surface"><span aria-hidden="true">04</span>Attached surfaces</a>
+<a href="#wall-lines"><span aria-hidden="true">05</span>Intrinsic lines</a>
+<a href="#global-form"><span aria-hidden="true">06</span>Invertibility</a>
+<a href="#quiver-torsion"><span aria-hidden="true">07</span>Quiver charges</a>
+<a href="#further-tests"><span aria-hidden="true">08</span>Higher rank</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/branes/index.html#group-2212.09743">Symmetry operators from branes</a></nav>
+<article>
+<header>
+<h1>Top Down Approach to Topological Duality Defects</h1>
+<p class="authors">Jonathan J. Heckman, Max Hübner, Ethan Torres, Xingyang Yu, Hao Y. Zhang</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>108</strong> (4), 046015 (2023)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2212.09743">arXiv:2212.09743</a>
+<a href="https://arxiv.org/pdf/2212.09743v4">PDF · v4</a>
+<a href="https://inspirehep.net/literature/2616093">INSPIRE</a>
+<a href="https://doi.org/10.1103/PhysRevD.108.046015">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">At the self-dual coupling of four-dimensional supersymmetric Yang–Mills theory with gauge algebra su(2), the same type of seven-brane can give an invertible wall for the dyonic SO(3) theory and a non-invertible wall for SU(2). Jonathan J. Heckman, Max Hübner, Ethan Torres, Xingyang Yu and Hao Y. Zhang explain the difference by tracking which two-form field couples to the wall and whether it is held fixed or summed over. We propose a common string construction for duality defects obtained by half-space gauging and by gauging in the presence of a mixed anomaly. The endpoint of a seven-brane branch cut distinguishes the two constructions. In quiver theories a local operator crossing the wall can even acquire an attached line.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#wrapped-wall">How does a seven-brane implement a four-dimensional duality?</a></li><li><a href="#polarization">What fixes the global form seen on either side of the wall?</a></li><li><a href="#cut-endpoints">How are half-space gauging and mixed anomaly constructions related?</a></li><li><a href="#attached-surface">When does a line crossing the defect acquire a surface?</a></li><li><a href="#wall-lines">Which lines belong to the wall, and what does inflow fix?</a></li><li><a href="#global-form">How can changing the global form change invertibility?</a></li><li><a href="#quiver-torsion">Why can a local quiver operator acquire a line?</a></li><li><a href="#further-tests">Higher rank and further tests</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2212.09743v4">arXiv:2212.09743v4</a> · <time datetime="2024-05-16">16 May 2024</time></p>
+<p>Topological duality defects arise as codimension one generalized symmetry operators in quantum field theories (QFTs) with a duality symmetry. Recent investigations have shown that in the case of 4D $\mathcal{N} = 4$ Super Yang-Mills (SYM) theory, an appropriate choice of (complexified) gauge coupling and global form of the gauge group can lead to a rather rich fusion algebra for the associated defects, leading to examples of non-invertible symmetries. In this work we present a top down construction of these duality defects which generalizes to QFTs with lower supersymmetry, where other 0-form symmetries are often present. We realize the QFTs of interest via D3-branes probing $X$ a Calabi-Yau threefold cone with an isolated singularity at the tip of the cone. The IIB duality group descends to dualities of the 4D worldvolume theory. Non-trivial codimension one topological interfaces arise from configurations of 7-branes &#34;at infinity&#34; which implement a suitable $SL(2, \mathbb{Z})$ transformation when they are crossed. Reduction on the boundary topology $\partial X$ results in a 5D symmetry TFT. Different realizations of duality defects, such as the gauging of 1-form symmetries with certain mixed anomalies and half-space gauging constructions, simply amount to distinct choices of where to place the branch cuts in the 5D bulk.</p>
+</section>
+<section aria-labelledby="wrapped-wall">
+<h2 id="wrapped-wall"><a href="#wrapped-wall"><span class="num" aria-hidden="true">01</span>How does a seven-brane implement a four-dimensional duality?</a></h2>
+<p>Put \(N\) D3-branes at the tip of a Calabi–Yau threefold cone \(X\). The radial direction separates the four-dimensional quantum field theory at the tip from a five-dimensional link \(Y=\partial X\) at infinity. A seven-brane has eight worldvolume dimensions. Wrapping it on the entire link leaves a three-manifold \(M_3\) in spacetime, precisely the support of a wall. The two directions transverse to this brane are the radial direction and the coordinate normal to the wall.</p>
+<p>Transport around the seven-brane acts by an \(SL(2,\mathbb Z)\) matrix \(\rho\). In the conventions of equation (1.1) the type IIB axio-dilaton and the two-form potentials transform as</p>
+<p>\[
+\rho=\begin{pmatrix}a&amp;b\\ c&amp;d\end{pmatrix},\qquad
+\tau\longmapsto\frac{a\tau+b}{c\tau+d},\qquad
+\binom{C_2}{B_2}\longmapsto\rho\binom{C_2}{B_2}.
+\]</p>
+<p>For suitable seven-branes this operation fixes a particular coupling while exchanging electric and magnetic variables. For example, the map \(\tau\mapsto-1/\tau\) fixes \(i\). A wall implementing it can act within a theory at that value, provided the full data on its two sides can be identified by duality. This last qualification matters because a transformation fixing the coupling can still change the spectrum of lines.</p>
+<p>The proposal extends the prescription of <a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a>. At infinity the volume wrapped by the seven-brane and its distance from the local theory both diverge. Its local dynamics decouple, while the monodromy survives. After reduction on \(Y\) the resulting object has codimension two in a five-dimensional topological theory. It is here that one can follow the monodromy all the way to either boundary. This argument uses neither a large number of D3-branes nor a gravitational dual of the field theory.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=4">§§1–2.1, equations (1.1), (2.1) and Table 1, pp. 3–10</a></p>
+</section>
+<section aria-labelledby="polarization">
+<h2 id="polarization"><a href="#polarization"><span class="num" aria-hidden="true">02</span>What fixes the global form seen on either side of the wall?</a></h2>
+<p>A radial fundamental string ends on the D3 stack along a Wilson line. A radial D-string similarly gives an ’t Hooft line. A line is genuine if it can be inserted without specifying an attached surface. Deciding this requires knowing which strings can end at infinity. For the D3 theories the answer depends on the boundary conditions for the two-form potentials.</p>
+<p>The D3 stack supplies \(N\) units of five-form flux through \(Y\). Reducing the type IIB Chern–Simons coupling in this background yields a universal term in the five-dimensional symmetry topological field theory, or SymTFT. With \(\mathcal B^i=(C_2,B_2)\) and \(\epsilon_{21}=1\), equation (2.3) reads</p>
+<p>\[
+S_0=\frac{N}{4\pi}\int_{M_4\times\mathbb R_{\geq 0}}
+\epsilon_{ij}\mathcal B^i\cup d\mathcal B^j .
+\]</p>
+<p>The compact fields have holonomies in the \(N\)th roots of unity. They are conjugate variables. A polarization specifies a mutually local set of charges and fixes the corresponding combination of fields at infinity. For \(X=\mathbb C^3\), fixing \(B_2\) and allowing \(C_2\) to fluctuate gives the electric \(SU(N)\) theory. Interchanging these boundary conditions gives a magnetic \(PSU(N)\) theory. A discrete counterterm for the fixed background supplies further data.</p>
+<p>This explains why even a round five-sphere with no torsion homology supports a finite electric and magnetic charge system. The integer here comes from the five-form flux. Appendix A gives another description in which surface defects of a six-dimensional theory wrap the two independent cycles of a torus. Either description gives the electric and magnetic charge group \(\mathbb Z_N\times\mathbb Z_N\) before the <a href="../../research/symtft/index.html#boundary-data">choice of boundary data</a>.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=7">§2, equations (2.2)–(2.14), pp. 6–9, and Appendix A.1, pp. 41–43</a></p>
+</section>
+<section aria-labelledby="cut-endpoints">
+<h2 id="cut-endpoints"><a href="#cut-endpoints"><span class="num" aria-hidden="true">03</span>How are half-space gauging and mixed anomaly constructions related?</a></h2>
+<p>The seven-brane produces a flat duality connection away from its locus. Choose a gauge in which the jump of the fields is concentrated on a branch cut. We can deform the cut with its endpoints held fixed. Changing the boundary on which it terminates changes which degrees of freedom absorb the duality transformation.</p>
+<p>First let the cut run along the asymptotic boundary on one side of the wall. A string ending there crosses the cut as it approaches the D3 stack. The allowed charges on that side are transformed by \(\rho\) modulo \(N\). If the two resulting polarizations are related by gauging a one-form symmetry, this realizes the half-space construction of <a href="https://arxiv.org/abs/2111.01139">Choi, Córdova, Hsin, Lam and Shao</a>. The change of basis is a discrete Fourier transform. Some cuts instead preserve the polarization and add a counterterm. For instance, a D7 cut on a half-space \(H\) contributes</p>
+<p>\[
+\exp\!\left(\frac{2\pi i}{N}\int_H\frac{\mathcal P(B_2)}{2}\right)
+\]</p>
+<p>in the discrete normalization, with \(\mathcal P\) the Pontryagin square. For fixed \(B_2\) this multiplies the partition function by a phase.</p>
+<p>The same formula acquires a different meaning when the polarization fixes a magnetic variable. We must then change basis to evaluate the electric counterterm and transform back. The intermediate sum over electric backgrounds can change the polarization. This is the reason a particular seven-brane cannot be identified universally with a gauging operation independently of the boundary on which it acts.</p>
+<p>Now let the cut end on the D3 stack. The two half-spaces have identical asymptotic polarizations. At a fixed coupling the endpoint can implement duality on local operators. A mixed anomaly with a one-form symmetry can flow along the cut to a three-dimensional theory on the seven-brane. Bringing the endpoints together and gauging the appropriate one-form symmetry realizes the mechanism of <a href="https://arxiv.org/abs/2111.01141">Kaidi, Ohmori and Zheng</a>.</p>
+<p>A third possibility ends the cut on the topological boundary, where it acts on symmetry operators. A factorization of the monodromy allows different endpoints for different factors. In comparing these <a href="../../research/branes/index.html#duality-cuts">seven-brane constructions</a>, one must specify the endpoints in addition to the total transformation.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=11">§2.1, Figures 3–8 and equations (2.15)–(2.21), pp. 10–17</a></p>
+</section>
+<section aria-labelledby="attached-surface">
+<h2 id="attached-surface"><a href="#attached-surface"><span class="num" aria-hidden="true">04</span>When does a line crossing the defect acquire a surface?</a></h2>
+<p>Take a string with row charge \(Q=[q,p]\), so that it couples to \(qC_2+pB_2\). The order of the entries is important. In the orientation of Figure 9, the asymptotic boundary admits \(Q\), and the line approaching the wall from the left has charge \(Q\rho\) at the D3 stack. Move it across while keeping track of the allowed asymptotic endpoint. The transported and original charges differ by</p>
+<p>\[
+\Delta Q=Q(\rho-I)\pmod N.
+\]</p>
+<p>The difference is carried by a string segment ending on the seven-brane. Its remaining support at infinity gives a topological surface in spacetime. The junction conserves the string charges. This explains how a genuine line on one side can continue as a line needing an attached surface on the other.</p>
+<p>For a type \(III^*\) brane the matrix in Table 1 sends \([0,1]\) to \([1,0]\). With two D3-branes the difference \([1,-1]\) reduces to \([1,1]\). Thus a purely electric asymptotic string contributes a dyonic surface in this crossing. The dyonic row itself is fixed modulo two, and its crossing produces no extra surface charge. This calculation tests the charge created at the junction. Whether a given row is admitted as a genuine line still depends on the chosen polarization.</p>
+<p>One can see the same rule by splitting a surface of the five-dimensional theory across the cut. The transformed part factors into the original insertion and a surface of charge \(\Delta Q\) supported on that part alone. Equation (2.23) assumes vanishing self-linking. For more general surfaces the ordering of electric and magnetic operators can supply a phase because the two bulk fields are conjugate.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=15">§2.1, Figures 9–10, equations (2.22)–(2.23) and footnote 12, pp. 14–18</a></p>
+</section>
+<section aria-labelledby="wall-lines">
+<h2 id="wall-lines"><a href="#wall-lines"><span class="num" aria-hidden="true">05</span>Which lines belong to the wall, and what does inflow fix?</a></h2>
+<p>Bring two lines of opposite asymptotic charges to the wall from opposite sides. Their charges at the D3 stack can differ by \(Q(I-\rho)\). The resulting open string may look like an intrinsic line of the three-dimensional wall theory, yet the construction allows it to move off the wall. Quotienting by these charges leaves the coinvariants of monodromy.</p>
+<p>There is a geometric way to compute this quotient. Fiber the duality torus over a circle around the seven-brane. Transporting a fiber cycle once identifies it with its monodromy image. In the first homology of this torus bundle the base contributes a free generator and the fiber contributes \(\operatorname{coker}(\rho-I)\). Suppose the torsion group is cyclic of order \(k\). The D3 flux imposes a second screening relation, so the surviving cyclic group has order</p>
+<p>\[
+K=\gcd(k,N).
+\]</p>
+<p>Here \(k\) counts torsion classes before D3 screening. For type \(III^*\) it is two, although the monodromy has order four. A coupling of a line to the ambient two-forms must be independent of its charge representative. Shifting that representative by \(Q(\rho-I)\) shows why the relevant field belongs to \(\ker(\rho-I)\) modulo \(K\).</p>
+<p>For example, the relations for a type \(III^*\) brane equate the two basis cycles up to a sign and set twice the remaining generator to zero. The determinant of \(\rho-I\) is two. On adding an odd number of D3-branes, the same class must be killed by two coprime integers, so it disappears. With an even number of D3-branes its order stays two.</p>
+<p>Refined self-linking supplies further information. Before screening the generating line has spin \(m/(2k)\) modulo one. If \(mK\) is even and \(\gcd(m,K)=1\), the result of <a href="https://arxiv.org/abs/1812.04716">Hsin, Lam and Seiberg</a> gives the factorization</p>
+<p>\[
+T[B]=\mathcal A^{K,m}[B]\otimes T',\qquad h(a^s)=\frac{ms^2}{2K}\pmod 1.
+\]</p>
+<p>The powers of \(a\) are the symmetry lines of the minimal Abelian factor. Lines of \(T'\) are neutral under this one-form symmetry. Anomaly inflow constrains the charged factor and leaves room for this additional topological theory. Even when \(K=1\), the absence of a charged line does not establish that the entire wall theory is trivial.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=22">§3.1, Figures 13–14 and equations (3.1)–(3.3), pp. 21–23</a></p>
+</section>
+<section aria-labelledby="global-form">
+<h2 id="global-form"><a href="#global-form"><span class="num" aria-hidden="true">06</span>How can changing the global form change invertibility?</a></h2>
+<p>Take two D3-branes in flat transverse space and set \(\tau=i\). The four-dimensional theory has \(\mathcal N=4\) supersymmetry and gauge algebra \(\mathfrak{su}(2)\). A type \(III^*\) seven-brane preserves this coupling. Its refined linking number is \(1/4\). Since \(K=2\), the minimal factor is \(\mathcal A^{2,1}\). The invariant column of two-forms is proportional to \((1,1)^t\) modulo two. Denote the common two-form profile by \(B_2^\rho\).</p>
+<p>Choose a cut ending on the D3 stack. Its endpoint acts by duality on local operators. In the dyonic theory the mixed anomaly is represented by a five-dimensional term \(\pi\int A_1\cup\mathcal P(B_2^\rho)/2\), where \(A_1\) couples to duality. The three-dimensional minimal theory provides the compensating contribution at the other end of the cut. Contracting the radial interval places both contributions on the same wall.</p>
+<table>
+<caption>The type III* construction of §4.1 at fixed coupling. The middle column lists the generating genuine line.</caption>
+<thead><tr><th scope="col">Global form</th><th scope="col">Line</th><th scope="col">Invariant field</th><th scope="col">Wall</th></tr></thead>
+<tbody>
+<tr><th scope="row">\(SO(3)_-\)</th><td>Dyonic</td><td>Fixed</td><td>Invertible</td></tr>
+<tr><th scope="row">\(SU(2)\)</th><td>Wilson</td><td>Summed over</td><td>Non-invertible</td></tr>
+<tr><th scope="row">\(SO(3)_+\)</th><td>’t Hooft</td><td>Summed over</td><td>Non-invertible</td></tr>
+</tbody>
+</table>
+<p>In the first row the wall couples to a background of the chosen theory. In the other two rows the same field fluctuates in the four-dimensional path integral. The wall then participates in the gauging. This is why its invertibility can change while the local gauge algebra and seven-brane stay fixed.</p>
+<p>The horizontal cut provides an independent check. Equation (4.5) evaluates its action on an electric boundary state by summing over the dyonic basis. With zero initial counterterm the answer is the magnetic \(SO(3)_{+,0}\) boundary state. At the self-dual coupling the modular transformation identifies the two half-spaces. In the dyonic basis the same cut just shifts the counterterm.</p>
+<p>Triality for this algebra is instructive. The type \(IV^*\) brane has \(k=3\), so \(K=1\) for two D3-branes. There is no invariant two-form to support the preceding mixed anomaly construction. Figure 18 instead starts from \(SO(3)_{-,0}\), gauges on a half-space to obtain \(SU(2)_1\), then changes the counterterm to obtain \(SU(2)_0\). A modular transformation identifies the last theory with the initial one at the triality point. The subscripts here keep track of the counterterm even when the genuine lines are unchanged.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=25">§§4.1–4.2, equations (4.1)–(4.8), Figures 15–19 and Table 2, pp. 24–30</a></p>
+</section>
+<section aria-labelledby="quiver-torsion">
+<h2 id="quiver-torsion"><a href="#quiver-torsion"><span class="num" aria-hidden="true">07</span>Why can a local quiver operator acquire a line?</a></h2>
+<p>A radial string that also wraps a one-cycle of \(Y\) uses both of its worldsheet directions internally. It therefore represents a local insertion in four dimensions. When the wrapped cycle is torsion, the insertion can carry a discrete zero-form charge. Crossing the seven-brane again creates a segment with charge \(Q(\rho-I)\). One direction of the new string is internal, leaving a line attached to the local insertion. Figure 21 is the lower-dimensional counterpart of the line and surface junction in Figure 9.</p>
+<p>For a quiver with bifundamental matter the individual gauge centers are correlated. The universal five-dimensional term detects the diagonal electric and magnetic one-form sector. To see the extra zero-form symmetries we reduce the IIB topological coupling in differential cohomology, retaining torsion classes of degrees two and four on the link. Section 5 assumes an isolated singularity and the cohomology pattern of equation (5.2). The inherited duality acts on a special locus of the conformal manifold, where the axio-dilaton determines a particular combination of quiver couplings.</p>
+<p>Consider \(\mathbb C^3/\mathbb Z_3\) with all three coordinates multiplied by the same primitive cube root of unity. Both torsion groups of \(Y=S^5/\mathbb Z_3\) are cyclic of order three. The exceptional divisor of the resolution has normal bundle \(\mathcal O(-3)\) over \(\mathbb P^2\), hence triple self-intersection nine. In the orientation of Appendix C this gives</p>
+<p>\[
+\int_Y\breve t_2\star\breve t_2\star\breve t_2
+=\int_Y\breve t_2\star\breve t_4
+=-\frac{9}{27}=-\frac13\pmod 1 .
+\]</p>
+<p>The first coefficient couples a three-cochain to two one-cochains. The second mixes discrete zero-form data with the diagonal one-form sector. The string and D-string charges transform into one another under duality, while the D3 charge is self-dual. This recovers the orbifold setting studied by <a href="https://arxiv.org/abs/hep-th/9811048">Gukov, Rangamani and Witten</a> and explains which topological couplings accompany the junction.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=35">§5, equations (5.1)–(5.15) and Figure 21, pp. 34–40, and Appendix C, equations (C.3)–(C.5), pp. 48–49</a></p>
+</section>
+<section aria-labelledby="further-tests">
+<h2 id="further-tests"><a href="#further-tests"><span class="num" aria-hidden="true">08</span>Higher rank and further tests</a></h2>
+<p>At higher rank there need not be a nonzero invariant two-form for the entire monodromy. Section 4.3 gives a way to proceed. Resolve the type \(III^*\) stack into \(A^6BC^2\), where the elementary brane charges are \((1,0)\), \((3,1)\) and \((1,1)\). Each cut admits a Pontryagin square term for its own invariant combination \(pB_2+qC_2\). Their ordered product implements the transformation. Since the bulk fields are conjugate, combining the exponents into a single sum would generally change the answer. Replacing six copies of \(A\) by five gives the type \(IV^*\) triality construction.</p>
+<p>A direct microscopic derivation of the complete wall theory remains an open problem in this treatment. Appendix B proposes a nonperturbative Wess–Zumino coupling in equation (B.9). Its reduction suggests a Chern–Simons description at level \(N\). Matching its full line content to the factorization in §3.1 requires more than matching inflow. Section 5 also leaves open the crossing of two symmetry walls, where the order of the limits that send the branes to infinity matters.</p>
+<p>Later work tests different parts of this construction. In <a href="../2501.17911/index.html">the study of metric isometries</a> (§5), a collapsing torus cycle explains how a Gukov–Witten surface can end on a duality wall. In <a href="../2503.16427/index.html">the finite-temperature calculation</a> (§3.2), the Kodaira type determines a bulk deficit angle used to estimate a thermal insertion. Finally, <a href="../2603.12323/index.html">the analysis of finite non-Abelian symmetries</a> (Appendix F) combines the quiver cubic coupling with conjugate pairs of fields to study group extensions.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2212.09743v4#page=31">§4.3, equations (4.9)–(4.19), pp. 30–34, §6, pp. 40–41, and Appendix B, pp. 44–48</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2212.09743v4">arXiv:2212.09743v4</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2209.03343">arXiv:2209.03343</a></li>
+<li><a href="https://arxiv.org/abs/2111.01139">Non-Invertible Duality Defects in 3+1 Dimensions</a><br>Yichul Choi, Clay Córdova, Po-Shen Hsin, Ho Tat Lam, Shu-Heng Shao · <a href="https://arxiv.org/abs/2111.01139">arXiv:2111.01139</a></li>
+<li><a href="https://arxiv.org/abs/2111.01141">Kramers-Wannier-like duality defects in (3+1)d gauge theories</a><br>Justin Kaidi, Kantaro Ohmori, Yunqin Zheng · <a href="https://arxiv.org/abs/2111.01141">arXiv:2111.01141</a></li>
+<li><a href="https://arxiv.org/abs/1812.04716">Comments on One-Form Global Symmetries and Their Gauging in 3d and 4d</a><br>Po-Shen Hsin, Ho Tat Lam, Nathan Seiberg · <a href="https://arxiv.org/abs/1812.04716">arXiv:1812.04716</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/9811048">Dibaryons, Branes, And Strings In AdS Orbifold Models</a><br>Sergei Gukov, Mukund Rangamani, Edward Witten · <a href="https://arxiv.org/abs/hep-th/9811048">arXiv:hep-th/9811048</a></li>
+<li><a href="../2501.17911/index.html">Metric Isometries, Holography, and Continuous Symmetry Operators</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2501.17911">arXiv:2501.17911</a></li>
+<li><a href="../2503.16427/index.html">On the Holographic Dual of a Symmetry Operator at Finite Temperature</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2503.16427">arXiv:2503.16427</a></li>
+<li><a href="../2603.12323/index.html">On the SymTFTs of Finite Non-Abelian Symmetries</a><br>Oren Bergman, Jonathan J. Heckman, Max Hübner, Daniele Migliorati, Xingyang Yu, Hao Y. Zhang · <a href="https://arxiv.org/abs/2603.12323">arXiv:2603.12323</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Jonathan J. Heckman, Max Hübner, Ethan Torres, Xingyang Yu, Hao Y. Zhang. <cite>Top Down Approach to Topological Duality Defects</cite>. Physical Review D <strong>108</strong> (4), 046015 (2023). <a href="https://doi.org/10.1103/PhysRevD.108.046015">10.1103/PhysRevD.108.046015</a></p>
+<div class="citebar"><a href="2212.09743.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Heckman:2022xgu,
+    author = &#34;Heckman, Jonathan J. and Hubner, Max and Torres, Ethan and Yu, Xingyang and Zhang, Hao Y.&#34;,
+    title = &#34;{Top down approach to topological duality defects}&#34;,
+    eprint = &#34;2212.09743&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1103/PhysRevD.108.046015&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;108&#34;,
+    number = &#34;4&#34;,
+    pages = &#34;046015&#34;,
+    year = &#34;2023&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2616093">INSPIRE</a> · First submitted <time datetime="2022-12-19">19 December 2022</time> · Published online <time datetime="2023-08-22">22 August 2023</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

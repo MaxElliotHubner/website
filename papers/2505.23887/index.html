@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Symmetry Theories, Wigner&#39;s Function, Compactification, and Holography | Max Hübner</title>
+<meta name="description" content="Wigner functions of relative QFTs recover electric and magnetic marginals and track correlated boundary conditions in compactifications and eternal AdS black holes.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2505.23887/">
+<meta name="citation_title" content="Symmetry Theories, Wigner&#39;s Function, Compactification, and Holography">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Chitraang Murdia">
+<meta name="citation_publication_date" content="2026/01/06">
+<meta name="citation_arxiv_id" content="2505.23887">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2505.23887">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/8jhb-b4pd">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="113">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="026003">
+<meta name="citation_online_date" content="2026/01/06">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2505.23887/#article", "@type": "ScholarlyArticle", "abstract": "The global symmetry data of a $D$-dimensional absolute quantum field theory can sometimes be packaged in terms of a $(D+1)$-dimensional bulk system obtained by extending along an interval, with a relative QFT$_D$ at one end and suitable gapped / free boundary conditions at the other end. The partition function of the QFT$_D$ can then be interpreted as a wavefunction depending on background fields. However, in some cases, it is not possible or simply cumbersome to fix an absolute form of the symmetry data. Additionally, it is also of interest to consider entangled and mixed states of relative QFTs as well as entangled and mixed states of gapped / free boundary conditions. We argue that Wigner\u0027s quasi-probabilistic function on phase space provides a physical interpretation of the symmetry data in all such situations. We illustrate these considerations in the case of string compactifications and holographic systems.", "author": [{"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Chitraang Murdia"}], "datePublished": "2026-01-06", "description": "Wigner functions of relative QFTs recover electric and magnetic marginals and track correlated boundary conditions in compactifications and eternal AdS black holes.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2505.23887v3", "encodingFormat": "application/pdf"}, "headline": "Symmetry Theories, Wigner\u0027s Function, Compactification, and Holography", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2505.23887"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/8jhb-b4pd"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2026", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "113"}, "issueNumber": "2"}, "name": "Symmetry Theories, Wigner\u0027s Function, Compactification, and Holography", "pagination": "026003", "sameAs": ["https://arxiv.org/abs/2505.23887", "https://inspirehep.net/literature/2926920", "https://doi.org/10.1103/8jhb-b4pd"], "url": "https://www.max-hubner.com/papers/2505.23887/", "version": "arXiv:2505.23887v3"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#partition-vector"><span aria-hidden="true">01</span>Global forms</a>
+<a href="#marginals"><span aria-hidden="true">02</span>Two marginals</a>
+<a href="#even-level"><span aria-hidden="true">03</span>Even level</a>
+<a href="#doubling"><span aria-hidden="true">04</span>The doubled theory</a>
+<a href="#wall-crossing"><span aria-hidden="true">05</span>Crossing the wall</a>
+<a href="#ade-pair"><span aria-hidden="true">06</span>A six-dimensional pair</a>
+<a href="#gluing-cones"><span aria-hidden="true">07</span>Gluing cones</a>
+<a href="#eternal-black-hole"><span aria-hidden="true">08</span>The eternal black hole</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/holography/index.html#group-2505.23887">Symmetries in holography</a></nav>
+<article>
+<header>
+<h1>Symmetry Theories, Wigner&#39;s Function, Compactification, and Holography</h1>
+<p class="authors">Jonathan J. Heckman, Max Hübner, Chitraang Murdia</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>113</strong> (2), 026003 (2026)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2505.23887">arXiv:2505.23887</a>
+<a href="https://arxiv.org/pdf/2505.23887v3">PDF · v3</a>
+<a href="https://inspirehep.net/literature/2926920">INSPIRE</a>
+<a href="https://doi.org/10.1103/8jhb-b4pd">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A relative quantum field theory can have a vector of partition functions even when there is no preferred way to select one component. Jonathan J. Heckman, Max Hübner and Chitraang Murdia give a phase space description of the associated symmetry theory. It keeps track of correlations between different components. When electric and magnetic descriptions exist, summing Wigner’s function in either direction recovers the squared partition function in the other. The construction also gives a paired partition function for six-dimensional theories whose defect group has no Lagrangian subgroup. It makes it possible to study correlated boundary conditions in a compactification and to ask which choices on the two sides of an eternal black hole are compatible with a single Euclidean preparation.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#partition-vector">What is lost when we select one global form of a theory?</a></li><li><a href="#marginals">What information survives in an electric or magnetic marginal?</a></li><li><a href="#even-level">Why does the symmetric formula fail at even level?</a></li><li><a href="#doubling">Why does a density operator lead to a doubled symmetry theory?</a></li><li><a href="#wall-crossing">What happens when a charged defect crosses the Wigner insertion?</a></li><li><a href="#ade-pair">Can one define a paired partition function when the defect group has nonsquare order?</a></li><li><a href="#gluing-cones">How can disjoint local geometries have correlated boundary data?</a></li><li><a href="#eternal-black-hole">Can the two ends of an eternal black hole carry different topological conditions?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2505.23887v3">arXiv:2505.23887v3</a> · <time datetime="2025-12-21">21 December 2025</time></p>
+<p>The global symmetry data of a $D$-dimensional absolute quantum field theory can sometimes be packaged in terms of a $(D+1)$-dimensional bulk system obtained by extending along an interval, with a relative QFT$_D$ at one end and suitable gapped / free boundary conditions at the other end. The partition function of the QFT$_D$ can then be interpreted as a wavefunction depending on background fields. However, in some cases, it is not possible or simply cumbersome to fix an absolute form of the symmetry data. Additionally, it is also of interest to consider entangled and mixed states of relative QFTs as well as entangled and mixed states of gapped / free boundary conditions. We argue that Wigner&#39;s quasi-probabilistic function on phase space provides a physical interpretation of the symmetry data in all such situations. We illustrate these considerations in the case of string compactifications and holographic systems.</p>
+</section>
+<section aria-labelledby="partition-vector">
+<h2 id="partition-vector"><a href="#partition-vector"><span class="num" aria-hidden="true">01</span>What is lost when we select one global form of a theory?</a></h2>
+<p>Consider a stack of \(N\) D3-branes. In the description with an interacting \(\mathfrak{su}(N)\) sector, specifying the algebra still leaves a choice of genuine lines. One can retain a free center of mass mode to obtain a \(U(N)\) theory. With a gapped boundary for the symmetry theory, one obtains global forms \(SU(N)/\mathbb Z_K\) with \(K\) dividing \(N\), together with the appropriate discrete data. Local operators of the interacting sector alone cannot settle this choice.</p>
+<p>The symmetry topological field theory (SymTFT) places a relative quantum field theory (QFT) on one end of an interval. At the other end one specifies a boundary condition. Quantizing along the interval gives the physical state \(|Z\rangle\) and a bra \(\langle B|\). Their overlap is the scalar partition function</p>
+<p>\[
+Z(B)=\langle B|Z\rangle .
+\]</p>
+<p>The two boundaries have different roles. The first carries the dynamical QFT. The second determines how we read out its partition vector. Where gauging is possible, passing between electric and magnetic descriptions amounts to changing the basis in which we take components. The <a href="../../research/symtft/index.html#boundary-data">choice of mutually local charges</a> has a direct physical effect on the available probes.</p>
+<p>One may want to keep several choices in play because a larger system correlates them. More fundamentally, in some six-dimensional theories the original defect group does not even admit the required choice. We study which quantities can be defined before making it. The price is that our basic expression pairs a partition vector with a conjugate vector. A single overall phase of \(|Z\rangle\) drops out at this step.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=2">§1, equations (1.1)–(1.2) and figure 1, pp. 1–2</a> · <a href="https://arxiv.org/pdf/2505.23887v3#page=21">§4.2, figure 6 and notes 23–24, p. 20</a></p>
+</section>
+<section aria-labelledby="marginals">
+<h2 id="marginals"><a href="#marginals"><span class="num" aria-hidden="true">02</span>What information survives in an electric or magnetic marginal?</a></h2>
+<p>Take Abelian spin Chern–Simons theory at level \(N\) on a spatial torus. The holonomies around its two primitive cycles are conjugate variables. Quantization gives an \(N\)-dimensional Hilbert space. Write \(\omega=\exp(2\pi i/N)\). The electric and magnetic bases have overlap \(\langle e|m\rangle=\omega^{em}/\sqrt N\), where both labels run over \(\mathbb Z_N\). We cannot use the pair as simultaneous eigenvalues of the two loop operators.</p>
+<p>We can, however, use both labels as coordinates for a function of a matrix \(\rho\). For the moment take \(N\) odd. In the symmetric convention of equation (2.39),</p>
+<p>\[
+ W_\rho(e,m)=\frac1N\sum_{t\in\mathbb Z_N}
+ \langle e-t|\rho|e+t\rangle\,\omega^{2mt}.
+\]</p>
+<p>Summing over \(m\) enforces \(2t=0\). Only \(t=0\) survives, so we obtain the electric diagonal element. For the other sum set \(u=e-t\) and \(v=e+t\). The pair \(u,v\) ranges once over all pairs as \(e,t\) vary. The phase is \(\omega^{m(v-u)}\), precisely the phase in the change to the magnetic basis.</p>
+<p>For \(\rho_Z=|Z\rangle\langle Z|\) the two sums give \(|Z(e)|^2\) and \(|Z(m)|^2\). The electric marginal loses all terms with \(u\ne v\). The full function retains them. In fact, a Fourier transform in \(m\) at fixed \(e\) recovers each product \(Z(e-t)\overline{Z(e+t)}\). These products are sensitive to relative phases. Nothing in this argument requires the partition vector to have unit norm.</p>
+<p>For a concrete example at level three, compare the state \((|0\rangle+|1\rangle)/\sqrt2\) with the equal incoherent mixture of those same electric states. Each has electric weights \(1/2,1/2,0\). For the mixture the magnetic marginal is uniform. For the coherent state the overlap with \(|m\rangle\) is \((1+\omega^{-m})/\sqrt6\), so the magnetic weights are \(2/3,1/6,1/6\). The extra contribution comes from the two off-diagonal entries. In the symmetric kernel they appear at the electric coordinate \(e=2\), the midpoint of 0 and 1 modulo three. Their sum over magnetic labels vanishes there. Thus a zero in one marginal can conceal entries of the full Wigner function.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=9">§2.5, equations (2.34)–(2.39), pp. 8–9</a> · <a href="https://arxiv.org/pdf/2505.23887v3#page=10">§3, equations (3.1)–(3.3), pp. 9–10</a></p>
+</section>
+<section aria-labelledby="even-level">
+<h2 id="even-level"><a href="#even-level"><span class="num" aria-hidden="true">03</span>Why does the symmetric formula fail at even level?</a></h2>
+<p>At \(N=4\), the two terms \(t=0\) and \(t=2\) in the preceding sum both have trivial Fourier phase for every \(m\). Set \(\rho=|0\rangle\langle0|\). At \(e=0\) the first term gives the expected unit marginal. At \(e=2\) the second term gives another unit contribution because \(2-2=2+2=0\bmod4\). We have counted the same state twice. A change of overall normalization cannot move the second contribution to the right electric charge.</p>
+<p>In the generalized kernel we instead use</p>
+<p>\[
+\begin{aligned}
+ W_\rho^{[r,s]}(e,m)&amp;=\frac1N\sum_t
+ \rho_{e-rt,e+st}\,\omega^{(r+s)mt},\\
+ \gcd(N,r+s)&amp;=1 .
+\end{aligned}
+\]</p>
+<p>The determinant of the change of variables from \((e,t)\) to the two matrix indices is \(r+s\). The coprimality condition makes this change invertible. It also guarantees that the Fourier sum over \(m\) isolates \(t=0\). In the example \(r=1,s=0\) works. The right matrix index now equals \(e\) itself, so the state supported at zero contributes only at \(e=0\).</p>
+<p>This cure changes the properties of the function. For an asymmetric kernel Hermiticity of \(\rho\) need not make each value real. The positivity result of <a href="https://arxiv.org/abs/quant-ph/0602001">Gross for pure states in odd dimension</a> concerns a particular discrete Wigner representation. The marginal identities alone give no corresponding test for arbitrary kernels or mixed states. Whether the sign structure of a suitable Wigner function usefully organizes symmetry operations on partition vectors remains open.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=6">§§2.2–2.3, equations (2.19)–(2.28), pp. 5–6</a> · <a href="https://arxiv.org/pdf/2505.23887v3#page=10">§2.5, equation (2.39), p. 9</a> · <a href="https://arxiv.org/pdf/2505.23887v3#page=14">§3, discussion after (3.14), p. 13</a></p>
+</section>
+<section aria-labelledby="doubling">
+<h2 id="doubling"><a href="#doubling"><span class="num" aria-hidden="true">04</span>Why does a density operator lead to a doubled symmetry theory?</a></h2>
+<p>A matrix has two indices. We can regard the first as belonging to a Hilbert space \(\mathcal H\) and the second to its conjugate. In an eigenbasis of \(\rho\) the operator-state map gives, up to normalization,</p>
+<p>\[
+ |\rho\rangle\!\rangle=\sum_i \rho_i
+ |i\rangle\otimes|\bar i\rangle .
+\]</p>
+<p>The distinction from a purification can be checked directly. Tracing the second factor out of the projector on this vector gives weights proportional to \(\rho_i^2\). A purification of the original density matrix would use \(\sqrt{\rho_i}\) in the vector. Here the coefficients themselves are the eigenvalues because we want matrix elements linear in the original operator.</p>
+<p>The doubled theory consists of the symmetry theory and its conjugate. A point \(B\) of phase space specifies a bra in the doubled Hilbert space. Evaluating it on the vector above gives \(W_\rho^{[r,s]}(B)\). A boundary operator \(\rho_B\) can in turn be represented by its dual symbol \(p_B^{[r,s]}\). With the kernel and symbol normalized together the overlap reads</p>
+<p>\[
+\operatorname{Tr}_{\mathcal H}(\rho_B\rho_Z)
+=\sum_B p_B^{[r,s]}(B)\,W_Z^{[r,s]}(B).
+\]</p>
+<p>The trace is over the Hilbert space of the symmetry theory itself. It is not a thermal sum over the local excitations of the physical QFT. As a check, in an electric basis the projector onto \(e_0\) has symbol \(\delta_{e,e_0}\). Its overlap gives exactly the electric marginal. A less restrictive boundary condition can also probe the off-diagonal matrix elements.</p>
+<p>It is worth keeping track of the number of components. A matrix on an \(N\)-dimensional space has \(N^2\) entries. The discrete example has \(N^2\) phase space points. For an admissible pair \(r,s\), recovering the entries requires just the inverse Fourier transform and the inverse change of indices described above. By comparison, a single diagonal has only \(N\) entries. The doubled description is useful precisely when discarding the other entries at the outset would affect a later gluing calculation.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=7">§2.4, equations (2.29)–(2.33) and note 10, pp. 6–7</a> · <a href="https://arxiv.org/pdf/2505.23887v3#page=12">§3, equations (3.4)–(3.14) and note 16, pp. 11–13</a></p>
+</section>
+<section aria-labelledby="wall-crossing">
+<h2 id="wall-crossing"><a href="#wall-crossing"><span class="num" aria-hidden="true">05</span>What happens when a charged defect crosses the Wigner insertion?</a></h2>
+<p>The doubled interval can be unfolded. This gives a way to interpret the phase space expression in terms of actual defect configurations. In figure 3 one first separates the operators which specify the phase space bra from the two copies of the symmetry theory. What remains at their common boundary acts as the identity. Joining the intervals there leaves a single copy with a physical boundary at either end.</p>
+<p>The separated operators fuse into a wall. Schematically the insertion is \(U_B^{[s]} C (U_B^{[r]})^\dagger\), with \(C\) charge conjugation. Here \(U_B^{[t]}=U_B\Delta_t\) combines a displacement in phase space with the rescaling \(\Delta_t|x\rangle=|tx\rangle\) of (2.20)–(2.22). For \(t=0\) the rescaling sends every basis vector to the same vector. For an off-diagonal term \(|Z_i\rangle\langle Z_j|\) one now computes a matrix element of the wall between \(Z_i\) and \(Z_j\). The coefficients of the original matrix determine how to add these answers. There is no need to identify the two physical boundaries term by term.</p>
+<p>Let a defect stretch from one end to the other. It can acquire an additional insertion where it pierces the wall. Next take a symmetry operator linking the defect and deform it across the wall. It may emerge as a different operator which can move freely, or it may remain connected to the wall by an extended object. In the latter case the proposed operator on the far side cannot be specified independently of this attachment. The linking measurement has to include it.</p>
+<p>A comparison with <a href="../2603.12323/index.html">the later finite non-Abelian construction</a> is useful. There a surface attached to a line keeps track of the ordering of transformations. This is a concrete reason why discarding an attachment can change a measurement. The wall in figure 4 is defined instead by the phase space kernel.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=13">§3, figure 3 and equations (3.9)–(3.10), p. 12</a> · <a href="https://arxiv.org/pdf/2505.23887v3#page=15">§3.1, figure 4 and equation (3.15), pp. 14–15</a></p>
+</section>
+<section aria-labelledby="ade-pair">
+<h2 id="ade-pair"><a href="#ade-pair"><span class="num" aria-hidden="true">06</span>Can one define a paired partition function when the defect group has nonsquare order?</a></h2>
+<p>On the tensor branch of the six-dimensional \((2,0)\) theory, self-duality brings the surface charges into a single defect group. Following <a href="https://arxiv.org/abs/1503.04806">Del Zotto, Heckman, Park and Rudelius</a>, screening identifies charges that differ by a dynamical string charge. For ADE type the seven-dimensional description uses three-form potentials \(C^I\) with level matrix \(K\) equal to minus the Cartan matrix. In the conventions of §3.2,</p>
+<p>\[
+ S_7=\frac{1}{4\pi}\int K_{IJ}C^I\wedge dC^J,
+ \qquad \mathbb D=\operatorname{coker}K .
+\]</p>
+<p>The inverse matrix modulo integers gives a perfect pairing on \(\mathbb D\). A Lagrangian subgroup \(L\) would satisfy \(L=L^\perp\). The size of the orthogonal complement follows from the perfect pairing,</p>
+<p>\[
+ |L|\,|L^\perp|=|\mathbb D| .
+\]</p>
+<p>Thus the order of a Lagrangian subgroup would have to be the square root of the group order. Already for \(A_2\) the matrix has determinant three. No such subgroup exists.</p>
+<p>Pair the theory with its orientation conjugate. On the doubled group the second pairing has the opposite sign. For the \(A_2\) example the diagonal subgroup of order three in the order-nine group now has vanishing pairing with itself. Its order makes it Lagrangian. This illustrates how the obstruction for one copy can disappear in the pair.</p>
+<p>In the flat spacetime construction the screened flux labels are \(\mu\in\mathbb D\). Equation (3.21) gives a paired partition function depending on \(\mu\), with two-form symmetry \(\mathbb D^\vee\). This leaves the original theory relative. Upon compactification, cycles of the compactification surface provide further choices, as in <a href="../2102.01693/index.html">the analysis of class S line operators by Bhardwaj, Hübner and Schäfer-Nameki</a>. A polarization of that compactified charge lattice answers a different question.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=16">§3.2, equations (3.16)–(3.22) and notes 19–21, pp. 15–17</a></p>
+</section>
+<section aria-labelledby="gluing-cones">
+<h2 id="gluing-cones"><a href="#gluing-cones"><span class="num" aria-hidden="true">07</span>How can disjoint local geometries have correlated boundary data?</a></h2>
+<p>Cut out small conical neighborhoods of the singular points of a compactification space. The links of the cones form a disconnected space \(K\). Thickening the cut gives a collar \(I\times K\). Reduction on each component of \(K\) gives a symmetry theory on the interval. The local geometries are disjoint, so the state they prepare has the product form \(\bigotimes_i|Z_i\rangle\).</p>
+<p>The complement is connected. It supplies a single bra on the tensor product of the boundary Hilbert spaces. For two cones, expanding this bra gives</p>
+<p>\[
+ \langle B|Z\rangle=\sum_{a,b} b_{ab}
+ \langle B_a|Z_1\rangle\langle B_b|Z_2\rangle .
+\]</p>
+<p>For example, suppose two orthogonal labels are allowed on each link and the bra is proportional to \(\langle 0,0|+\langle1,1|\). The amplitude contains the two products with equal labels. Independent sums over the boundary conditions would have produced two more terms. Tracing out the second factor of the normalized boundary state gives an equal mixture on the first. The correlation came entirely from the complement. This simple choice of coefficients illustrates (4.4). Determining which coefficients are realized in a particular geometry requires the gluing map.</p>
+<p>In <a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a> the common complement constrains how local centers couple to bulk gauge fields. In <a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a> a junction can retain a shared mode even when gravitational dynamics decouple. Both give reasons to examine <a href="../../research/branes/index.html#compact-gluing">the data supplied by the complement</a>. The coefficients in the overlap are amplitudes and may carry phases. Reading them directly as probabilities for independent theories would discard interference.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=18">§4.1, figure 5 and equations (4.1)–(4.4), pp. 17–19</a> · <a href="https://arxiv.org/pdf/2505.23887v3#page=22">§4.2, figure 7 and equations (4.6)–(4.7), p. 21</a></p>
+</section>
+<section aria-labelledby="eternal-black-hole">
+<h2 id="eternal-black-hole"><a href="#eternal-black-hole"><span class="num" aria-hidden="true">08</span>Can the two ends of an eternal black hole carry different topological conditions?</a></h2>
+<p>The answer depends on how one prepares the state. In a Lorentzian two-boundary geometry there appear to be two independent choices \(B_L\) and \(B_R\) for the asymptotic symmetry theories. Quantizing radially, one can describe the most general overlaps considered in §4.2.1 using density operators on the symmetry theory Hilbert space.</p>
+<p>Now specify the <a href="https://arxiv.org/abs/hep-th/0106112">thermofield double preparation</a>. The Euclidean evolution runs over half a thermal circle. It prepares a state in the product of two CFT Hilbert spaces with energy amplitudes proportional to \(e^{-\beta E/2}\). These are states in boundary time. The operator-state construction of §2.4 instead doubled the Hilbert space of the symmetry theory with radial evolution. Identifying the two doublings would obscure the gluing condition.</p>
+<p>There are independent field configurations at the ends of the Euclidean interval, but a single topological boundary condition \(B\) along it. Each Lorentzian end must glue to this same \(B\). Hence for the preparation in figure 8,</p>
+<p>\[
+ Z_{\rm grav}(B_L,B_R)=0\qquad (B_L\ne B_R).
+\]</p>
+<p>When the labels agree, the path integral still integrates over both endpoint configurations. Equality of the topological conditions does not identify those fields. This is the restriction on the <a href="../../research/holography/index.html#polarization">shared boundary data</a> imposed by the connected preparation.</p>
+<p>In <a href="../2503.16427/index.html">the calculation of a thermal symmetry expectation value</a>, one inserts an operator on a single side after specifying the common theory. A different experiment would insert a boundary-changing interface in the Euclidean segment itself. It could alter which pairs of labels can be glued. Equation (4.15) concerns the preparation without that extra interface.</p>
+<p>For example, one can sum admissible preparations over a common label \(B\) with coefficients \(b_B\). The resulting amplitude has support on pairs \((B,B)\). It need not factorize into independent sums on the two ends. This restriction follows already at the gluing surface, before computing the gravitational integral for any one of the allowed pairs.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2505.23887v3#page=23">§§4.2.1–4.2.2, equations (4.8)–(4.15) and figure 8, pp. 22–24</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2505.23887v3">arXiv:2505.23887v3</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/quant-ph/0602001">Hudson&#39;s Theorem for finite-dimensional quantum systems</a><br>D. Gross · <a href="https://arxiv.org/abs/quant-ph/0602001">arXiv:quant-ph/0602001</a></li>
+<li><a href="../2603.12323/index.html">On the SymTFTs of Finite Non-Abelian Symmetries</a><br>Oren Bergman, Jonathan J. Heckman, Max Hübner, Daniele Migliorati, Xingyang Yu, Hao Y. Zhang · <a href="https://arxiv.org/abs/2603.12323">arXiv:2603.12323</a></li>
+<li><a href="https://arxiv.org/abs/1503.04806">On the Defect Group of a 6D SCFT</a><br>Michele Del Zotto, Jonathan J. Heckman, Daniel S. Park, Tom Rudelius · <a href="https://arxiv.org/abs/1503.04806">arXiv:1503.04806</a></li>
+<li><a href="../2102.01693/index.html">1-form Symmetries of 4d N=2 Class S Theories</a><br>Lakshya Bhardwaj, Max Hübner, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2102.01693">arXiv:2102.01693</a></li>
+<li><a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2307.13027">arXiv:2307.13027</a></li>
+<li><a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a><br>Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner, Xingyang Yu · <a href="https://arxiv.org/abs/2310.12980">arXiv:2310.12980</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0106112">Eternal Black Holes in AdS</a><br>Juan M. Maldacena · <a href="https://arxiv.org/abs/hep-th/0106112">arXiv:hep-th/0106112</a></li>
+<li><a href="../2503.16427/index.html">On the Holographic Dual of a Symmetry Operator at Finite Temperature</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2503.16427">arXiv:2503.16427</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Jonathan J. Heckman, Max Hübner, Chitraang Murdia. <cite>Symmetry Theories, Wigner&#39;s Function, Compactification, and Holography</cite>. Physical Review D <strong>113</strong> (2), 026003 (2026). <a href="https://doi.org/10.1103/8jhb-b4pd">10.1103/8jhb-b4pd</a></p>
+<div class="citebar"><a href="2505.23887.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Heckman:2025lmw,
+    author = {Heckman, Jonathan J. and H{\&#34;u}bner, Max and Murdia, Chitraang},
+    title = &#34;{Symmetry theories, Wigner{\textquoteright}s function, compactification, and holography}&#34;,
+    eprint = &#34;2505.23887&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1103/8jhb-b4pd&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;113&#34;,
+    number = &#34;2&#34;,
+    pages = &#34;026003&#34;,
+    year = &#34;2026&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2926920">INSPIRE</a> · First submitted <time datetime="2025-05-29">29 May 2025</time> · Published online <time datetime="2026-01-06">6 January 2026</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

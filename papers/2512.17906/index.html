@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extra-Dimensional η-Invariants and Anomaly Theories | Max Hübner</title>
+<meta name="description" content="How η-invariants on orbifold links determine anomaly coefficients of 5D superconformal field theories, with a cyclic example and the role of singular strata.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2512.17906/">
+<meta name="citation_title" content="Extra-Dimensional η-Invariants and Anomaly Theories">
+<meta name="citation_author" content="Mirjam Cvetič">
+<meta name="citation_author" content="Ron Donagi">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_publication_date" content="2025/12/19">
+<meta name="citation_arxiv_id" content="2512.17906">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2512.17906">
+<meta name="citation_language" content="en">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2512.17906/#article", "@type": "ScholarlyArticle", "abstract": "Anomalies of a quantum field theory (QFT) constitute fundamental non-perturbatively robust data. In this paper we extract anomalies of 5D superconformal field theories (SCFTs) directly from the underlying extra-dimensional geometry. We show that all of this information can be efficiently extracted from extra-dimensional $\\eta$-invariants, bypassing previously established approaches based on computationally cumbersome blowup / resolution techniques. We illustrate these considerations for 5D SCFTs engineered in M-theory by non-compact geometries $X=\\mathbb{C}^3/\\Gamma$ with finite subgroup $\\Gamma\\subset SU(3)$, where the anomalies are determined by the $\\eta$-invariants of the asymptotic boundary $\\partial X=S^5/\\Gamma$. Our results apply equally to Abelian and non-Abelian $\\Gamma$, as well as isolated and non-isolated singularities. In the setting of non-isolated singularities we further analyze the interplay of anomaly structures across different strata of the singular locus. Our considerations extend readily to backgrounds which are not global orbifolds, as well as those which do not preserve supersymmetry.", "author": [{"@type": "Person", "name": "Mirjam Cvetič"}, {"@type": "Person", "name": "Ron Donagi"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}], "datePublished": "2025-12-19", "description": "How η-invariants on orbifold links determine anomaly coefficients of 5D superconformal field theories, with a cyclic example and the role of singular strata.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2512.17906v2", "encodingFormat": "application/pdf"}, "headline": "Extra-Dimensional η-Invariants and Anomaly Theories", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2512.17906"}], "inLanguage": "en", "name": "Extra-Dimensional η-Invariants and Anomaly Theories", "sameAs": ["https://arxiv.org/abs/2512.17906", "https://inspirehep.net/literature/3094501"], "url": "https://www.max-hubner.com/papers/2512.17906/", "version": "arXiv:2512.17906v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#anomalies-from-the-link"><span aria-hidden="true">01</span>Anomalies at the tip</a>
+<a href="#flat-twist"><span aria-hidden="true">02</span>Flat twists</a>
+<a href="#doubling-the-charge"><span aria-hidden="true">03</span>Doubling the charge</a>
+<a href="#order-five-example"><span aria-hidden="true">04</span>An order-five example</a>
+<a href="#quadratic-refinement"><span aria-hidden="true">05</span>Quadratic refinements</a>
+<a href="#stabilizers"><span aria-hidden="true">06</span>Singular links</a>
+<a href="#flavor-instantons"><span aria-hidden="true">07</span>Flavor instantons</a>
+<a href="#orbifold-twists"><span aria-hidden="true">08</span>Orbifold bundles</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/geometry/index.html#group-2512.17906">Geometric engineering and anomalies</a></nav>
+<article>
+<header>
+<h1>Extra-Dimensional η-Invariants and Anomaly Theories</h1>
+<p class="authors">Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner</p>
+<p class="journal">Preprint · 19 December 2025</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2512.17906">arXiv:2512.17906</a>
+<a href="https://arxiv.org/pdf/2512.17906v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/3094501">INSPIRE</a>
+<a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">For a five-dimensional superconformal field theory engineered by M-theory on an isolated Calabi–Yau orbifold, two spectral calculations on the link determine the cubic one-form anomaly and its mixed gravitational anomaly, up to a common ambiguity. In this paper Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman and Max Hübner derive the relation using the Atiyah–Patodi–Singer index theorem. The two calculations use the same Dirac operator twisted by a flat line bundle and by its tensor square. For singular links, toric examples test the prescription against intersection numbers on a resolution. Fixed circles also support flavor degrees of freedom. We compute their coupling to the one-form background and conjecture how further twists could encode anomalies of the coupled system.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#anomalies-from-the-link">How can a spectrum at infinity determine an anomaly at the tip of a cone?</a></li><li><a href="#flat-twist">Which Dirac operator enters the calculation?</a></li><li><a href="#doubling-the-charge">Why evaluate the invariant at both a charge and its double?</a></li><li><a href="#order-five-example">Can the sum vanish for a theory with a one-form anomaly?</a></li><li><a href="#quadratic-refinement">What does a quadratic refinement add in seven dimensions?</a></li><li><a href="#stabilizers">Which twists measure the five-dimensional symmetry when the link is singular?</a></li><li><a href="#flavor-instantons">Where does the mixed anomaly with flavor instantons come from?</a></li><li><a href="#orbifold-twists">What can an orbifold bundle detect that an ordinary bundle misses?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2512.17906v2">arXiv:2512.17906v2</a> · <time datetime="2026-03-31">31 March 2026</time></p>
+<p>Anomalies of a quantum field theory (QFT) constitute fundamental non-perturbatively robust data. In this paper we extract anomalies of 5D superconformal field theories (SCFTs) directly from the underlying extra-dimensional geometry. We show that all of this information can be efficiently extracted from extra-dimensional $\eta$-invariants, bypassing previously established approaches based on computationally cumbersome blowup / resolution techniques. We illustrate these considerations for 5D SCFTs engineered in M-theory by non-compact geometries $X=\mathbb{C}^3/\Gamma$ with finite subgroup $\Gamma\subset SU(3)$, where the anomalies are determined by the $\eta$-invariants of the asymptotic boundary $\partial X=S^5/\Gamma$. Our results apply equally to Abelian and non-Abelian $\Gamma$, as well as isolated and non-isolated singularities. In the setting of non-isolated singularities we further analyze the interplay of anomaly structures across different strata of the singular locus. Our considerations extend readily to backgrounds which are not global orbifolds, as well as those which do not preserve supersymmetry.</p>
+</section>
+<section aria-labelledby="anomalies-from-the-link">
+<h2 id="anomalies-from-the-link"><a href="#anomalies-from-the-link"><span class="num" aria-hidden="true">01</span>How can a spectrum at infinity determine an anomaly at the tip of a cone?</a></h2>
+<p>Consider M-theory on \(X=\mathbb C^3/\Gamma\), with \(\Gamma\) a finite subgroup of \(SU(3)\). The five-dimensional theory lives at the origin. A line defect can come from an M2-brane that extends from the origin to infinity, where it meets the link \(Y=S^5/\Gamma\) in a curve. This gives one reason to look for symmetries of the five-dimensional theory in the topology of \(Y\). To find an anomaly we need to go further. What phase does the theory acquire in a background for the symmetry acting on these lines?</p>
+
+<p>First suppose the origin is the only singularity. The link is smooth, \(\Gamma\) is cyclic of odd order \(N\), and we take the electric one-form symmetry to be \(\mathbb Z_N\). Keeping the radial coordinate of the cone gives a six-dimensional spacetime \(M\) for the symmetry topological field theory (SymTFT). Its anomaly action contains the terms</p>
+
+<p>\[
+\frac{S_{\rm anom}}{2\pi}
+\supset \int_M\left(\beta B_2^3+\gamma B_2\,\frac{p_1(TM)}{4}\right)\pmod 1 .
+\]</p>
+
+<p>Here \(B_2\) is the discrete two-form background, products denote cup products and \(p_1\) is the first Pontryagin class. We use the normalization of §5.1, including its divisibility assumption on \(p_1\). The cubic term measures a self-anomaly. The second term couples the one-form symmetry to gravity.</p>
+
+<p>Following the reduction of M-theory topological terms developed in <a href="https://arxiv.org/abs/2112.02092">Symmetry TFTs from String Theory</a> by Apruzzi, Bonetti, García Etxebarria, Hosseini and Schäfer-Nameki, one can compute these coefficients using a smooth filling of the link. A resolution supplies such a filling, at the cost of computing intersections of noncompact divisors and keeping track of changes by compact divisors. The useful observation is that a particular combination of the two integrands is an index density. This allows us to do the calculation entirely on \(Y\).</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=6">§§2.1–2.3, eqs. (2.1)–(2.11), pp. 5–11</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=25">§5.1, eqs. (5.1)–(5.6), pp. 24–25</a></p>
+</section>
+<section aria-labelledby="flat-twist">
+<h2 id="flat-twist"><a href="#flat-twist"><span class="num" aria-hidden="true">02</span>Which Dirac operator enters the calculation?</a></h2>
+<p>The operator acts on the five-dimensional <em>internal</em> link. For a character of \(\mathbb Z_N\) of charge \(Q\), let \(L_Q\) be the associated flat complex line bundle on \(Y\). Going around a generator of the fundamental group gives holonomy \(\exp(2\pi i Q/N)\). Although the curvature vanishes, this holonomy changes the spectrum of the twisted Dirac operator \(D_{L_Q}\). Its η-invariant measures the regularized difference between positive and negative eigenvalue counts.</p>
+
+<p>Choose a smooth spin filling \(Z\) and a line bundle extending \(L_Q\) with first Chern class \(T\). The degree-six term of \(\exp(T)\widehat A(TZ)\) contains a cubic power of \(T\) and a term linear in \(T\). Integrating it gives</p>
+
+<p>\[
+\begin{aligned}
+\alpha_Q &amp;=\beta_Q+\gamma_Q\\
+&amp;=\int_Z\left(\frac{T^3}{6}-\frac{T\,p_1(TZ)}{24}\right)\\
+&amp;=\frac12\eta(D_{L_Q})\pmod 1 .
+\end{aligned}
+\]</p>
+
+<p>The last step uses the Atiyah–Patodi–Singer index theorem. The difference between the integral and the reduced boundary invariant is an integer. In general the reduced invariant is \((\eta+\dim\ker D)/2\). Here positive scalar curvature and the flat twist exclude zero modes. This explains both the factor of one half and why the choice of extension drops out modulo one.</p>
+
+<p>There is no need to find individual eigenvalues. <a href="https://doi.org/10.1093/qmath/han016">Degeratu’s formula</a> expresses the answer as a finite sum. For each group element acting without a fixed point on the sphere one uses its eigenvalues on the ambient complex coordinates, its lift to spinors and the character of the twist. For a smooth quotient every nonidentity element contributes. Changing \(Q\) changes just the character. The <a href="../../research/geometry/index.html#spectral">research note on geometric engineering</a> compares this calculation with anomaly coefficients obtained from divisors.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=14">§3, eqs. (3.2)–(3.9), pp. 13–15</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=26">§5.1, eqs. (5.6)–(5.14), pp. 25–27</a></p>
+</section>
+<section aria-labelledby="doubling-the-charge">
+<h2 id="doubling-the-charge"><a href="#doubling-the-charge"><span class="num" aria-hidden="true">03</span>Why evaluate the invariant at both a charge and its double?</a></h2>
+<p>A single twist gives one number for two coefficients. Replacing the line bundle by its tensor square sends \(T\) to \(2T\). The cubic term grows by a factor of eight and the gravitational term by a factor of two. In the same generator convention, the two measurements therefore obey</p>
+
+<p>\[
+\begin{aligned}
+\alpha_Q &amp;=\beta_Q+\gamma_Q,\\
+\alpha_{2Q} &amp;=8\beta_Q+2\gamma_Q
+\qquad \pmod 1 .
+\end{aligned}
+\]</p>
+
+<p>Subtracting twice the first equation from the second determines \(6\beta_Q\) modulo one. Choose rational representatives \(a_Q,a_{2Q}\) of the two measured values. One solution is</p>
+
+<p>\[
+\beta_Q=\frac{a_{2Q}-2a_Q}{6},\qquad
+\gamma_Q=\frac{8a_Q-a_{2Q}}{6}.
+\]</p>
+
+<p>Changing representatives shifts the pair by \((k/6,-k/6)\) modulo one, for integer \(k\). This is a <em>single</em> ambiguity. Choosing the two sixths independently would in general change the first measurement.</p>
+
+<p>There is a second index theorem at work here, now on the spacetime \(M\) of the symmetry theory. When \(B_2\) is compactly supported and can be represented by an integral two-cocycle defining a line bundle, the twisted Dirac index implies</p>
+
+<p>\[
+\frac{1}{6}\int_M\left(B_2^3-B_2\,\frac{p_1(TM)}4\right)\in\mathbb Z .
+\]</p>
+
+<p>Under these hypotheses the correlated shift leaves the exponentiated action unchanged. This distinction matters when comparing answers obtained with different generators. Under multiplication by \(m\), the two terms scale as \(m^3\) and \(m\). Representatives computed directly from the boundary need only follow those rules up to the common shift. Appendix A.1 tracks exactly where the integer bulk indices enter this comparison.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=26">§5.1, eqs. (5.3)–(5.4), p. 25</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=30">Eq. (5.19), p. 29</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=51">Appendix A.1, eqs. (A.13)–(A.20), pp. 50–51</a></p>
+</section>
+<section aria-labelledby="order-five-example">
+<h2 id="order-five-example"><a href="#order-five-example"><span class="num" aria-hidden="true">04</span>Can the sum vanish for a theory with a one-form anomaly?</a></h2>
+<p>Yes. Consider \(X=\mathbb C^3/\mathbb Z_5\) with weights \((1,1,3)\). A generator multiplies the first two coordinates by \(\omega=\exp(2\pi i/5)\) and the last by \(\omega^3\). All four nontrivial characters generate the dual group. Take the charge \(Q=-2\) corresponding to the cohomology generator used in Table 1. This choice is important for reproducing the numbers.</p>
+
+<p>For these weights the spin factor in (5.9) cancels the phase obtained by rewriting each denominator using \(1-\omega^{km_i}\). The sum reduces to</p>
+
+<p>\[
+\alpha_Q=\frac15\sum_{k=1}^{4}
+\frac{\omega^{kQ}}{(1-\omega^k)^2(1-\omega^{3k})}
+\pmod 1 .
+\]</p>
+
+<p>Evaluating in successive multiples of the chosen generator gives</p>
+
+<table>
+<caption>Twisted Dirac invariants modulo one for the order-five quotient, starting with charge −2.</caption>
+<thead><tr><th scope="col">Multiple \(m\)</th><th scope="col">Charge \(mQ\bmod 5\)</th><th scope="col">\(\alpha_{mQ}\)</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>3</td><td>\(0\)</td></tr>
+<tr><th scope="row">2</th><td>1</td><td>\(-1/5\)</td></tr>
+<tr><th scope="row">3</th><td>4</td><td>\(1/5\)</td></tr>
+<tr><th scope="row">4</th><td>2</td><td>\(0\)</td></tr>
+</tbody>
+</table>
+
+<p>The first two rows give \(\beta_Q=-1/30\) and \(\gamma_Q=1/30\) in one representative. These cancel at \(Q\). At \(3Q\) the same pair predicts \((-27+3)/30=-4/5\), which is precisely \(1/5\) modulo one. No allowed shift sets both coefficients to zero. A test of anomaly cancellation based on the first row alone would fail.</p>
+
+<p>There is a useful check on the generator in the bulk. In the family of Appendix A.1, the triple intersection of the coordinate divisor \(D_{z_3}\) differs from the desired linking number by a factor of eight. Doubling the divisor accounts for that factor. For the order-five member, the resulting characteristic integral for \(2D_{z_3}\) vanishes, in agreement with the first row.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=26">§5.1, eqs. (5.5), (5.9) and Table 1, pp. 25–28</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=50">Appendix A.1, eqs. (A.6)–(A.12), p. 49</a></p>
+</section>
+<section aria-labelledby="quadratic-refinement">
+<h2 id="quadratic-refinement"><a href="#quadratic-refinement"><span class="num" aria-hidden="true">05</span>What does a quadratic refinement add in seven dimensions?</a></h2>
+<p>For maximally supersymmetric seven-dimensional Yang–Mills theory with gauge group \(SU(N)\), a center background changes the quantization of instanton number. The instanton density couples to a three-form potential for a continuous two-form symmetry. Its mixed anomaly with the center one-form symmetry gives an eight-dimensional term proportional to \(H_4 B_2^2\), with \(H_4\) the shifted four-form field strength of §2.1. Here the dependence on the center background is quadratic.</p>
+
+<p>The M-theory geometry is now \(\mathbb C^2/\mathbb Z_N\) with weights \((1,N-1)\). A tempting prescription would be to evaluate the linking form of the three-dimensional link on the same torsion class twice and divide by two. But an integer change of representative could then change the answer by a half. The spin structure inherited from the higher-dimensional theory enters precisely at this step.</p>
+
+<p>With the paper’s spin and generator choices, subtracting the untwisted reduced invariant from the twisted one cancels the part of the index density independent of the bundle. For \(t=c_1(L)\) this gives a function \(\mathcal Q\) with</p>
+
+<p>\[
+\begin{aligned}
+\mathcal Q(t)&amp;=\tfrac12\big(\eta^{\bar\partial}_L-\eta^{\bar\partial}_{\varnothing}\big),\\
+\mathcal Q(t+t')-\mathcal Q(t)-\mathcal Q(t')&amp;=\ell(t,t')\pmod 1 .
+\end{aligned}
+\]</p>
+
+<p>Thus the linking pairing \(\ell\) measures the cross term. The refinement also assigns a phase to an individual charge. At charge one we find \(-(N-1)/(2N)\) modulo one, in agreement with the gauge theory computation. The rational sum of exceptional curves in <a href="../2203.10022/index.html">Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</a>, eq. (3.7), supplies the corresponding divisor representative in a resolution. Equation (4.34) makes the comparison explicit.</p>
+
+<p>The same subtraction has a six-dimensional application. In type IIA on an isolated nonsupersymmetric four-dimensional orbifold, the continuous symmetry is now a one-form symmetry. Its background is a two-form \(C_2\). The field strength \(G_3=dC_2\) replaces the four-form in the inflow term, giving the seven-dimensional coupling \(\alpha_L\int G_3 B_2^2\). We evaluate this mixed anomaly at the initial orbifold geometry of a background unstable to tachyon condensation. The earlier analysis of <a href="../2404.17639/index.html">non-supersymmetric orbifolds</a> explains why one can pose a symmetry question at that stage. A related issue arises in the <a href="../2504.10484/index.html">study of string backgrounds with discrete torsion</a>, where strata of the link enter the calculation of charges. The comparison is methodological. Even if two backgrounds yield the same charge group, computing the anomaly requires additional information about the phase assigned to a twist.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=17">§4.1, eqs. (4.1)–(4.14), pp. 16–18</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=20">Eqs. (4.20)–(4.34), pp. 19–22</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=24">§4.2, eq. (4.35), p. 23</a></p>
+</section>
+<section aria-labelledby="stabilizers">
+<h2 id="stabilizers"><a href="#stabilizers"><span class="num" aria-hidden="true">06</span>Which twists measure the five-dimensional symmetry when the link is singular?</a></h2>
+<p>A character must act trivially on every stabilizer to define an ordinary line bundle over the quotient. A loop in the smooth part of the link may contract when a singular circle is restored. A flat bundle that extends across that circle must have trivial holonomy around the loop. The same restriction appears in the line charges. As in <a href="https://arxiv.org/abs/2201.08372">Higher Symmetries of 5d Orbifold SCFTs</a> by Del Zotto, Heckman, Meynet, Moscrop and Zhang, one takes the abelianization of \(\Gamma/\Gamma_{\rm fix}\), where \(\Gamma_{\rm fix}\) is generated by elements with fixed points. Its character group acts on the electric lines.</p>
+
+<p>For a faithful cyclic action in \(SU(3)\) of weights \(m_i\), set \(g_i=\gcd(N,m_i)\) and \(g=g_1g_2g_3\). The allowed charges are multiples of \(g\) in \(\mathbb Z_N\). The intrinsic one-form symmetry has order \(N/g\). A separate restriction applies to the sum itself. Keep only group elements that have no eigenvalue one on \(\mathbb C^3\).</p>
+
+<p>For example, take weights \((1,1,2n-2)\) modulo \(2n\), with \(n\geq 2\). The order-two element fixes the circle \(z_1=z_2=0\) on the sphere. The character is ordinary precisely for even \(Q\). In the sum one omits \(k=0,n\), irrespective of \(Q\). The distinction between charges and summation indices will matter when we allow more general twists.</p>
+
+<p>A toric resolution smooths the boundary and adds free classes associated with the flavor algebra. One can identify the torsion classes on the two sides. Comparing the spectral sum on the singular link with bulk integrals for the corresponding bundles gives agreement in the toric tests, including the family in Appendix A.2. This agreement is evidence for (5.38). The non-toric computations in §5.3, including examples related to binary polyhedral groups, assume that it persists.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=34">§5.2.1, eqs. (5.35)–(5.42) and Table 2, pp. 33–35</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=40">§5.3, Tables 3–6, pp. 39–43</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=52">Appendix A.2, pp. 51–54</a></p>
+</section>
+<section aria-labelledby="flavor-instantons">
+<h2 id="flavor-instantons"><a href="#flavor-instantons"><span class="num" aria-hidden="true">07</span>Where does the mixed anomaly with flavor instantons come from?</a></h2>
+<p>A fixed circle on the link extends to a noncompact singular locus in the cone. The transverse singularity of type \(A_{g_k-1}\) carries a seven-dimensional gauge theory. From the five-dimensional perspective its gauge algebra supplies a flavor algebra \(\mathfrak{su}(g_k)\). Excising a small tube around the circle separates the region accessible to eleven-dimensional supergravity from this localized sector.</p>
+
+<p>The localized Wess–Zumino term couples the three-form \(C_3\) to the instanton density of the gauge field. Its reduction gives a six-dimensional coupling of \(B_2\) to \(\mathrm{Tr}(F_k^2)/(8\pi^2)\). The coefficient measures how the class \(t_2\) defining the twist links with the class \(t_4^{(ij)}\) dual to the circle. For the generator of charge \(q\) in §5.2.1 and distinct \(i,j,k\),</p>
+
+<p>\[
+\delta_k=\ell(t_4^{(ij)},t_2)=\frac{qg_i g_j}{N}\pmod 1 .
+\]</p>
+
+<p>In the order-\(2n\) family just discussed, \(q=-2\) and \(g_1=g_2=1\). Hence the coefficient for the third axis is \(-1/n\) modulo one. This calculation uses the physical coupling on the singular locus.</p>
+
+<p>For a flavor algebra with a cubic invariant, a second local term involves \(\mathrm{Tr}(F_k^3)\). Transport around the circle acts on the transverse geometry. The resulting flat connection enters this term and gives \(\epsilon_k=m_k/N\) in the cyclic examples of (5.49). Such a cubic invariant is absent for \(\mathfrak{su}(2)\) and for the \(D\) and \(E\) algebras.</p>
+
+<p><a href="../2203.10102/index.html">Cutting and gluing the orbifold</a> relates the line charges on the complement to those of the localized sectors. In <a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a>, eqs. (4.39)–(4.40), two intrinsic classes can be paired with a third class on the complement. Restricting all three entries to the intrinsic symmetry gives \(6\beta\) on the generators. The <a href="../../research/symtft/index.html#inflow">extended anomaly pairing</a> explains what that restriction can discard.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=33">§5.2, eqs. (5.31)–(5.34), pp. 32–33</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=36">§5.2.1, eqs. (5.43)–(5.49), pp. 35–36</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=44">§5.3, p. 43</a></p>
+</section>
+<section aria-labelledby="orbifold-twists">
+<h2 id="orbifold-twists"><a href="#orbifold-twists"><span class="num" aria-hidden="true">08</span>What can an orbifold bundle detect that an ordinary bundle misses?</a></h2>
+<p>Allow the stabilizer to act on the fiber. In the order-\(2n\) family we can now use odd charges. Equation (5.55) contains terms depending on \((-1)^Q\), invisible as a distinction on the even subgroup. For \(n=2\), the ordinary charges \(0,2\) both give zero. The orbifold twist of charge \(-1\) gives \(1/8\). The extra spectral information is explicit. In particular, even a complete table for the ordinary line bundles on this link would miss a nonzero phase.</p>
+
+<p>Its interpretation is conjectural. We propose that the function \(R\mapsto\tfrac12\eta(D_{V_R})\bmod 1\) on representations of \(\Gamma\) encodes the anomalies involving the one-form and non-Abelian flavor symmetries of the coupled system. One test would be to recover the coefficients of (5.56) with independent backgrounds for the centers of the seven-dimensional sectors. The separate calculation of the flavor instanton coupling gives a quantity against which to check such a proposal.</p>
+
+<p>A subsequent calculation offers a useful comparison. In <a href="https://arxiv.org/abs/2605.30354">Quiver Approach to Symmetry Theories</a>, Chakrabhavi, Cvetič, Heckman and Meynet extract a relative spectral invariant from a difference of entries in a quiver Hilbert series. For the same order-five example, their §5.1, eq. (5.13), gives \(1/5\) for their chosen node shift. This is one of the four values above. Comparing individual coefficients also requires identifying which character corresponds to the shift.</p>
+
+<p>Beyond global quotients, §6 proposes replacing the representation ring by \(K^0(Y)\). Giving this proposal a precise physical interpretation requires identifying which classes describe the intrinsic theory and which involve the other strata. A particularly sharp test arises when the intrinsic one-form symmetry is trivial. Its restriction then contains no information with which to distinguish different fixed points. Can the unrestricted spectral function distinguish them?</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2512.17906v2#page=38">§5.2.2, eqs. (5.51)–(5.57), pp. 37–39</a> · <a href="https://arxiv.org/pdf/2512.17906v2#page=44">§§5.3–6, eqs. (5.66), (6.4)–(6.5), pp. 43–45</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2512.17906v2">arXiv:2512.17906v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/2112.02092">Symmetry TFTs from String Theory</a><br>Fabio Apruzzi, Federico Bonetti, Iñaki García Etxebarria, Saghar S. Hosseini, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2112.02092">arXiv:2112.02092</a></li>
+<li><a href="https://doi.org/10.1093/qmath/han016">Eta-Invariants from Molien Series</a><br>A. Degeratu · <a href="https://doi.org/10.1093/qmath/han016">DOI 10.1093/qmath/han016</a></li>
+<li><a href="../2203.10022/index.html">Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</a><br>Max Hübner, David R. Morrison, Sakura Schäfer-Nameki, Yi-Nan Wang · <a href="https://arxiv.org/abs/2203.10022">arXiv:2203.10022</a></li>
+<li><a href="../2404.17639/index.html">Generalized Symmetries of Non-Supersymmetric Orbifolds</a><br>Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2404.17639">arXiv:2404.17639</a></li>
+<li><a href="../2504.10484/index.html">Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds</a><br>Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2504.10484">arXiv:2504.10484</a></li>
+<li><a href="https://arxiv.org/abs/2201.08372">Higher Symmetries of 5d Orbifold SCFTs</a><br>Michele Del Zotto, Jonathan J. Heckman, Shani Nadir Meynet, Robert Moscrop, Hao Y. Zhang · <a href="https://arxiv.org/abs/2201.08372">arXiv:2201.08372</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+<li><a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2408.12600">arXiv:2408.12600</a></li>
+<li><a href="https://arxiv.org/abs/2605.30354">Quiver Approach to Symmetry Theories</a><br>Vivek Chakrabhavi, Mirjam Cvetič, Jonathan J. Heckman, Shani Meynet · <a href="https://arxiv.org/abs/2605.30354">arXiv:2605.30354</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner. <cite>Extra-Dimensional η-Invariants and Anomaly Theories</cite>. <a href="https://arxiv.org/abs/2512.17906">arXiv:2512.17906</a> (2025).</p>
+<div class="citebar"><a href="2512.17906.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Cvetic:2025lat,
+    author = {Cveti{\v{c}}, Mirjam and Donagi, Ron and Heckman, Jonathan J. and H{\&#34;u}bner, Max},
+    title = &#34;{Extra-Dimensional {\ensuremath{\eta}}-Invariants and Anomaly Theories}&#34;,
+    eprint = &#34;2512.17906&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    month = &#34;12&#34;,
+    year = &#34;2025&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/3094501">INSPIRE</a> · First submitted <time datetime="2025-12-19">19 December 2025</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

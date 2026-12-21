@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5d SCFTs from (Eₙ,Eₘ) Conformal Matter | Max Hübner</title>
+<meta name="description" content="How collisions of unequal exceptional fibers give rank 10, 18 and 20 Kaluza–Klein theories, and how curve flops generate five-dimensional fixed points.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2006.01694/">
+<meta name="citation_title" content="5d SCFTs from (Eₙ,Eₘ) Conformal Matter">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_publication_date" content="2020/12/02">
+<meta name="citation_arxiv_id" content="2006.01694">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2006.01694">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1007/JHEP12(2020)014">
+<meta name="citation_journal_title" content="Journal of High Energy Physics">
+<meta name="citation_volume" content="2020">
+<meta name="citation_issue" content="12">
+<meta name="citation_firstpage" content="014">
+<meta name="citation_online_date" content="2020/12/02">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2006.01694/#article", "@type": "ScholarlyArticle", "abstract": "We determine 5d $\\mathcal{N}=1$ SCFTs originating from 6d $(E_n,E_m)$ conformal matter theories with $n\\neq m$ by circle reduction and mass deformations. The marginal geometries are constructed and we derive their combined fiber diagrams (CFDs). The CFDs allow for an enumeration of descendant SCFTs obtained by decoupling matter hypermultiplets and a description of candidate weakly coupled quivers.", "author": [{"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}], "datePublished": "2020-12-02", "description": "How collisions of unequal exceptional fibers give rank 10, 18 and 20 Kaluza–Klein theories, and how curve flops generate five-dimensional fixed points.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2006.01694v1", "encodingFormat": "application/pdf"}, "headline": "5d SCFTs from (Eₙ,Eₘ) Conformal Matter", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2006.01694"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1007/JHEP12(2020)014"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2020", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Journal of High Energy Physics"}, "volumeNumber": "2020"}, "issueNumber": "12"}, "name": "5d SCFTs from (Eₙ,Eₘ) Conformal Matter", "pagination": "014", "sameAs": ["https://arxiv.org/abs/2006.01694", "https://inspirehep.net/literature/1798960", "https://doi.org/10.1007/JHEP12(2020)014"], "url": "https://www.max-hubner.com/papers/2006.01694/", "version": "arXiv:2006.01694v1"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#circle-reduction"><span aria-hidden="true">01</span>Circle reduction</a>
+<a href="#nonflat-fiber"><span aria-hidden="true">02</span>Coulomb rank</a>
+<a href="#cartan-fibers"><span aria-hidden="true">03</span>Cartan fibers</a>
+<a href="#irreducible-curves"><span aria-hidden="true">04</span>Irreducible curves</a>
+<a href="#flops-and-masses"><span aria-hidden="true">05</span>Flops and masses</a>
+<a href="#descendant-diagrams"><span aria-hidden="true">06</span>Descendant diagrams</a>
+<a href="#symplectic-quiver"><span aria-hidden="true">07</span>The symplectic quiver</a>
+<a href="#gauge-phases"><span aria-hidden="true">08</span>Gauge theory phases</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/geometry/index.html#group-2006.01694">Geometric engineering and anomalies</a></nav>
+<article>
+<header>
+<h1>5d SCFTs from (Eₙ,Eₘ) Conformal Matter</h1>
+<p class="authors">Max Hübner</p>
+<p class="journal"><cite>Journal of High Energy Physics</cite> <strong>2020</strong> (12), 014 (2020)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2006.01694">arXiv:2006.01694</a>
+<a href="https://arxiv.org/pdf/2006.01694v1">PDF · v1</a>
+<a href="https://inspirehep.net/literature/1798960">INSPIRE</a>
+<a href="https://doi.org/10.1007/JHEP12(2020)014">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">The three collisions of unequal exceptional fibers give five-dimensional Kaluza–Klein theories of Coulomb rank 10, 18 and 20 for (E₆, E₇), (E₆, E₈) and (E₇, E₈), respectively. Max Hübner constructs the corresponding resolved Calabi–Yau threefolds and derives a combined fiber diagram for each collision. Each diagram has two rational curves of self-intersection −1 from which a mass deformation can begin. Iterating the curve transitions gives the reported counts of 90, 196 and 225 diagrams in the three families. The same geometry constrains weakly coupled descriptions. For (E₆, E₇), five quivers of maximal depth satisfy the tests on ranks, matter and flavor symmetry. Establishing a gauge theory phase for each candidate requires additional geometric information.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#circle-reduction">Why start a search for five-dimensional fixed points in six dimensions?</a></li><li><a href="#nonflat-fiber">How does a non-flat fiber determine the Coulomb rank?</a></li><li><a href="#cartan-fibers">Which Cartan fibers contribute to the flavor symmetry?</a></li><li><a href="#irreducible-curves">How do the individual surfaces give a combined fiber diagram?</a></li><li><a href="#flops-and-masses">Which flops decouple a hypermultiplet?</a></li><li><a href="#descendant-diagrams">How does one curve removal generate further mass deformations?</a></li><li><a href="#symplectic-quiver">Why do two rank-five symplectic gauge nodes survive the quiver tests?</a></li><li><a href="#gauge-phases">What would establish a weakly coupled gauge theory phase?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2006.01694v1">arXiv:2006.01694v1</a> · <time datetime="2020-06-02">2 June 2020</time></p>
+<p>We determine 5d $\mathcal{N}=1$ SCFTs originating from 6d $(E_n,E_m)$ conformal matter theories with $n\neq m$ by circle reduction and mass deformations. The marginal geometries are constructed and we derive their combined fiber diagrams (CFDs). The CFDs allow for an enumeration of descendant SCFTs obtained by decoupling matter hypermultiplets and a description of candidate weakly coupled quivers.</p>
+</section>
+<section aria-labelledby="circle-reduction">
+<h2 id="circle-reduction"><a href="#circle-reduction"><span class="num" aria-hidden="true">01</span>Why start a search for five-dimensional fixed points in six dimensions?</a></h2>
+<p>One can specify the six-dimensional theory before choosing any gauge theory description in five dimensions. Consider two noncompact components of the discriminant of an elliptic fibration. Each carries an exceptional singularity, and the two components intersect transversely. At their intersection the fiber degenerates further. The degrees of freedom localized there constitute an interacting sector of six-dimensional conformal matter. In this paper I take the two exceptional types to be different.</p>
+
+<p>The first step is to put the six-dimensional theory on a circle. The result has eight supercharges and a Kaluza–Klein scale set by the radius. In the terminology of the paper this is the <em>marginal theory</em>. It retains a six-dimensional ultraviolet completion. A suitable mass deformation can decouple a hypermultiplet and lead to an intrinsically five-dimensional superconformal field theory (SCFT). Continuing the procedure generates a family of fixed points from one starting geometry.</p>
+
+<p>M-theory and F-theory give complementary descriptions of the circle reduction. The singular elliptic threefold specifies the F-theory construction. A crepant resolution, which preserves the canonical class, gives a description in M-theory on the Coulomb branch. Kähler parameters control the areas of curves and hence the masses of particles from wrapped membranes. This is the reason a question about changing the mass of a particle can be answered by following a curve through a sequence of resolutions.</p>
+
+<p>The cubic part of the Coulomb branch prepotential provides a useful check on this dictionary. If \(\phi^i\) are the Kähler parameters dual to compact divisors, the contribution is</p>
+
+<p>\[
+\mathcal F_{\mathrm{cubic}}=\frac16
+\sum_{i,j,k}(S_i\cdot S_j\cdot S_k)\,\phi^i\phi^j\phi^k .
+\]</p>
+
+<p>In a gauge theory description the same cubic terms receive contributions from massive vector multiplets and hypermultiplets. Their contributions depend on the signs of the masses in the chosen chamber. This explains why a change of chamber can alter intersection numbers even when the underlying fixed point stays the same.</p>
+
+<p>The starting point is the construction of <a href="https://arxiv.org/abs/1407.6359">six-dimensional conformal matter by Del Zotto, Heckman, Tomasiello and Vafa</a>. The <a href="../../research/geometry/index.html#collisions">geometric engineering note</a> places these exceptional collisions alongside other applications of resolved fibers. Here the task is to extract the whole set of allowed curve removals from each marginal geometry.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=2">§§1–2, eq. (2.1), pp. 2–4</a> · <a href="https://arxiv.org/pdf/2006.01694v1#page=5">§2.1, Fig. 1 and eqs. (2.2)–(2.5), p. 5</a></p>
+</section>
+<section aria-labelledby="nonflat-fiber">
+<h2 id="nonflat-fiber"><a href="#nonflat-fiber"><span class="num" aria-hidden="true">02</span>How does a non-flat fiber determine the Coulomb rank?</a></h2>
+<p>Over a generic point of the base the elliptic fiber is a complex curve. In the resolutions used here the exceptional locus over the collision contains entire complex surfaces. This jump in fiber dimension is what makes the fibration non-flat. Each irreducible compact surface \(S_k\) contributes a Coulomb parameter. The rank calculation therefore requires knowing which divisors of the resolved ambient space actually cut out surfaces on the threefold.</p>
+
+<p>Take coordinates \(u,v\) on the base, and write the Tate coefficients as \(a_i=b_i u^{p_i}v^{q_i}\) for \(i=1,2,3,4,6\). The two lists of vanishing orders specify the two exceptional fibers. Blow up the origin, introducing an exceptional coordinate \(\epsilon\), and rescale the fiber coordinates \(x,y\) with weights two and three. After removing the common factor \(\epsilon^6\), the coefficient multiplying the corresponding Tate monomial carries the power</p>
+
+<p>\[
+\epsilon^{p_i+q_i-i}.
+\]</p>
+
+<p>For example, the third coefficient in the \(E_6,E_7\) collision has orders two and three. Its residual power is two. The base blowup separates the two original divisors. Further blowups resolve each exceptional fiber and then loci involving the newly introduced coordinates. These last blowups are essential to the rank count.</p>
+
+<p>In the rank-ten example the potential compact components are labelled by \(\epsilon,\delta_2,\ldots,\delta_{11}\). The projective relations exclude \(\delta_2=0\) on the resolved hypersurface. The other ten loci give irreducible surfaces. Applying the same test to the two collisions involving \(E_8\) gives the following counts.</p>
+
+<table>
+<caption>Compact surfaces over the collision in the resolutions of §2.3.</caption>
+<thead><tr><th scope="col">Collision</th><th scope="col">Potential components</th><th scope="col">Excluded loci</th><th scope="col">Rank</th></tr></thead>
+<tbody>
+<tr><th scope="row">\(E_6,E_7\)</th><td>11</td><td>1</td><td>10</td></tr>
+<tr><th scope="row">\(E_6,E_8\)</th><td>21</td><td>3</td><td>18</td></tr>
+<tr><th scope="row">\(E_7,E_8\)</th><td>24</td><td>4</td><td>20</td></tr>
+</tbody>
+</table>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=6">§§2.2–2.3, eqs. (2.7)–(2.18), pp. 6–9</a></p>
+</section>
+<section aria-labelledby="cartan-fibers">
+<h2 id="cartan-fibers"><a href="#cartan-fibers"><span class="num" aria-hidden="true">03</span>Which Cartan fibers contribute to the flavor symmetry?</a></h2>
+<p>A Cartan divisor \(D_{\alpha_i}^{(u)}\) is fibered by rational curves over the corresponding component of the discriminant. I call its fiber a flavor curve when the full fiber at the collision lies in the union \(S=\bigcup_k S_k\) of compact surfaces. Individual pieces of a fiber can lie on different surfaces. Inspecting one component at a time can therefore miss a simple root.</p>
+
+<p>To test containment, pull back the divisor \(v=0\) transverse to the chosen discriminant component. Its intersection with \(D_{\alpha_i}^{(u)}\) supplies a full fiber. Intersecting once more with that Cartan divisor gives the diagonal entry of the negative Cartan matrix, here \(-2\). The pullback splits into compact surfaces with multiplicities \(\xi_k^{(v)}\) and divisors associated with the other exceptional fiber. The compact part accounts for the complete curve precisely when</p>
+
+<p>\[
+I_{ik}=(D_{\alpha_i}^{(u)})^2\cdot S_k,\qquad
+\sum_k \xi_k^{(v)} I_{ik}=-2 .
+\]</p>
+
+<p>For the actual computation it is convenient to work one dimension higher. A triple intersection on the threefold is a fourfold intersection in the ambient space with the class of the proper transform of the hypersurface as the last entry. Each blowup produces a projective relation. The coordinates in that relation cannot all vanish together, so the corresponding product of divisor classes vanishes. These relations reduce the mixed intersections needed in the test.</p>
+
+<p>The multiplicities come from the powers of the exceptional coordinates in the total transform of \(v\). Choosing a divisor over \(v=0\) instead exchanges \(u\) and \(v\) in this test. Only a small part of the full triple intersection ring is needed.</p>
+
+<p>For a concrete example, take the \(v_7\) column of the first matrix in (2.33). The surfaces labelled by \(\epsilon\) and \(\delta_6\) each contribute \(-1\), both with weight one. Neither surface contains the full fiber by itself. Their contributions add to \(-2\), just as for the \(v_8\) column where a single surface contributes the entire answer. All the Cartan columns pass the test in the three marginal geometries.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=9">§§2.4–2.5, eqs. (2.23)–(2.33), pp. 9–12</a></p>
+</section>
+<section aria-labelledby="irreducible-curves">
+<h2 id="irreducible-curves"><a href="#irreducible-curves"><span class="num" aria-hidden="true">04</span>How do the individual surfaces give a combined fiber diagram?</a></h2>
+<p>The triple intersections \(D_p\cdot D_q\cdot S_k\) give the intersection matrix of the curves cut out by ambient divisors on a particular surface. In M-theory these curves carry electrically charged particles from wrapped M2-branes. An M5-brane wrapped on the surface itself gives a magnetically charged string. The masses of particles and tensions of strings can both vanish when the compact locus collapses.</p>
+
+<p>A divisor restriction need not describe just one particle charge that generates the cone of effective curves. To see the issue, consider the adjunction formula on a smooth surface,</p>
+
+<p>\[
+2p_a(C)-2=C^2+K_{S_k}\cdot C .
+\]</p>
+
+<p>Some restrictions in Fig. 2 have negative arithmetic genus. This signals that the corresponding divisor cannot be a single reduced irreducible curve. Two distinct restrictions with negative mutual intersection also require a common component. I determine the decomposition by restricting the hypersurface equation to the relevant loci. For example, on \(S_3\) the restriction labelled by \(\delta_7\) has class \(2C_1+2C_2+C_3\), while the restriction labelled by \(\delta_9\) has class \(C_1+2C_2\). They share two generators, with different multiplicities.</p>
+
+<p>The surface degrees provide another check. By adjunction in a Calabi–Yau threefold the restriction of \(S_k\) to itself represents \(K_{S_k}\). Thus \(S_k^3=K_{S_k}^2\). Initially \(S_1\) has degree \(-1\), as expected for the plane blown up ten times. Moving seven curves away from it raises its degree to six. In this phase the resulting surface is the plane blown up three times. Equations (2.36) and (2.40) describe these two stages of the same calculation.</p>
+
+<p>The <a href="https://arxiv.org/abs/1906.11820">combined fiber diagrams introduced by Apruzzi, Lawrie, Lin, Schäfer-Nameki and Wang</a> collect the relevant curves across the surfaces. The graph records rational flavor curves of self-intersection \(-2\), the floppable rational \((-1)\)-curves and, in these examples, a curve of self-intersection zero. Curves along which two compact surfaces are glued are excluded. The resulting diagram retains the intersections needed for a mass flow, even when the distribution of curves among the surfaces changes.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=12">§2.6, Figs. 2–5 and eqs. (2.34)–(2.41), pp. 12–18</a> · <a href="https://arxiv.org/pdf/2006.01694v1#page=18">§2.7, pp. 18–21</a></p>
+</section>
+<section aria-labelledby="flops-and-masses">
+<h2 id="flops-and-masses"><a href="#flops-and-masses"><span class="num" aria-hidden="true">05</span>Which flops decouple a hypermultiplet?</a></h2>
+<p>The distinction is where the curve goes. A flop can move a rational curve from one compact surface into another. In the first surface one blows down the curve and in the second one performs the corresponding blowup. This changes the phase on the Coulomb branch. The curve remains in the compact geometry and the combined fiber diagram stays the same.</p>
+
+<p>Such changes of phase can make a particle visible as an individual curve. For the \(E_6,E_7\) collision one of the two relevant \((-1)\)-curves is already visible on \(S_1\) as the restriction of the section \(w=0\). The other requires more work. Figure 6 follows parts of the fibers labelled \(v_2\) and \(u_4\) across intermediate surfaces. At the end of the sequence the curve labelled \(C_5\) on \(S_9\) appears with self-intersection \(-1\) and meets both fibers.</p>
+
+<p>There is a useful check which does not require drawing all these intermediate configurations. Sum the intersections \(D_z^2\cdot S_k\) over the compact components for each of the three fiber coordinates. In all three marginal geometries the sums for \(x,y,w\) are respectively \(0,-1,-1\). The surface diagrams supply the information about which flavor curves meet the two rational curves.</p>
+
+<p>For the mass deformation I instead flop one of these curves <em>out</em> of the compact union. Its normal bundle in the threefold is \(\mathcal O(-1)\oplus\mathcal O(-1)\). The resulting compact locus can collapse without the particle associated with this curve. Its diagram has lost a vertex, and the intersections among the remaining vertices have changed. This is the transition to a descendant.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=15">§2.6, eqs. (2.37)–(2.40), pp. 15–16</a> · <a href="https://arxiv.org/pdf/2006.01694v1#page=19">§§2.7–3.1, Figs. 6–9 and eqs. (2.42)–(2.43), pp. 19–21</a></p>
+</section>
+<section aria-labelledby="descendant-diagrams">
+<h2 id="descendant-diagrams"><a href="#descendant-diagrams"><span class="num" aria-hidden="true">06</span>How does one curve removal generate further mass deformations?</a></h2>
+<p>Label a vertex \(C_j\) by its self-intersection \(n_j\) and genus \(g_j\), and let \(m_{ij}=C_i\cdot C_j\). After removing a rational \((-1)\)-curve \(C_i\), the new intersection of distinct surviving curves is</p>
+
+<p>\[
+m'_{jk}=m_{jk}+m_{ij}m_{ik}.
+\]</p>
+
+<p>All the points at which a curve met the contracted curve now map to the contraction point. Thus two curves that were disjoint can acquire an intersection. The same geometry changes the self-intersection and the arithmetic genus of a surviving curve,</p>
+
+<p>\[
+n'_j=n_j+m_{ij}^2,\qquad
+g'_j=g_j+\frac{m_{ij}(m_{ij}-1)}2 .
+\]</p>
+
+<p>Consider the right-hand \((-1)\)-curve in Fig. 7 for \(E_6,E_7\). It meets two disjoint rational \((-2)\)-curves once each. Removing it raises both self-intersections to \(-1\), leaves the genera zero and produces one edge between the two curves. The original left-hand \((-1)\)-curve is unaffected. Figure 10 therefore has three rational \((-1)\)-curves to consider at the next step. If a surviving curve met the contracted one twice, its genus would increase by one. Keeping the genus label prevents a subsequent removal based on self-intersection alone.</p>
+
+<p>Iterating these rules until no admissible vertex remains gives the three families of diagrams. Equation (3.3) reports 90 for \(E_6,E_7\), 196 for \(E_6,E_8\) and 225 for \(E_7,E_8\). The numbers refer to diagrams obtained in the mass deformation analysis. Different sequences of removals can reach the same diagram. Flows triggered by Higgs branch expectation values would require a separate analysis.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=20">§2.7, Figs. 7–9, pp. 20–21</a> · <a href="https://arxiv.org/pdf/2006.01694v1#page=22">§3.1, Fig. 10 and eqs. (3.1)–(3.3), pp. 22–23</a></p>
+</section>
+<section aria-labelledby="symplectic-quiver">
+<h2 id="symplectic-quiver"><a href="#symplectic-quiver"><span class="num" aria-hidden="true">07</span>Why do two rank-five symplectic gauge nodes survive the quiver tests?</a></h2>
+<p>A proposed weakly coupled description must reproduce both the Coulomb rank and the rank of the global symmetry, including topological symmetries. It must also admit the relevant mass deformations. The box graphs of the extended Coulomb branch give subdiagrams which must fit inside the marginal diagram. When several such subdiagrams are used, they must be disjoint and have no intersections with each other.</p>
+
+<p>For \(E_6,E_7\) I first consider maximal depth, meaning the largest matter content in this search. One embedding displays \(SO(10)\times SO(12)\). It suggests five fundamentals on a symplectic node and six on another. Connect the two nodes by one full bifundamental hypermultiplet. The two topological \(U(1)\) factors and the \(SU(2)\) rotating the bifundamental half-hypermultiplets bring the total flavor rank to \(5+6+2+1=14\), as required.</p>
+
+<p>The <a href="https://arxiv.org/abs/1705.05836">single-node matter bounds of Jefferson, Kim, Vafa and Zafrir</a> give a second test. From the viewpoint of either symplectic node the bifundamental supplies as many fundamentals as the dimension of the other defining representation. Denoting the two ranks by \(n_1,n_2\), the conditions are</p>
+
+<p>\[
+\begin{aligned}
+2n_2+5 &amp;\leq 2n_1+6,\\
+2n_1+6 &amp;\leq 2n_2+6,\\
+n_1+n_2 &amp;=10.
+\end{aligned}
+\]</p>
+
+<p>The first inequality implies \(n_2\leq n_1\) by integrality. The second gives the reverse inequality. Hence the only solution with this matter and link is</p>
+
+<p>\[
+5F-\mathrm{Sp}(5)-\mathrm{Sp}(5)-6F .
+\]</p>
+
+<p>Decoupling one fundamental on either end gives two different classical flavor groups. Both embed at the level of Lie algebras into the enhanced symmetry of the first descendant. Allowing an intermediate orthogonal node linked by half-hypermultiplets gives four further candidates, one with \(SO(10)\) and three with \(SO(8)\).</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=23">§§3.2–3.3, Figs. 11–12 and Tables 1–2, pp. 23–27</a> · <a href="https://arxiv.org/pdf/2006.01694v1#page=25">Eqs. (3.5)–(3.14), pp. 25–28</a></p>
+</section>
+<section aria-labelledby="gauge-phases">
+<h2 id="gauge-phases"><a href="#gauge-phases"><span class="num" aria-hidden="true">08</span>What would establish a weakly coupled gauge theory phase?</a></h2>
+<p>One needs rulings of the compact surfaces which are compatible where the surfaces meet. These give families of curves that can shrink together in the gauge theory limit. The particular resolutions used to derive the marginal diagrams do not admit such simultaneous rulings. The five quivers in (3.14) therefore remain candidates. Some also pass analogous tests for descendants of equal \(E_7,E_7\) conformal matter. This illustrates how much information can still be missing after matching the ranks and visible symmetries.</p>
+
+<p>Some proposed interiors can already be excluded. For example, inserting an \(F_4\) gauge node between the symplectic nodes leaves six units of gauge rank for the two ends. Their half-hypermultiplets then supply six copies of the \(\mathbf{26}\) from the viewpoint of \(F_4\), exceeding the bound of three in Table 2.</p>
+
+<p>For the two collisions involving \(E_8\), the maximal-depth end nodes already exhaust the available flavor rank. Connecting them by a full hypermultiplet would add a further symmetry. At submaximal depth the search with connected interior instead yields 47 linear candidates and two branched candidates for \(E_6,E_8\). For \(E_7,E_8\) the linear ansatz in (3.26) admits 45 integer tuples. These are counts of solutions to constraints on quivers, distinct from the counts of fixed-point diagrams.</p>
+
+<p>Later work gives useful comparisons. In <a href="../2203.10022/index.html">the study of elliptic fibrations and generalized symmetries</a>, intersections with matter curves test whether a proposed center generator survives screening. The <a href="../2203.10102/index.html">cutting and gluing analysis</a> determines diagonal flavor quotients for equal ADE factors on the partially resolved tensor branch. The <a href="../../research/branes/index.html#shared-flavor">example of several sectors sharing a flavor locus</a> in <a href="../2307.13027/index.html">the compactification analysis</a> shows how gauging that locus identifies line charges. These calculations address global forms and charges in different geometries. For the unequal collisions studied here the remaining geometric question is which alternative resolutions realize the required families of shrinking curves.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2006.01694v1#page=28">§3.3, eqs. (3.11)–(3.26), pp. 28–31</a> · <a href="https://arxiv.org/pdf/2006.01694v1#page=31">§4, pp. 31–32</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2006.01694v1">arXiv:2006.01694v1</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/1407.6359">6d Conformal Matter</a><br>Michele Del Zotto, Jonathan J. Heckman, Alessandro Tomasiello, Cumrun Vafa · <a href="https://arxiv.org/abs/1407.6359">arXiv:1407.6359</a></li>
+<li><a href="https://arxiv.org/abs/1906.11820">5d Superconformal Field Theories and Graphs</a><br>Fabio Apruzzi, Craig Lawrie, Ling Lin, Sakura Schäfer-Nameki, Yi-Nan Wang · <a href="https://arxiv.org/abs/1906.11820">arXiv:1906.11820</a></li>
+<li><a href="https://arxiv.org/abs/1705.05836">Towards Classification of 5d SCFTs: Single Gauge Node</a><br>Patrick Jefferson, Hee-Cheol Kim, Cumrun Vafa, Gabi Zafrir · <a href="https://arxiv.org/abs/1705.05836">arXiv:1705.05836</a></li>
+<li><a href="../2203.10022/index.html">Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</a><br>Max Hübner, David R. Morrison, Sakura Schäfer-Nameki, Yi-Nan Wang · <a href="https://arxiv.org/abs/2203.10022">arXiv:2203.10022</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+<li><a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2307.13027">arXiv:2307.13027</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Max Hübner. <cite>5d SCFTs from (Eₙ,Eₘ) Conformal Matter</cite>. Journal of High Energy Physics <strong>2020</strong> (12), 014 (2020). <a href="https://doi.org/10.1007/JHEP12(2020)014">10.1007/JHEP12(2020)014</a></p>
+<div class="citebar"><a href="2006.01694.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Hubner:2020uvb,
+    author = &#34;Hubner, Max&#34;,
+    title = &#34;{5d SCFTs from (E$_{n}$, E$_{m}$) conformal matter}&#34;,
+    eprint = &#34;2006.01694&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1007/JHEP12(2020)014&#34;,
+    journal = &#34;JHEP&#34;,
+    volume = &#34;12&#34;,
+    pages = &#34;014&#34;,
+    year = &#34;2020&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/1798960">INSPIRE</a> · First submitted <time datetime="2020-06-02">2 June 2020</time> · Published online <time datetime="2020-12-02">2 December 2020</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Junctions, Edge Modes, and G₂-Holonomy Orbifolds | Max Hübner</title>
+<meta name="description" content="How G₂ orbifolds couple four-dimensional edge modes to five-dimensional theories, and which combinations of four line charges can end at a Quadrion.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2304.03300/">
+<meta name="citation_title" content="Junctions, Edge Modes, and G₂-Holonomy Orbifolds">
+<meta name="citation_author" content="Bobby Samir Acharya">
+<meta name="citation_author" content="Michele Del Zotto">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Ethan Torres">
+<meta name="citation_publication_date" content="2024">
+<meta name="citation_arxiv_id" content="2304.03300">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2304.03300">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.4310/bpam.2024.v1.n1.a5">
+<meta name="citation_journal_title" content="Beijing Journal of Pure and Applied Mathematics">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="1">
+<meta name="citation_firstpage" content="273">
+<meta name="citation_lastpage" content="371">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2304.03300/#article", "@type": "ScholarlyArticle", "abstract": "One of the general strategies for realizing a wide class of interacting QFTs is via junctions and intersections of higher-dimensional bulk theories. In the context of string/M-theory, this includes many $D \u003e 4$ superconformal field theories (SCFTs) coupled to an IR free bulk. Gauging the flavor symmetries of these theories and allowing position dependent gauge couplings provides a general strategy for realizing novel higher-dimensional junctions of theories coupled to localized edge modes. Here, we show that M-theory on singular, asymptotically conical $G_2$-holonomy orbifolds provides a general template for realizing strongly coupled 5D bulk theories with 4D $\\mathcal{N} = 1$ edge modes. This geometric approach also shows how bulk generalized symmetries are inherited in the boundary system.", "author": [{"@type": "Person", "name": "Bobby Samir Acharya"}, {"@type": "Person", "name": "Michele Del Zotto"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Ethan Torres"}], "datePublished": "2024", "description": "How G₂ orbifolds couple four-dimensional edge modes to five-dimensional theories, and which combinations of four line charges can end at a Quadrion.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2304.03300v1", "encodingFormat": "application/pdf"}, "headline": "Junctions, Edge Modes, and G₂-Holonomy Orbifolds", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2304.03300"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.4310/bpam.2024.v1.n1.a5"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2024", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Beijing Journal of Pure and Applied Mathematics"}, "volumeNumber": "1"}, "issueNumber": "1"}, "name": "Junctions, Edge Modes, and G₂-Holonomy Orbifolds", "pagination": "273–371", "sameAs": ["https://arxiv.org/abs/2304.03300", "https://inspirehep.net/literature/2650055", "https://doi.org/10.4310/bpam.2024.v1.n1.a5"], "url": "https://www.max-hubner.com/papers/2304.03300/", "version": "arXiv:2304.03300v1"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#singular-rays"><span aria-hidden="true">01</span>Singular rays</a>
+<a href="#radial-gauging"><span aria-hidden="true">02</span>Radial gauging</a>
+<a href="#edge-dynamics"><span aria-hidden="true">03</span>Edge dynamics</a>
+<a href="#coupled-trinions"><span aria-hidden="true">04</span>Coupled trinions</a>
+<a href="#cyclic-weights"><span aria-hidden="true">05</span>Cyclic weights</a>
+<a href="#boundary-map"><span aria-hidden="true">06</span>Symmetry inheritance</a>
+<a href="#quadrion-charges"><span aria-hidden="true">07</span>Quadrion charges</a>
+<a href="#resolving-the-tip"><span aria-hidden="true">08</span>Resolving the tip</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/g2/index.html#group-2304.03300">M-theory on G₂ spaces</a></nav>
+<article>
+<header>
+<h1>Junctions, Edge Modes, and G₂-Holonomy Orbifolds</h1>
+<p class="authors">Bobby Samir Acharya, Michele Del Zotto, Jonathan J. Heckman, Max Hübner, Ethan Torres</p>
+<p class="journal"><cite>Beijing Journal of Pure and Applied Mathematics</cite> <strong>1</strong> (1), 273–371 (2024)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2304.03300">arXiv:2304.03300</a>
+<a href="https://arxiv.org/pdf/2304.03300v1">PDF · v1</a>
+<a href="https://inspirehep.net/literature/2650055">INSPIRE</a>
+<a href="https://doi.org/10.4310/bpam.2024.v1.n1.a5">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">Four five-dimensional superconformal theories can meet along a four-dimensional junction where their line charges obey a single congruence. Bobby Samir Acharya, Michele Del Zotto, Jonathan J. Heckman, Max Hübner and Ethan Torres construct such junctions in M-theory on orbifolds of spaces with G₂ holonomy. In one family of cyclic quotients, three independent combinations of the four bulk line charges can end at the tip. Resolving the tip removes one cyclic factor from the electric zero-form symmetry contribution. In examples with diagonal gauging the area of a transverse two-sphere sets a position-dependent gauge coupling. Its variation gives a mechanism for a localized four-dimensional field to interact with the bulk, raising the question of whether the junction admits a separately conserved stress tensor.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#singular-rays">When does a point in the internal space support a junction?</a></li><li><a href="#radial-gauging">Why can a five-dimensional gauge coupling vary with position?</a></li><li><a href="#edge-dynamics">Can the edge have its own conserved stress tensor?</a></li><li><a href="#coupled-trinions">How many flavor factors do four trinion sectors share?</a></li><li><a href="#cyclic-weights">Which cyclic quotients give a four-way junction?</a></li><li><a href="#boundary-map">How does a one-form symmetry act on an edge operator?</a></li><li><a href="#quadrion-charges">Which four line charges can end together?</a></li><li><a href="#resolving-the-tip">What changes when the tip is resolved?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2304.03300v1">arXiv:2304.03300v1</a> · <time datetime="2023-04-06">6 April 2023</time></p>
+<p>One of the general strategies for realizing a wide class of interacting QFTs is via junctions and intersections of higher-dimensional bulk theories. In the context of string/M-theory, this includes many $D &gt; 4$ superconformal field theories (SCFTs) coupled to an IR free bulk. Gauging the flavor symmetries of these theories and allowing position dependent gauge couplings provides a general strategy for realizing novel higher-dimensional junctions of theories coupled to localized edge modes. Here, we show that M-theory on singular, asymptotically conical $G_2$-holonomy orbifolds provides a general template for realizing strongly coupled 5D bulk theories with 4D $\mathcal{N} = 1$ edge modes. This geometric approach also shows how bulk generalized symmetries are inherited in the boundary system.</p>
+</section>
+<section aria-labelledby="singular-rays">
+<h2 id="singular-rays"><a href="#singular-rays"><span class="num" aria-hidden="true">01</span>When does a point in the internal space support a junction?</a></h2>
+<p>Surround a conical singularity in a seven-manifold by its six-dimensional link. If the link is smooth, moving a short distance away from the tip removes the singularity. Now suppose that the link itself has isolated singular points. Each traces a ray in the cone. A degree of freedom confined to the ray still has one more direction in which to propagate than a field localized at the tip.</p>
+<p>In M-theory the four flat spacetime directions are common to all these loci. A transverse quotient \(\mathbb C^3/\Gamma\), with \(\Gamma\subset SU(3)\), can support a five-dimensional superconformal field theory (SCFT) along a ray. A transverse ADE surface singularity on a three-dimensional locus gives seven-dimensional super Yang–Mills theory. Their intersections can support additional fields. Decoupling four-dimensional gravity by using a noncompact internal space leaves these higher-dimensional sectors in the problem.</p>
+<p>Our main example starts with the Bryant–Salamon metric on the bundle of anti-self-dual two-forms over \(S^4\). The radial coordinate has lower bound \(a\), which sets the size of the zero section. At \(a=0\) the space is a cone over the twistor space \(\mathbb{CP}^3\). <a href="https://arxiv.org/abs/hep-th/0107177">Atiyah and Witten</a> proposed a free chiral multiplet for this unquotiented cone. The same link occurs at an isolated \(A_1\) enhancement in <a href="../1812.06072/index.html">our earlier Higgs bundle work</a>.</p>
+<p>We take finite quotients by isometries preserving the \(G_2\) structure. The new fixed loci can reach infinity, so that one must specify the incident theories as well as the tip. We consider the geometric backgrounds with no additional bulk field profiles switched on near the edge. The combined system preserves four real supercharges.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=5">§1, pp. 4–5</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=7">§2.1, equations (2.1)–(2.2), pp. 6–7</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=14">§§3–3.2, equations (3.1)–(3.14), pp. 13–17</a></p>
+</section>
+<section aria-labelledby="radial-gauging">
+<h2 id="radial-gauging"><a href="#radial-gauging"><span class="num" aria-hidden="true">02</span>Why can a five-dimensional gauge coupling vary with position?</a></h2>
+<p>Consider first a finite zero section. A seven-dimensional gauge field can propagate on a locus of topology \(S^2\times\mathbb R\) in the internal space. The two-sphere connects the north and south poles of the base. At each pole a five-dimensional sector couples to this gauge field. Retaining the mode constant along the compact sphere gives one gauge field shared by the two sectors. In five dimensions this amounts to gauging a diagonal subgroup of their flavor symmetries.</p>
+<p>To find the kinetic coefficient, integrate the seven-dimensional Yang–Mills term over the sphere on a fixed radial slice. Denoting its area by \(V(r)\), one obtains, up to normalization,</p>
+<p>\[
+\frac{1}{g_5^2(r)}\sim\frac{V(r)}{g_7^2},\qquad
+S_5\supset-\frac14\int d^4x\,dr\,\sqrt{|g|}\,
+\frac{\operatorname{Tr}F_{\mu\nu}F^{\mu\nu}}{g_5^2(r)}.
+\]</p>
+<p>The area grows towards infinity. Far out, the gauge interaction weakens and the symmetry acts as a flavor symmetry. At the smallest radius the area reaches its minimum. Taking \(a\) to zero sends this minimum to zero and formally drives the gauge theory to strong coupling there. The dependence on \(r\) preserves the Poincaré symmetry along the four common directions.</p>
+<p>The compactness test is transverse to the five-dimensional locus. A seven-dimensional sector filling a whole noncompact fiber above one pole can also intersect the five-dimensional theory there. In that case the constant mode has a divergent kinetic coefficient after integrating the transverse directions. It supplies a flavor symmetry in five dimensions. Looking only at the two local threefold quotients near the poles would miss the distinction between these sectors and the ones connected through the sphere.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=18">§3.3, classification of fixed loci and equations (3.15)–(3.16), pp. 17–19</a></p>
+</section>
+<section aria-labelledby="edge-dynamics">
+<h2 id="edge-dynamics"><a href="#edge-dynamics"><span class="num" aria-hidden="true">03</span>Can the edge have its own conserved stress tensor?</a></h2>
+<p>The size of the four-sphere in the smooth parent geometry is a normalizable deformation. It therefore supplies a dynamical scalar in four dimensions. A mode of the M-theory three-form \(C\) provides its partner. In the notation of equation (3.3), the complex scalar is</p>
+<p>\[
+\Phi=V_{S^4}\exp\!\left(i\int_F C\right),
+\]</p>
+<p>where \(F\) is the three-dimensional fiber. A nonzero expectation value fixes a size for the zero section and breaks the phase symmetry of the unquotiented model. In the quotients, changing the size can also change the minimum area of a compact cycle supporting a gauge sector.</p>
+<p>This dependence suggests a coupling to a fluctuation localized at the edge. Organizing the five-dimensional vector multiplet in four-dimensional superspace, we propose a term of the form</p>
+<p>\[
+\int d^4x\,d^2\theta\,
+h(\Phi/f)\,\operatorname{Tr}(W^\alpha W_\alpha)\big|_{r=a}
++\text{h.c.}
+\]</p>
+<p>Here \(f\) supplies a scale set by the background. Expanding \(h\) around that background gives a coupling of the fluctuation to a bulk operator evaluated at the edge. The notation combines the source setting the kinetic coefficient with the boundary field to which it couples. The argument does not fix a universal function \(h\).</p>
+<p>An insertion at the edge can then create stress energy in the bulk. Conservation of the total stress tensor is compatible with energy transfer out of the four-dimensional sector. In addition, an interacting bulk operator can have a nonzero expansion into edge operators as it approaches the tip. These observations motivate the term <em>quasi-SCFT</em> for a gapless supersymmetric edge that remains coupled to the ambient theory. Establishing an autonomous four-dimensional fixed point would require a decoupling argument or direct control of the stress tensor Ward identities.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=15">§3.1, equations (3.2)–(3.3), pp. 14–15</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=20">§§3.3–3.4, equations (3.17)–(3.19), pp. 19–21</a></p>
+</section>
+<section aria-labelledby="coupled-trinions">
+<h2 id="coupled-trinions"><a href="#coupled-trinions"><span class="num" aria-hidden="true">04</span>How many flavor factors do four trinion sectors share?</a></h2>
+<p>The five-dimensional \(T_N\) theory has a geometric realization on \(\mathbb C^3/(\mathbb Z_N\times\mathbb Z_N)\). Three coordinate axes carry transverse \(A_{N-1}\) singularities. The corresponding seven-dimensional gauge theories account for three manifest \(\mathfrak{su}(N)\) flavor factors in the local model. The same family is familiar from the <a href="https://arxiv.org/abs/0906.0359">five-brane webs of Benini, Benvenuti and Tachikawa</a>.</p>
+<p>Embed the product action in the isometries of the Bryant–Salamon space as in equations (3.22)–(3.23). When the zero section is very large, the poles are far apart and each supports its own \(T_N\) theory. At finite size two of the three axes at each pole continue into compact transverse spheres. Each sphere gauges a common symmetry. The third axis at each pole lies in a noncompact fiber and supplies an independent flavor factor.</p>
+<p>At collapse each five-dimensional line separates into two rays. Each of the two gauge loci also separates into two branches. The two purely vertical flavor loci remain connected individually. Thus the four-dimensional flavor algebras visible from the geometry are</p>
+<p>\[
+\begin{aligned}
+a&gt;0:\quad &amp;\mathfrak{su}(N)_{\rm North}\oplus
+\mathfrak{su}(N)_{\rm diag}^{\oplus 2}\oplus\mathfrak{su}(N)_{\rm South},\\
+a=0:\quad &amp;\mathfrak{su}(N)^{\oplus 6}.
+\end{aligned}
+\]</p>
+<p>Assigning three independent flavor factors to each of four copies would have given twelve. The six singular projective lines of the asymptotic link explain the smaller count. This argument determines manifest Lie algebras. The global form of a flavor group needs additional charge information.</p>
+<p>For the more general trinion pair of §4.3, even the cyclic orders require care. With weights \(a,b\) in equation (4.23), the two effective orders are \(K/\gcd(K,2a)\) and \(L/\gcd(L,2b)\). For instance, an order-eight generator acting through its square with unit weight supplies an effective factor of order four.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=11">§2.2.2, equations (2.4)–(2.7), pp. 10–11</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=22">§§3.5–3.6, equations (3.20)–(3.29) and figure 4, pp. 21–25</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=33">§4.3, equations (4.23)–(4.31), pp. 32–33</a></p>
+</section>
+<section aria-labelledby="cyclic-weights">
+<h2 id="cyclic-weights"><a href="#cyclic-weights"><span class="num" aria-hidden="true">05</span>Which cyclic quotients give a four-way junction?</a></h2>
+<p>A single cyclic group can give four incident theories without any accompanying codimension-four flavor loci. Near each pole use a patch \(\mathbb C^3\times\mathbb R\). The real coordinate parametrizes an axis in the bundle fiber. Let a generator act by multiplying the complex coordinates by powers of \(\zeta=e^{2\pi i/K}\). The two charts have different weights,</p>
+<p>\[
+\begin{aligned}
+\text{North}&amp;\quad(c,d,-c-d),\\
+\text{South}&amp;\quad(-c,d,c-d).
+\end{aligned}
+\]</p>
+<p>Both triples sum to zero. A coordinate of weight \(w\) has stabilizer of order \(\gcd(K,w)\) at a generic point of its axis. Indeed, the \(j\)-th power of the generator fixes that point precisely when \(jw=0\bmod K\). To make the transverse singularities isolated at both poles, each of \(c,d,c+d,c-d\) must therefore be coprime to \(K\).</p>
+<p>Take \(K=5\), \(c=1\), \(d=2\). The weights reduce to \((1,2,2)\) and \((4,2,4)\). Every nontrivial group element moves every nonzero point in the transverse threefold. Setting \(d=1\) instead would leave the third coordinate at the south pole fixed. A check at the north pole alone would miss this change.</p>
+<p>For the isolated choice there are two singular lines when the zero section has finite volume, one through each pole. Each line intersects the large-radius link in two points. As the zero section collapses, the two poles coincide and all four rays meet there. We call this junction a Quadrion. The base quotient also has a torsion two-cycle. Wrapped M2-branes on shrinking cycles provide a candidate source of additional light states at the junction.</p>
+<p>For a variation with flavor, take \(K=15\), \(c=1\), \(d=3\). Only the second weight has a common divisor with the group order. An order-three subgroup now fixes a complex axis at each pole. The two axes fit into a sphere on the base, producing a diagonal \(\mathfrak{su}(3)\) gauging. At collapse this locus separates into two parts. We interpret the return to finite size as giving a bifundamental operator an expectation value that preserves the diagonal algebra. This example requires different endpoint data from those of the isolated quotients.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=26">§§4.1–4.2, equations (4.2)–(4.17) and figures 5–7, pp. 25–31</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=67">Appendix C, case 1 of (C.14), p. 66</a></p>
+</section>
+<section aria-labelledby="boundary-map">
+<h2 id="boundary-map"><a href="#boundary-map"><span class="num" aria-hidden="true">06</span>How does a one-form symmetry act on an edge operator?</a></h2>
+<p>Orient a charged line in one of the five-dimensional theories along the radial direction. Its endpoint is local in the four common spacetime dimensions. To test whether such an endpoint is allowed, try to complete the brane that supports the line to a single brane configuration in the full seven-manifold. A completion may require other lines on other rays.</p>
+<p>We choose an electric polarization, so the probes are M2-branes. In the geometric description of <a href="https://arxiv.org/abs/2005.12296">Morrison, Schäfer-Nameki and Willett</a> and <a href="https://arxiv.org/abs/2005.12831">Albertini, Del Zotto, García Etxebarria and Hosseini</a>, compact branes screen charges of relative cycles. For a local insertion the membrane wraps a relative three-cycle. Its charge is</p>
+<p>\[
+\frac{H_3(X,\partial X)}{\operatorname{im}H_3(X)}
+\simeq\ker\!\left[H_2(\partial X)\to H_2(X)\right].
+\]</p>
+<p>On the cone \(X_0\) every two-cycle of the link \(Y=\partial X_0\) bounds. To see the incident lines, remove a tube \(T\) around the singular set of \(Y\). Cutting a two-cycle where it meets the tube produces a one-cycle on the common boundary. This is the Mayer–Vietoris map</p>
+<p>\[
+\partial_2:H_2(Y)\longrightarrow H_1(\partial T).
+\]</p>
+<p>Its image consists of allowed combinations of line charges. A bulk symmetry is a character of the line charges. Evaluating it on \(\partial_2 z\) produces a character of the junction charge \(z\). Thus the symmetry map \(\partial_2^\vee\) goes in the reverse direction, taking one-form transformations in the bulk to zero-form transformations at the edge.</p>
+<p>This extends the <a href="../../research/geometry/index.html#excision">excision of singular strata</a> used in <a href="../2203.10102/index.html">our cutting and gluing analysis of orbifolds</a>. A kernel in the charge map detects classes invisible on the incident lines. A kernel in the dual map detects bulk transformations invisible at the junction.</p>
+<p>The sequence with kernel, charge group and image need not have a preferred splitting. For instance, lifting a given allowed tuple of lines to an edge charge requires choosing a two-cycle. Adding a cycle supported entirely outside the tubes leaves the tuple unchanged. The effect of such an addition on any other symmetry of the edge must still be checked.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=35">§5.1, equations (5.1)–(5.5), pp. 34–36</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=39">§5.2, equations (5.8)–(5.10), pp. 38–39</a></p>
+</section>
+<section aria-labelledby="quadrion-charges">
+<h2 id="quadrion-charges"><a href="#quadrion-charges"><span class="num" aria-hidden="true">07</span>Which four line charges can end together?</a></h2>
+<p>In a Quadrion the boundary of the tube has four components, each a quotient \(S^5/\mathbb Z_K\) with first homology \(\mathbb Z_K\). To find the possible endpoints use the twistor fibration of the full link over \(S^4/\mathbb Z_K\). There are two exceptional sphere fibers, one above each pole. Multiplying either class by \(K\) gives the generic fiber class. Their difference therefore supplies torsion. A horizontal class \(\sigma\) lifts the torsion generator of the base.</p>
+<p>Write \(n,m\) for the coefficients of the two exceptional fibers and \(h\) for the coefficient of \(\sigma\). Each exceptional fiber connects two singular points. The horizontal class contributes to one point in each pair. With the orientations of equation (5.18) the boundary is</p>
+<p>\[
+\partial_2(n,m,h)=(n+h,n,m+h,m)\pmod K.
+\]</p>
+<p>The four entries must obey \(x_1-x_2=x_3-x_4\). This condition suffices. Set \(n=x_2\), \(m=x_4\) and \(h=x_1-x_2\) modulo \(K\). For the order-five quotient above, \((4,1,0,2)\) is allowed, since the two differences are both three modulo five. It comes from \((1,2,3)\). A lone unit line on the first ray cannot end.</p>
+<p>There are three independent cyclic labels in the image. The cokernel is one copy of \(\mathbb Z_K\), measured by \(x_1-x_2-x_3+x_4\). Dually the bulk character with coefficients \((1,-1,-1,1)\) and all its powers act trivially on these local insertions. The kernel on charges is generated by the generic fiber. Its free multiples explain how distinct local charges can lead to identical endpoint data. One needs the map itself to identify the inherited subgroup inside the continuous and discrete edge symmetries.</p>
+<p>For example, the character with coefficients \((0,1,0,1)\) evaluates on a charge as \(\exp(2\pi i(n+m)/K)\). It is insensitive to the difference of the exceptional fibers and to the horizontal class. In a basis with one exceptional fiber as free generator, this character lies in the order-\(K\) subgroup of the continuous circle. Thus three independent finite transformations can act even though the charge group has just two independent torsion generators.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=42">§5.4.1, equations (5.13)–(5.21) and figure 9, pp. 41–43</a></p>
+</section>
+<section aria-labelledby="resolving-the-tip">
+<h2 id="resolving-the-tip"><a href="#resolving-the-tip"><span class="num" aria-hidden="true">08</span>What changes when the tip is resolved?</a></h2>
+<p>Giving the zero section finite volume leaves the asymptotic link unchanged. In the interior, however, the resolved space retracts onto \(S^4/\mathbb Z_K\). For the Quadrion the horizontal class projects to the generator of \(H_2(S^4/\mathbb Z_K)=\mathbb Z_K\). It can no longer bound a relative three-cycle. The vertical fibers still contract. Applying the relative homology test and taking characters gives the following change in the electric zero-form contribution,</p>
+<p>\[
+U(1)\times(\mathbb Z_K)^2
+\longrightarrow U(1)\times\mathbb Z_K.
+\]</p>
+<p>This comparison concerns the electric defect group. It leaves room for additional flavor data. From the perspective of <a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a>, the branes wrapped at infinity are insensitive to the local resolution. The change in the spectrum of charged objects in a given vacuum is consistent with spontaneous symmetry breaking.</p>
+<p>The number of incident rays can also vary between geometries. Over \(\mathbb{CP}^2\) the link before taking the quotient is the flag manifold \(SU(3)/U(1)^2\). In the order-seven example of §6.2 three base fixed points each support a singular line. Collapse gives a six-way junction. Choosing another branch of the geometric moduli space changes how the six rays join in pairs. More general four-orbifolds allow a polygon of compact spheres that gauge common symmetries of neighboring sectors.</p>
+<p>In later work on <a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a> we used these junctions to illustrate how gapless degrees of freedom can persist on branches of a symmetry theory. <a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a> formulates the corresponding <a href="../../research/symtft/index.html#corner">problem with dynamical edges</a>. Determining the full relative symmetry theory of a strongly coupled junction would require tracking bulk gauging, higher groups and anomaly inflow beyond the electric endpoint calculation.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2304.03300v1#page=40">§5.3, pp. 39–40</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=44">§5.4.1, equations (5.22)–(5.23), p. 43</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=48">§§6.1–7, figures 11–14, pp. 47–56</a> · <a href="https://arxiv.org/pdf/2304.03300v1#page=68">Appendix C, case 1 of (C.18) and (C.22), pp. 67–69</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2304.03300v1">arXiv:2304.03300v1</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/hep-th/0107177">M-Theory Dynamics On A Manifold Of \(G_2\) Holonomy</a><br>Michael Atiyah, Edward Witten · <a href="https://arxiv.org/abs/hep-th/0107177">arXiv:hep-th/0107177</a></li>
+<li><a href="../1812.06072/index.html">Higgs Bundles for M-theory on G₂-Manifolds</a><br>Andreas P. Braun, Sebastjan Cizel, Max Hübner, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/1812.06072">arXiv:1812.06072</a></li>
+<li><a href="https://arxiv.org/abs/0906.0359">Webs of five-branes and N=2 superconformal field theories</a><br>Francesco Benini, Sergio Benvenuti, Yuji Tachikawa · <a href="https://arxiv.org/abs/0906.0359">arXiv:0906.0359</a></li>
+<li><a href="https://arxiv.org/abs/2005.12296">Higher-Form Symmetries in 5d</a><br>David R. Morrison, Sakura Schäfer-Nameki, Brian Willett · <a href="https://arxiv.org/abs/2005.12296">arXiv:2005.12296</a></li>
+<li><a href="https://arxiv.org/abs/2005.12831">Higher Form Symmetries and M-theory</a><br>Federica Albertini, Michele Del Zotto, Iñaki García Etxebarria, Saghar S. Hosseini · <a href="https://arxiv.org/abs/2005.12831">arXiv:2005.12831</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+<li><a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2209.03343">arXiv:2209.03343</a></li>
+<li><a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a><br>Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner, Xingyang Yu · <a href="https://arxiv.org/abs/2310.12980">arXiv:2310.12980</a></li>
+<li><a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2408.12600">arXiv:2408.12600</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Bobby Samir Acharya, Michele Del Zotto, Jonathan J. Heckman, Max Hübner, Ethan Torres. <cite>Junctions, Edge Modes, and G₂-Holonomy Orbifolds</cite>. Beijing Journal of Pure and Applied Mathematics <strong>1</strong> (1), 273–371 (2024). <a href="https://doi.org/10.4310/bpam.2024.v1.n1.a5">10.4310/bpam.2024.v1.n1.a5</a></p>
+<div class="citebar"><a href="2304.03300.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Acharya:2023bth,
+    author = &#34;Acharya, Bobby Samir and Del Zotto, Michele and Heckman, Jonathan J. and Hubner, Max and Torres, Ethan&#34;,
+    title = &#34;{Junctions, edge modes, and $G_2$-holonomy orbifolds}&#34;,
+    eprint = &#34;2304.03300&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    reportNumber = &#34;KCL-PH-TH/2023-22&#34;,
+    doi = &#34;10.4310/bpam.2024.v1.n1.a5&#34;,
+    journal = &#34;Beijing J. Pure Appl. Math.&#34;,
+    volume = &#34;1&#34;,
+    number = &#34;1&#34;,
+    pages = &#34;273--371&#34;,
+    year = &#34;2024&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2650055">INSPIRE</a> · First submitted <time datetime="2023-04-06">6 April 2023</time> · Published <time datetime="2024">2024</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

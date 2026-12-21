@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higgs Bundles for M-theory on G₂-Manifolds | Max Hübner</title>
+<meta name="description" content="How source topology fixes the chiral index in local G₂ models, why a matter circle gives a conjugate pair and how membrane instantons generate Yukawa couplings.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/1812.06072/">
+<meta name="citation_title" content="Higgs Bundles for M-theory on G₂-Manifolds">
+<meta name="citation_author" content="Andreas P. Braun">
+<meta name="citation_author" content="Sebastjan Cizel">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Sakura Schäfer-Nameki">
+<meta name="citation_publication_date" content="2019/03">
+<meta name="citation_arxiv_id" content="1812.06072">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/1812.06072">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1007/JHEP03(2019)199">
+<meta name="citation_journal_title" content="Journal of High Energy Physics">
+<meta name="citation_volume" content="2019">
+<meta name="citation_issue" content="3">
+<meta name="citation_firstpage" content="199">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/1812.06072/#article", "@type": "ScholarlyArticle", "abstract": "M-theory compactified on $G_2$-holonomy manifolds results in 4d $\\mathcal{N}=1$ supersymmetric gauge theories coupled to gravity. In this paper we focus on the gauge sector of such compactifications by studying the Higgs bundle obtained from a partially twisted 7d super Yang-Mills theory on a supersymmetric three-cycle $M_3$. We derive the BPS equations and find the massless spectrum for both abelian and non-abelian gauge groups in 4d. The mathematical tool that allows us to determine the spectrum is Morse theory, and more generally Morse-Bott theory. The latter generalization allows us to make contact with twisted connected sum (TCS) $G_2$-manifolds, which form the largest class of examples of compact $G_2$-manifolds. M-theory on TCS $G_2$-manifolds is known to result in a non-chiral 4d spectrum. We determine the Higgs bundle for this class of $G_2$-manifolds and provide a prescription for how to engineer singular transitions to models that have chiral matter in 4d.", "author": [{"@type": "Person", "name": "Andreas P. Braun"}, {"@type": "Person", "name": "Sebastjan Cizel"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Sakura Schäfer-Nameki"}], "datePublished": "2019-03", "description": "How source topology fixes the chiral index in local G₂ models, why a matter circle gives a conjugate pair and how membrane instantons generate Yukawa couplings.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/1812.06072v2", "encodingFormat": "application/pdf"}, "headline": "Higgs Bundles for M-theory on G₂-Manifolds", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "1812.06072"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1007/JHEP03(2019)199"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2019", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Journal of High Energy Physics"}, "volumeNumber": "2019"}, "issueNumber": "3"}, "name": "Higgs Bundles for M-theory on G₂-Manifolds", "pagination": "199", "sameAs": ["https://arxiv.org/abs/1812.06072", "https://inspirehep.net/literature/1709192", "https://doi.org/10.1007/JHEP03(2019)199"], "url": "https://www.max-hubner.com/papers/1812.06072/", "version": "arXiv:1812.06072v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#fiber-periods"><span aria-hidden="true">01</span>Fiber periods</a>
+<a href="#twisted-fields"><span aria-hidden="true">02</span>The partial twist</a>
+<a href="#relative-cohomology"><span aria-hidden="true">03</span>Boundary conditions</a>
+<a href="#linked-sources"><span aria-hidden="true">04</span>Linked sources</a>
+<a href="#tunnelling"><span aria-hidden="true">05</span>Tunnelling</a>
+<a href="#critical-circles"><span aria-hidden="true">06</span>Critical circles</a>
+<a href="#singular-transition"><span aria-hidden="true">07</span>Singular transitions</a>
+<a href="#yukawa-couplings"><span aria-hidden="true">08</span>Yukawa couplings</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/g2/index.html#group-1812.06072">M-theory on G₂ spaces</a></nav>
+<article>
+<header>
+<h1>Higgs Bundles for M-theory on G₂-Manifolds</h1>
+<p class="authors">Andreas P. Braun, Sebastjan Cizel, Max Hübner, Sakura Schäfer-Nameki</p>
+<p class="journal"><cite>Journal of High Energy Physics</cite> <strong>2019</strong> (3), 199 (2019)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/1812.06072">arXiv:1812.06072</a>
+<a href="https://arxiv.org/pdf/1812.06072v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/1709192">INSPIRE</a>
+<a href="https://doi.org/10.1007/JHEP03(2019)199">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A circle of enhanced gauge symmetry can break up into isolated points without producing any net chirality in four dimensions. Andreas P. Braun, Sebastjan Cizel, Max Hübner and Sakura Schäfer-Nameki explain this phenomenon in local models of M-theory on twisted connected sums. They derive the supersymmetry equations for the gauge sector and count charged zero modes by relative cohomology for split Higgs backgrounds with exact profiles. The index depends on the topology of the sources of the Higgs field. Joining two equally charged circles into a connected graph with two loops changes the index by one in magnitude. The authors propose a corresponding singular transition and use gradient trajectories to study masses and Yukawa couplings of the localized fields.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#fiber-periods">How can a single point in a seven-manifold carry charged matter?</a></li><li><a href="#twisted-fields">Why do the three periods enter the gauge theory as a one-form?</a></li><li><a href="#relative-cohomology">Which boundary conditions select the charged zero modes?</a></li><li><a href="#linked-sources">What information about the sources survives in the spectrum?</a></li><li><a href="#tunnelling">Why can counting isolated enhancements overestimate the spectrum?</a></li><li><a href="#critical-circles">Why does a matter circle give a vector-like pair?</a></li><li><a href="#singular-transition">What change of geometry can give a nonzero index?</a></li><li><a href="#yukawa-couplings">How can three fields localized at different points interact?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/1812.06072v2">arXiv:1812.06072v2</a> · <time datetime="2019-01-29">29 January 2019</time></p>
+<p>M-theory compactified on $G_2$-holonomy manifolds results in 4d $\mathcal{N}=1$ supersymmetric gauge theories coupled to gravity. In this paper we focus on the gauge sector of such compactifications by studying the Higgs bundle obtained from a partially twisted 7d super Yang-Mills theory on a supersymmetric three-cycle $M_3$. We derive the BPS equations and find the massless spectrum for both abelian and non-abelian gauge groups in 4d. The mathematical tool that allows us to determine the spectrum is Morse theory, and more generally Morse-Bott theory. The latter generalization allows us to make contact with twisted connected sum (TCS) $G_2$-manifolds, which form the largest class of examples of compact $G_2$-manifolds. M-theory on TCS $G_2$-manifolds is known to result in a non-chiral 4d spectrum. We determine the Higgs bundle for this class of $G_2$-manifolds and provide a prescription for how to engineer singular transitions to models that have chiral matter in 4d.</p>
+</section>
+<section aria-labelledby="fiber-periods">
+<h2 id="fiber-periods"><a href="#fiber-periods"><span class="num" aria-hidden="true">01</span>How can a single point in a seven-manifold carry charged matter?</a></h2>
+<p>Consider a two-sphere in an Eguchi–Hanson space. An M2-brane wrapped on the sphere gives a particle whose mass is proportional to its area. Now let the space vary over a three-manifold \(M_3\). Three real parameters determine the area. In a local orthonormal frame on the base, we can assemble them into a single one-form</p>
+<p>\[
+\phi_\sigma=\sum_{a=1}^3\left(\int_\sigma\omega_a\right)dx^a,
+\qquad \operatorname{Vol}(\sigma)=|\phi_\sigma|.
+\]</p>
+<p>Here \(\sigma\) is the class of the sphere and the \(\omega_a\) form a hyperkähler triple on the fiber. Shrinking the sphere requires all three periods to vanish. If their derivatives are independent, this happens at an isolated point. There the fiber develops an \(A_1\) singularity. The local model of the total space in §2.2 is a cone with link \(\mathbb{CP}^3\), the twistor space of \(S^4\).</p>
+<p>More generally a singularity of type A, D or E can persist over the whole base. An additional vanishing cycle can enhance the algebra at one point, for instance from \(\mathfrak{su}(n)\) to \(\mathfrak{su}(n+1)\). Decomposing the larger adjoint under the smaller algebra and a commuting Abelian generator gives a fundamental and its conjugate among the extra states. The variation of the periods determines which chirality localizes there.</p>
+<p><a href="https://arxiv.org/abs/hep-th/0109152">Acharya and Witten</a> studied how conical singularities give rise to chiral fermions. To determine which of these fermions stay massless in a model with many singularities, we need to follow the same fiber class from point to point. We work in a regime where the asymptotically locally Euclidean (ALE) fiber varies slowly over \(M_3\) and gravitational interactions decouple from the gauge sector.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=13">§2.2, equations (2.25)–(2.33), pp. 13–15</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=34">§5.3, equation (5.18), p. 34</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=60">§8.1, pp. 60–61</a></p>
+</section>
+<section aria-labelledby="twisted-fields">
+<h2 id="twisted-fields"><a href="#twisted-fields"><span class="num" aria-hidden="true">02</span>Why do the three periods enter the gauge theory as a one-form?</a></h2>
+<p>Seven-dimensional super Yang–Mills theory on \(\mathbb R^{1,3}\times M_3\) contains three real adjoint scalars. The supersymmetric three-cycle \(M_3\) is associative, so the calibrating three-form of the ambient \(G_2\) geometry restricts to its volume form. To preserve four supercharges on the curved cycle we combine local rotations on \(M_3\) with the R-symmetry rotations of the scalar triplet. Under this diagonal rotation group the scalars become the components of an adjoint one-form \(\phi\). The internal spinor doublet tensored with the R-symmetry doublet decomposes into a singlet and a triplet. The fermions can therefore be described by functions and one-forms.</p>
+<p>Together with the internal gauge field \(W\), the Higgs field specifies the complex connection \(\varphi=\phi+iW\). Setting the fermion variations to zero in a Poincaré invariant vacuum gives</p>
+<p>\[
+F_W-i[\phi,\phi]=0,\qquad D_W\phi=0,\qquad D_W^\dagger\phi=0.
+\]</p>
+<p>The first two conditions give flatness of the complex connection. The third is a real moment map equation. This derivation leads to the Higgs bundle description developed by <a href="https://arxiv.org/abs/0905.1968">Pantev and Wijnholt</a>. Flatness makes \(D=d+[\varphi\wedge\,\cdot\,]\) a differential. The internal part of the fermion mass problem involves its Laplacian. Using the Hodge star on conjugate modes lets us organize both chiralities by the cohomology of this one differential.</p>
+<p>For commuting fields, the eigenvalues of \(\phi\) describe sheets of a spectral cover inside \(T^*M_3\). In the \(SU(n)\) construction the trace constraint leaves \(N\) independent Abelian factors when the sheets split into \(N+1\) monodromy orbits. Our explicit calculation of charged multiplicities assumes complete factorization and sets \(W=0\). Each charge then selects a globally defined combination of the eigenvalues.</p>
+<p>The gluing in figure 12 illustrates the global nature of this count. A four-sheeted cover splits into two components on one building block and three on the other. Only two components remain after gluing. A generator assigning different charges to sheets joined by the gluing cannot define a global gauge field. Just one independent \(U(1)\) survives from this cover.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=9">§2.1, equations (2.5)–(2.20), pp. 9–11</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=16">§2.3, equations (2.34)–(2.44), pp. 16–17</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=20">§3, pp. 20–22</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=55">§7.2, figure 12, pp. 55–56</a></p>
+</section>
+<section aria-labelledby="relative-cohomology">
+<h2 id="relative-cohomology"><a href="#relative-cohomology"><span class="num" aria-hidden="true">03</span>Which boundary conditions select the charged zero modes?</a></h2>
+<p>A globally exact Abelian profile \(\phi=df\) would vanish on a closed connected base if \(f\) were everywhere smooth and harmonic. We introduce a source distribution of vanishing total charge and solve \(\Delta f=\rho\). Excise small tubes around the support of \(\rho\) and denote the remaining manifold by \(M\). On \(M\) the function is harmonic. Sources are loci where the profile becomes singular, whereas the matter we seek localizes at its zeros in the interior.</p>
+<p>For charge \(q&gt;0\) the differential and its formal adjoint are</p>
+<p>\[
+D=d+q\,df\wedge=e^{-qf}d\,e^{qf},
+\qquad D^\dagger=d^\dagger+q\,\iota_{\nabla f}.
+\]</p>
+<p>Integration by parts pairs the tangential component of the first form with the normal component of the second on the boundary. Divide the boundary into \(\Sigma_+\) and \(\Sigma_-\) according to the sign of the outward normal derivative of \(f\). Require the tangential component to vanish on \(\Sigma_-\) in the domain of \(D\) and the normal component to vanish on \(\Sigma_+\) in the domain of \(D^\dagger\). This removes the boundary term and avoids introducing ground states localized at the excision surfaces.</p>
+<p>Multiplication by \(e^{qf}\) preserves the vanishing tangential restriction. It identifies the charged complex with the relative de Rham complex. Assuming \(M\) connected and both signs present, a constant function vanishing on \(\Sigma_-\) is zero. Duality with the complementary boundary also removes degree three. The two remaining groups count the chiral and conjugate-chiral fermions respectively, with the index convention of equation (4.17),</p>
+<p>\[
+H^1(M,\Sigma_-),\quad H^2(M,\Sigma_-),\qquad \chi=b_2-b_1.
+\]</p>
+<p>Reversing the charge exchanges the boundaries. For several Abelian factors determine the signs anew from \(f_Q=\sum_i q_i f_i\) for each representation. The neutral vector multiplet has purely normal boundary conditions everywhere. Its constant mode survives.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=23">§§4.1–4.2, equations (4.2)–(4.28) and table 2, pp. 23–27</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=77">Appendix C, pp. 77–79</a></p>
+</section>
+<section aria-labelledby="linked-sources">
+<h2 id="linked-sources"><a href="#linked-sources"><span class="num" aria-hidden="true">04</span>What information about the sources survives in the spectrum?</a></h2>
+<p>Embed two disjoint graphs of positive and negative charge in \(S^3\). Let \(n_\pm\) count their connected components and \(\ell_\pm\) their independent loops. A loop in the negative graph may wind around a positive wire. Denote the rank of the image of the negative loops in the first homology of the complement of the positive graph by \(r\). The relative Betti numbers are</p>
+<p>\[
+\begin{aligned}
+b_1&amp;=\ell_++n_- -r-1,\\
+b_2&amp;=\ell_-+n_+ -r-1,\\
+\chi&amp;=(n_+-\ell_+)-(n_--\ell_-).
+\end{aligned}
+\]</p>
+<p>For the first line one can use the exact sequence of the pair. Locally constant functions on the negative boundary give \(n_--1\) independent classes once we quotient by the constants on \(M\). The other classes come from one-forms on \(M\) restricting trivially to the negative boundary. Periods on meridians of the negative wires must vanish. Of the \(\ell_+\) remaining periods, restriction to the negative longitudes imposes \(r\) independent conditions. Interchanging the signs and applying duality gives the second line.</p>
+<p>Take two positive circles and one negative circle. Adjust their charge densities so the total charge vanishes. If all three are unlinked, the two multiplicities are both two. Thread the negative circle once through each positive circle. Its homology class now has coordinates \((1,1)\) in a suitable meridian basis. This single class has rank one, even though both linking numbers are nonzero. We obtain one multiplet and its conjugate. In both configurations the index vanishes.</p>
+<p>Replacing the circles by point sources eliminates the loop terms altogether. The index becomes \(n_+-n_-\). Neutrality constrains the sum of the charges, so two negative sources of unit magnitude can balance one positive source of magnitude two. The result is a single chiral mode in the chosen representation.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=28">§4.3, figure 3 and equations (4.29)–(4.30), p. 28</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=34">§5.3, equations (5.19)–(5.25), pp. 34–36</a></p>
+</section>
+<section aria-labelledby="tunnelling">
+<h2 id="tunnelling"><a href="#tunnelling"><span class="num" aria-hidden="true">05</span>Why can counting isolated enhancements overestimate the spectrum?</a></h2>
+<p>Scale \(f\) by a positive parameter \(t\). The cohomology stays fixed while the potential \(t^2q^2|df|^2\) in the Laplacian confines low energy states to increasingly small neighborhoods of the critical points. Witten’s supersymmetric quantum mechanics gives a useful description of the limit. Near a nondegenerate zero we have three supersymmetric oscillators. Each negative eigenvalue of the Hessian contributes a differential along its eigendirection to the local ground state. Harmonicity sets the trace of the Hessian to zero, leaving Morse indices one and two.</p>
+<p>For example, the potential \(f=(-2x^2+y^2+z^2)/2\) has a critical point of index one. Its localized state is a Gaussian times \(dx\). Reversing the charge replaces the negative direction by the two negative directions of \(-f\), giving a form proportional to \(dy\wedge dz\). On the spectral cover, the sign of the intersection with the zero section is the sign of the Hessian determinant. Thus the signed intersection count already computes the index.</p>
+<p>To count individual multiplets, consider an ascending gradient trajectory from an index-one point \(p_b\) to an index-two point \(p_a\). The seven-dimensional fermion bilinear gives the matrix element of \(D\) between the localized states. At leading order for large \(t\) this is</p>
+<p>\[
+M^{ab}\sim\sum_{\gamma:b\to a} n_\gamma
+\exp[-tq(f(p_a)-f(p_b))].
+\]</p>
+<p>The signs record orientations of the isolated trajectories. A nonzero matrix of rank \(k\) lifts \(k\) pairs. The surviving states are the kernel in degree one and the cokernel in degree two. Geometrically the sphere contracts at both ends of a trajectory, sweeping out a three-sphere. A Euclidean membrane wrapping the corresponding associative accounts for the exponentially small mass. Several trajectories can cancel in the matrix element.</p>
+<p>For example, suppose a charge sector has two degree-one generators and one degree-two generator. If the two matrix entries are \(u,v\) with \(u\ne 0\), the combination \(v\psi_1-u\psi_2\) is massless. The remaining pair acquires a mass. A low energy interaction involving the surviving particle must therefore be evaluated on a linear combination of two spatially separated profiles. If all trajectories cancel in both entries, all three states survive and the index is still minus one.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=29">§§5.1–5.2, equations (5.1)–(5.17) and figure 4, pp. 29–34</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=41">§5.6, equations (5.38)–(5.43), pp. 41–42</a></p>
+</section>
+<section aria-labelledby="critical-circles">
+<h2 id="critical-circles"><a href="#critical-circles"><span class="num" aria-hidden="true">06</span>Why does a matter circle give a vector-like pair?</a></h2>
+<p>In <a href="https://arxiv.org/abs/math/0012189">Kovalev’s twisted connected sum construction</a>, two asymptotically cylindrical Calabi–Yau threefolds are each multiplied by a circle. The gluing exchanges this external circle with a circle of the cylindrical end on the other side. A hyperkähler rotation matches the K3 fibers. In the models we study, the base of the K3 fibration is a three-sphere assembled from two solid tori. We retain an ALE region of each K3 fiber to describe the gauge theory.</p>
+<p>Stretching the neck makes the product description accurate far from the gluing region. A degeneration over a point in the base of one building block then persists along its entire external circle. The resulting <a href="../../research/g2/index.html#circles">critical circle of the Higgs potential</a> has a zero Hessian eigenvalue along the tangent. The Morse–Bott condition requires a nondegenerate normal Hessian. Its eigenvalues must be \(c,-c\) by harmonicity. For the same reason a two-dimensional critical surface with a nondegenerate normal Hessian is impossible.</p>
+<p>The transverse oscillator supplies one ground state \(\psi_\perp\) of degree one. Assuming the negative eigenline is orientable, this state extends around the circle. The tangential Hamiltonian is the ordinary circle Laplacian. Its two harmonic forms give</p>
+<p>\[
+\psi_\perp,\qquad d\theta\wedge\psi_\perp.
+\]</p>
+<p>The two have opposite chirality. Their mass matrix element on that circle vanishes. In the stretched-neck model with \(m\) critical circles, no isolated points and no flows between distinct circles, the two relative Betti numbers both equal \(m\). Each pair survives. More generally the existence of two perturbative generators on one circle leaves open their possible pairing with states elsewhere.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=36">§§5.4–5.5, equations (5.26)–(5.37), pp. 36–40</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=50">§§7.1–7.2, figure 11 and equations (7.11)–(7.14), pp. 50–54</a></p>
+</section>
+<section aria-labelledby="singular-transition">
+<h2 id="singular-transition"><a href="#singular-transition"><span class="num" aria-hidden="true">07</span>What change of geometry can give a nonzero index?</a></h2>
+<p>Break the rotational symmetry of a charge distribution by slightly deforming the source circles. A critical circle can split into isolated zeros. Along the old circle, a small variation of the potential generically has alternating maxima and minima. The one negative normal direction persists. A tangential minimum gives total index one and a tangential maximum gives total index two. One thus expects an equal number of the two kinds of points, as in the elliptic deformation of figure 13.</p>
+<p>The conclusion is global as well. A deformation preserving the topology of the excised pair preserves its relative Euler characteristic. A disjoint union of source circles satisfies \(n_+=\ell_+\) and \(n_-=\ell_-\). Regardless of the number of isolated enhancements created in the process, their signed count stays zero.</p>
+<p>Instead, join two positive source circles at a point to obtain a connected graph with two loops. Their contribution to \(n_+-\ell_+\) changes from \(2-2=0\) to \(1-2=-1\). With the negative sources held fixed the index decreases by one. The transition concerns the support of the sources. The resulting matter points are found by solving for zeros of the new field.</p>
+<p>If the two sources originate on opposite sides, the proposed geometric operation brings degenerating K3 fibers into the neck and collides them. The usual gluing requires a constant limiting K3 there. For sources on the same side, the transition would already destroy the product structure of that building block with its circle. The local calculation gives a criterion on the topology. Constructing a compact singular metric that realizes the collision requires additional control of the fibration.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=56">§§7.3–7.4, figures 13–14 and equations (7.18)–(7.19), pp. 56–59</a></p>
+</section>
+<section aria-labelledby="yukawa-couplings">
+<h2 id="yukawa-couplings"><a href="#yukawa-couplings"><span class="num" aria-hidden="true">08</span>How can three fields localized at different points interact?</a></h2>
+<p>In the \(E_6\) example of §8.3, two independent potentials \(f_a,f_b\) break the algebra to \(\mathfrak{su}(5)\) and two Abelian factors. The two tens and the five in a top Yukawa coupling see the functions</p>
+<p>\[
+-f_a-3f_b,\qquad 4f_a,\qquad -3f_a+3f_b.
+\]</p>
+<p>Their sum vanishes identically, even though their critical points can be separated. Each leg of a trivalent gradient tree carries a fiber sphere collapsing at one of these points. At the common vertex the oriented classes obey \(\alpha_1+\alpha_2+\alpha_3=0\). The three swept chains can therefore be closed in the fiber. For a rigid associative \(\gamma\) the membrane weight is proportional to</p>
+<p>\[
+\exp\!\left(i\int_\gamma(C+i\Phi)\right).
+\]</p>
+<p>The integral of the calibration \(\Phi\) gives the volume, while the three-form potential \(C\) supplies a phase. Charge conservation permits a tree. Its existence and the signed sum over all such trees require separate calculations. In the larger \(E_8\) model of figure 16 the charges allow one top Yukawa coupling and forbid the bottom coupling. The spectrum also includes an extra five. Integrating out pairs lifted by tunnelling can induce higher interactions among the surviving fields. For example, two cubic vertices joined by a massive pair induce a quartic term inversely proportional to the mass of that pair. An exponentially small mass can make this contribution important even when direct four-point terms are suppressed.</p>
+<p>In <a href="../2009.07136/index.html">Local G₂-Manifolds, Higgs Bundles and a Colored Quantum Mechanics</a> I subsequently computed the signed leading cubic overlap and treated examples with branching. For a geometric comparison, <a href="../2203.10022/index.html">our work on elliptic fibrations</a> uses a <a href="../../research/geometry/index.html#lines">collapsing circle transported along a path</a> to construct a relative two-cycle supporting a line defect. Here the transported cycles are spheres and the resulting closed three-cycle supports an instanton. A different extension starts with the \(\mathbb{CP}^3\) link itself. In <a href="../2304.03300/index.html">Junctions, Edge Modes, and G₂-Holonomy Orbifolds</a> we studied quotients whose singular rays support interacting five-dimensional sectors. In that case the degrees of freedom localized at the tip can remain coupled to those sectors.</p>
+<p class="source"><a href="https://arxiv.org/pdf/1812.06072v2#page=44">§§6.2–6.3, equations (6.5)–(6.14), figures 7–10, pp. 44–48</a> · <a href="https://arxiv.org/pdf/1812.06072v2#page=62">§§8.3–9, equations (8.9)–(8.23), figures 15–16, pp. 62–67</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/1812.06072v2">arXiv:1812.06072v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/hep-th/0109152">Chiral Fermions from Manifolds of $G_2$ Holonomy</a><br>Bobby Acharya, Edward Witten · <a href="https://arxiv.org/abs/hep-th/0109152">arXiv:hep-th/0109152</a></li>
+<li><a href="https://arxiv.org/abs/0905.1968">Hitchin&#39;s Equations and M-Theory Phenomenology</a><br>Tony Pantev, Martijn Wijnholt · <a href="https://arxiv.org/abs/0905.1968">arXiv:0905.1968</a></li>
+<li><a href="https://arxiv.org/abs/math/0012189">Twisted connected sums and special Riemannian holonomy</a><br>Alexei Kovalev · <a href="https://arxiv.org/abs/math/0012189">arXiv:math/0012189</a></li>
+<li><a href="../2009.07136/index.html">Local G₂-Manifolds, Higgs Bundles and a Colored Quantum Mechanics</a><br>Max Hübner · <a href="https://arxiv.org/abs/2009.07136">arXiv:2009.07136</a></li>
+<li><a href="../2203.10022/index.html">Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</a><br>Max Hübner, David R. Morrison, Sakura Schäfer-Nameki, Yi-Nan Wang · <a href="https://arxiv.org/abs/2203.10022">arXiv:2203.10022</a></li>
+<li><a href="../2304.03300/index.html">Junctions, Edge Modes, and G₂-Holonomy Orbifolds</a><br>Bobby Samir Acharya, Michele Del Zotto, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2304.03300">arXiv:2304.03300</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Andreas P. Braun, Sebastjan Cizel, Max Hübner, Sakura Schäfer-Nameki. <cite>Higgs Bundles for M-theory on G₂-Manifolds</cite>. Journal of High Energy Physics <strong>2019</strong> (3), 199 (2019). <a href="https://doi.org/10.1007/JHEP03(2019)199">10.1007/JHEP03(2019)199</a></p>
+<div class="citebar"><a href="1812.06072.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Braun:2018vhk,
+    author = {Braun, Andreas P. and Cizel, Sebastjan and H{\&#34;u}bner, Max and Sch{\&#34;a}fer-Nameki, Sakura},
+    title = &#34;{Higgs bundles for M-theory on $G_{2}$-manifolds}&#34;,
+    eprint = &#34;1812.06072&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1007/JHEP03(2019)199&#34;,
+    journal = &#34;JHEP&#34;,
+    volume = &#34;03&#34;,
+    pages = &#34;199&#34;,
+    year = &#34;2019&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/1709192">INSPIRE</a> · First submitted <time datetime="2018-12-14">14 December 2018</time> · Published <time datetime="2019-03">March 2019</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

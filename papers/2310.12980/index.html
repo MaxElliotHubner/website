@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SymTrees and Multi-Sector QFTs | Max Hübner</title>
+<meta name="description" content="How a junction of symmetry theories fixes the charges of Wilson lines after adjoint Higgsing and lets one compare dressed lines across nearby ranks.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2310.12980/">
+<meta name="citation_title" content="SymTrees and Multi-Sector QFTs">
+<meta name="citation_author" content="Florent Baume">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Ethan Torres">
+<meta name="citation_author" content="Andrew P. Turner">
+<meta name="citation_author" content="Xingyang Yu">
+<meta name="citation_publication_date" content="2024/05/10">
+<meta name="citation_arxiv_id" content="2310.12980">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2310.12980">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/PhysRevD.109.106013">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="109">
+<meta name="citation_issue" content="10">
+<meta name="citation_firstpage" content="106013">
+<meta name="citation_online_date" content="2024/05/10">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2310.12980/#article", "@type": "ScholarlyArticle", "abstract": "The global symmetries of a $D$-dimensional QFT can, in many cases, be captured in terms of a $(D+1)$-dimensional symmetry topological field theory (SymTFT). In this work we construct a $(D+1)$-dimensional theory which governs the symmetries of QFTs with multiple sectors which have connected correlators that admit a decoupling limit. The associated symmetry field theory decomposes into a SymTree, namely a treelike structure of SymTFTs fused along possibly non-topological junctions. In string-realized multi-sector QFTs, these junctions are smoothed out in the extra-dimensional geometry, as we demonstrate in examples. We further use this perspective to study the fate of higher-form symmetries in the context of holographic large $M$ averaging where the topological sectors of different large $M$ replicas become dressed by additional extended operators associated with the SymTree.", "author": [{"@type": "Person", "name": "Florent Baume"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Ethan Torres"}, {"@type": "Person", "name": "Andrew P. Turner"}, {"@type": "Person", "name": "Xingyang Yu"}], "datePublished": "2024-05-10", "description": "How a junction of symmetry theories fixes the charges of Wilson lines after adjoint Higgsing and lets one compare dressed lines across nearby ranks.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2310.12980v2", "encodingFormat": "application/pdf"}, "headline": "SymTrees and Multi-Sector QFTs", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2310.12980"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/PhysRevD.109.106013"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2024", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "109"}, "issueNumber": "10"}, "name": "SymTrees and Multi-Sector QFTs", "pagination": "106013", "sameAs": ["https://arxiv.org/abs/2310.12980", "https://inspirehep.net/literature/2712726", "https://doi.org/10.1103/PhysRevD.109.106013"], "url": "https://www.max-hubner.com/papers/2310.12980/", "version": "arXiv:2310.12980v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#local-decoupling"><span aria-hidden="true">01</span>Decoupling</a>
+<a href="#global-quotient"><span aria-hidden="true">02</span>The global quotient</a>
+<a href="#critical-shell"><span aria-hidden="true">03</span>Radial shells</a>
+<a href="#junction-photon"><span aria-hidden="true">04</span>The junction photon</a>
+<a href="#membrane-intersections"><span aria-hidden="true">05</span>Membrane charges</a>
+<a href="#other-junctions"><span aria-hidden="true">06</span>Other junctions</a>
+<a href="#averaged-lines"><span aria-hidden="true">07</span>Averaging over ranks</a>
+<a href="#rearranging-branches"><span aria-hidden="true">08</span>Rearranging branches</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/symtft/index.html#group-2310.12980">Symmetry theories and interfaces</a></nav>
+<article>
+<header>
+<h1>SymTrees and Multi-Sector QFTs</h1>
+<p class="authors">Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner, Xingyang Yu</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>109</strong> (10), 106013 (2024)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2310.12980">arXiv:2310.12980</a>
+<a href="https://arxiv.org/pdf/2310.12980v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/2712726">INSPIRE</a>
+<a href="https://doi.org/10.1103/PhysRevD.109.106013">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A fundamental Wilson line entering either of two gauge theory sectors can carry an extra charge under a photon shared by both. Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner and Xingyang Yu derive this charge in seven-dimensional super Yang–Mills theory by following a membrane through a partially smoothed singularity. The two possible charges are the sizes of the opposite blocks divided by their greatest common divisor, with opposite signs. Their construction, the SymTree, joins several symmetry topological field theories along junctions that can have their own dynamics. It describes correlations between extended operators that survive decoupling of local sectors. The authors also propose a way to compare charged Wilson lines in a holographic average over nearby ranks.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#local-decoupling">What can two sectors share when their local correlators decouple?</a></li><li><a href="#global-quotient">Why does a fundamental Wilson line need an Abelian charge?</a></li><li><a href="#critical-shell">Where does the junction appear in M-theory?</a></li><li><a href="#junction-photon">How does the common Hopf circle give both torsion and a photon?</a></li><li><a href="#membrane-intersections">Which combinations of lines can cross without exciting the photon?</a></li><li><a href="#other-junctions">Does every junction carry a dynamical gauge field?</a></li><li><a href="#averaged-lines">How can Wilson lines of different ranks carry the same charge?</a></li><li><a href="#rearranging-branches">What changes when the branches are contracted or rearranged?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2310.12980v2">arXiv:2310.12980v2</a> · <time datetime="2024-01-29">29 January 2024</time></p>
+<p>The global symmetries of a $D$-dimensional QFT can, in many cases, be captured in terms of a $(D+1)$-dimensional symmetry topological field theory (SymTFT). In this work we construct a $(D+1)$-dimensional theory which governs the symmetries of QFTs with multiple sectors which have connected correlators that admit a decoupling limit. The associated symmetry field theory decomposes into a SymTree, namely a treelike structure of SymTFTs fused along possibly non-topological junctions. In string-realized multi-sector QFTs, these junctions are smoothed out in the extra-dimensional geometry, as we demonstrate in examples. We further use this perspective to study the fate of higher-form symmetries in the context of holographic large $M$ averaging where the topological sectors of different large $M$ replicas become dressed by additional extended operators associated with the SymTree.</p>
+</section>
+<section aria-labelledby="local-decoupling">
+<h2 id="local-decoupling"><a href="#local-decoupling"><span class="num" aria-hidden="true">01</span>What can two sectors share when their local correlators decouple?</a></h2>
+<p>Consider a theory with two sets of light fields. The only particles that carry both non-Abelian charges are very massive. Integrating them out generates interactions between the sectors suppressed by inverse powers of their mass. In an appropriate limit a connected correlation function with local insertions in both sectors then satisfies</p>
+<p>\[
+\langle O_1 O_2\rangle_{\mathrm{conn}}\longrightarrow 0.
+\]</p>
+<p>We use such a limit for the non-topological operators of the different sectors to define the class of multi-sector theories under consideration. It leaves a question about a heavy external probe. Given a representation of the first gauge algebra, can one insert the corresponding Wilson line on a closed curve without specifying anything in the rest of the system?</p>
+<p>In the language of <a href="https://arxiv.org/abs/1212.1692">relative field theories developed by Freed and Teleman</a>, a sector can supply a state in a space of partition functions. For a single sector the symmetry topological field theory (SymTFT) lives on an interval times spacetime. The physical boundary prepares this state. A topological boundary specifies, among other things, which charges are mutually local and give genuine defects. Pairing the boundaries gives the partition function</p>
+<p>\[
+Z=\langle B_{\mathrm{top}}\mid B_{\mathrm{phys}}\rangle .
+\]</p>
+<p>For two sectors we can keep both physical boundaries and use one topological boundary for the whole system. The three intervals meet at a junction. A line in spacetime lifts to a surface extending along the intervals. Following this surface from the topological boundary gives several possibilities. It can reach one physical boundary and leave a line along the junction. It can also split and reach both sectors. The <a href="../../research/symtft/index.html#boundary-data">choice of boundary conditions</a> and the junction together decide which configurations exist.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=9">§2, equations (2)–(7) and figures 2–5, pp. 8–13</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=16">§§2.1–2.2, figures 7–9, pp. 15–19</a></p>
+</section>
+<section aria-labelledby="global-quotient">
+<h2 id="global-quotient"><a href="#global-quotient"><span class="num" aria-hidden="true">02</span>Why does a fundamental Wilson line need an Abelian charge?</a></h2>
+<p>Start with the simply connected group \(SU(N)\) and an adjoint expectation value with two distinct eigenvalues of multiplicities \(N_1,N_2\). The unbroken transformations preserve both eigenspaces and have total determinant one. Set \(N=N_1+N_2\), \(g=\gcd(N_1,N_2)\) and \(L=N_1N_2/g\). A useful map onto the unbroken group sends</p>
+<p>\[
+(A,B,z)\longmapsto
+\operatorname{diag}\big(z^{N_2/g}A,z^{-N_1/g}B\big)
+\]</p>
+<p>with \(A\in SU(N_1)\), \(B\in SU(N_2)\) and \(z\in U(1)\). The determinant constraint fixes the ratio of the two exponents. We take them relatively prime so that the Abelian circle is parametrized once.</p>
+<p>For the image to be the identity, the two special unitary matrices must each be scalar, determined by \(z\). Taking the determinant in either block imposes \(z^L=1\). Every such root gives an element of the kernel. Consequently</p>
+<p>\[
+S(U(N_1)\times U(N_2))\simeq
+\frac{SU(N_1)\times SU(N_2)\times U(1)}{\mathbb Z_L}.
+\]</p>
+<p>A representation of the product descends to this group precisely when the kernel acts trivially. For a fundamental in the first block, the scalar matrix in the kernel contributes \(z^{-N_2/g}\). A line of Abelian charge \(N_2/g\) cancels this factor. The quotient fixes the charge modulo \(L\). Restricting the fundamental of the parent group selects a particular representative in each block.</p>
+<p>For example, separate ten colors into blocks of four and six. The kernel has order twelve. The ten-dimensional representation branches as</p>
+<p>\[
+\mathbf{10}\longrightarrow
+(\mathbf4,\mathbf1)_{3}\oplus(\mathbf1,\mathbf6)_{-2}.
+\]</p>
+<p>Either summand can be inserted as a Wilson line of the unbroken group. Removing the subscript from the first and assigning zero Abelian charge would leave an uncancelled fourth root of unity on the generator of the kernel.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=35">§§4.2–4.3, equations (33)–(39), pp. 34–35</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=41">§4.3, equation (56), p. 40</a></p>
+</section>
+<section aria-labelledby="critical-shell">
+<h2 id="critical-shell"><a href="#critical-shell"><span class="num" aria-hidden="true">03</span>Where does the junction appear in M-theory?</a></h2>
+<p>The gauge theory can be engineered on an \(A_{N-1}\) singularity. Separating the two blocks corresponds to a partial smoothing which, in suitable complex coordinates, takes the form</p>
+<p>\[
+x^2+y^2=(z-t_1)^{N_1}(z-t_2)^{N_2}.
+\]</p>
+<p>The parameters obey \(N_1t_1+N_2t_2=0\) for the traceless adjoint. A membrane wrapping a compact cycle between the points gives a particle with mass proportional to \(|t_1-t_2|\). This makes the scale in the decoupling argument concrete. At fixed energy the exchange of such particles is suppressed as one increases the separation. The total charge enclosed by a surface at infinity stays fixed throughout the deformation.</p>
+<p>A small neighborhood of each singular point now has its own link. A large sphere enclosing both points still sees the link of the original singularity. To relate the three links we choose an increasing family of neighborhoods \(B_r\) and consider their boundaries \(U_r\). Each connected component of a regular shell gives a branch as long as its topology stays fixed. A change in the topology picks out a junction.</p>
+<p>There is a convenient choice of shells in the type IIA description. Surround the two stacks of D6-branes by balls of equal radius in the transverse three-space. At the first contact the boundary spheres meet in a point. Beyond this radius follow the outer boundary of the union. Lifting back to M-theory adds a circle fiber. The flux through a sphere enclosing \(k\) branes gives a circle bundle of Chern number \(k\), with total space \(Y_k=S^3/\mathbb Z_k\).</p>
+<p>In particular the point of contact lifts to an entire Hopf circle \(S^1_H\). The three stages of the construction are</p>
+<p>\[
+U_r=\begin{cases}
+Y_{N_1}\sqcup Y_{N_2} &amp; r&lt;r_*,\\
+Y_{N_1}\cup_{S^1_H}Y_{N_2} &amp; r=r_*,\\
+Y_N &amp; r&gt;r_* .
+\end{cases}
+\]</p>
+<p>This extends the <a href="https://arxiv.org/abs/2112.02092">reduction on the asymptotic link of Apruzzi, Bonetti, García Etxebarria, Hosseini and Schäfer-Nameki</a> to a family of links. Reducing on the regular components determines the three eight-dimensional topological theories. To obtain boundary conditions for their fields one needs the maps relating these components to the critical shell.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=26">§3.1, equations (11)–(24), pp. 25–30</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=36">§4.3, figure 17 and equations (40)–(42), pp. 35–36</a></p>
+</section>
+<section aria-labelledby="junction-photon">
+<h2 id="junction-photon"><a href="#junction-photon"><span class="num" aria-hidden="true">04</span>How does the common Hopf circle give both torsion and a photon?</a></h2>
+<p>Write \(U_*=U_{r_*}\). In either lens space the fiber generates first homology. The two inclusions of the common circle enter the Mayer–Vietoris sequence with opposite signs. Since each lens space has vanishing second homology, the relevant part of the integral sequence is</p>
+<p>\[
+0\to H_2(U_*)\to\mathbb Z
+\xrightarrow{\,f\,}\mathbb Z_{N_1}\oplus\mathbb Z_{N_2}
+\to H_1(U_*)\to 0,
+\qquad f(m)=(m,-m).
+\]</p>
+<p>The cokernel identifies the two fiber generators. The resulting single generator is killed by both \(N_1\) and \(N_2\), hence has order \(g\). The kernel consists of windings divisible by both block sizes. Its positive generator is \(L\). Thus \(H_2(U_*)\) is free of rank one, even when the first homology is trivial.</p>
+<p>The two groups have different roles in the reduction of the M-theory three-form. In degree two the corresponding integral cohomology is \(\mathbb Z\oplus\mathbb Z_g\). Lifting the classes to differential cohomology retains the finite holonomies together with the ordinary fluxes. The torsion coefficient matches discrete two-form fields on the branches. For a branch labeled by \(k=N_1,N_2,N\), the part of its action pairing the electric and magnetic fields reads</p>
+<p>\[
+S_8^{(k)}\supset\frac{2\pi i}{k}\int B_2^{(k)}\cup\delta C_5^{(k)} .
+\]</p>
+<p>For example, on the four-color branch an electric two-form and a magnetic five-form have a fourth-root braiding phase for unit charges and unit linking. On the six-color branch the corresponding phase is a sixth root. The matching condition at the junction compares their common order-two data with the order-two data on the ten-color branch. Once this condition is imposed the discrete junction field can be eliminated.</p>
+<p>There is also a free mode in the common kernel of the restrictions to the neighboring shells. Reducing on the corresponding internal two-form gives a seven-dimensional gauge potential. For a propagating photon its internal profile must be square integrable. In this example the unbroken Abelian gauge field in the Higgs description supplies that physical input. Supersymmetry places it in a vector multiplet. The junction of the three topological theories therefore has a kinetic term of its own.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=38">§4.3, equations (43)–(55) and note 26, pp. 37–39</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=77">Appendices C.1–C.4, equations (126)–(142), pp. 76–79</a></p>
+</section>
+<section aria-labelledby="membrane-intersections">
+<h2 id="membrane-intersections"><a href="#membrane-intersections"><span class="num" aria-hidden="true">05</span>Which combinations of lines can cross without exciting the photon?</a></h2>
+<p>In the electric polarization an M2-brane on a two-chain running from infinity to a singularity gives a Wilson line. To measure its charge at the junction, choose a chain \(\Sigma_i\) in each lens space with \(\partial\Sigma_i=N_i S^1_H\). The primitive closed surface in the critical shell is obtained by matching the first common multiple of the two boundaries,</p>
+<p>\[
+\Sigma=\frac{N_2}{g}\Sigma_1-\frac{N_1}{g}\Sigma_2 .
+\]</p>
+<p>In the full partially smoothed space this surface represents \(L\) times the compact generator. Keeping track of the space in which the class is primitive matters for the charge normalization.</p>
+<p>Let \(\gamma_i\) be a displaced fiber in the corresponding lens space, oriented so that \(\gamma_i\cdot\Sigma_j=\delta_{ij}\). Intersecting the membrane cross-section with \(\Sigma\) gives</p>
+<p>\[
+q_1=\frac{N_2}{g},\qquad q_2=-\frac{N_1}{g}.
+\]</p>
+<p>A membrane running between singularities reverses the second orientation. Its charge \(q_1-q_2=N/g\) agrees with that of an off-diagonal massive gauge boson. For lines entering from infinity the smallest positive multiplicities giving zero total charge are \(N_1/g\) and \(N_2/g\). In the split of ten colors, two lines of charge three and three of charge minus two suffice. The resulting composite still has parent center charge five modulo ten.</p>
+<p>The dual picture uses an <a href="../2209.03343/index.html">M5-brane wrapped at infinity</a>. A common scalar phase in the two special unitary factors must have order dividing both ranks. Precisely \(\mathbb Z_g\subset\mathbb Z_N\) can therefore act through the two factors alone. Here the common phase is \(-1\). To follow the full center through the junction one also needs the Abelian identifications in equations (51)–(53). For this purpose the relevant finite subgroup of the junction circle fits in the extension</p>
+<p>\[
+0\longrightarrow\mathbb Z_L\longrightarrow\mathbb Z_{LN/g}
+\longrightarrow\mathbb Z_{N/g}\longrightarrow0.
+\]</p>
+<p>The subgroup on the left implements the identification with the two block centers. The quotient on the right accounts for the part of the parent center left after removing the common subgroup. In the example the middle group has order sixty. Its appearance does not enlarge the parent electric symmetry to order sixty. It specifies which Abelian backgrounds participate in matching the three branches. This separates the <a href="../../research/branes/index.html#boundary-cycles">linking measurement at infinity</a> from the calculation of the individual charges.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=39">§4.3, equations (50)–(53), p. 38</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=41">§4.4, equations (57)–(59), pp. 40–42</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=77">Appendix C.1, equations (127)–(129), p. 76</a></p>
+</section>
+<section aria-labelledby="other-junctions">
+<h2 id="other-junctions"><a href="#other-junctions"><span class="num" aria-hidden="true">06</span>Does every junction carry a dynamical gauge field?</a></h2>
+<p>The field at a junction depends on which higher-dimensional potential is reduced and on how its internal modes restrict to the branches. Consider a tensor branch flow of a six-dimensional superconformal field theory in F-theory. For the cyclic base quotients in §5.1 the same lens spaces can occur. A D3-brane wrapped on a two-chain now gives a surface defect. Its unscreened charge belongs to the <a href="https://arxiv.org/abs/1503.04806">defect group studied by Del Zotto, Heckman, Park and Rudelius</a>. The relevant seven-dimensional topological action pairs a three-form with its own derivative. The junction includes a six-dimensional tensor multiplet.</p>
+<p>In another example the junction only enforces matching conditions. M-theory on \((T^2\times\mathbb C^2)/\mathbb Z_3\) gives three isolated five-dimensional \(E_0\) sectors. Their small links are copies of \(S^5/\mathbb Z_3\). On the outer branch there are two independent discrete two-form fields. In the basis of differences, one obtains the matching rule</p>
+<p>\[
+B_2^{(a_{ij})}\big|_{r_*}
+=B_2^{(i)}\big|_{r_*}-B_2^{(j)}\big|_{r_*}
+\quad\text{in }\mathbb Z_3 .
+\]</p>
+<p>The three pairwise differences sum to zero in cyclic order, accounting for the two independent combinations. Even the continuous field strength on the critical shell is supplied by restriction from the outer branch. There is no independent junction multiplet in this reduction.</p>
+<p>The group-theoretic constraint also survives without supersymmetry. Section 7 considers a four-dimensional adjoint scalar potential chosen to produce the two-block vacuum well above the strong coupling scales. The two simple factors can confine at different scales. In the proposed infrared description the photon remains gapless and the common finite electric one-form symmetry survives confinement.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=43">§5.1, equations (61)–(63), pp. 42–43</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=59">§§6.3–7, figure 24 and equations (89)–(100), pp. 58–63</a></p>
+</section>
+<section aria-labelledby="averaged-lines">
+<h2 id="averaged-lines"><a href="#averaged-lines"><span class="num" aria-hidden="true">07</span>How can Wilson lines of different ranks carry the same charge?</a></h2>
+<p>Separate \(N\) D3-branes into \(K\) stacks. On the Coulomb branch the trace constraint leaves \(K-1\) independent Abelian gauge fields. Pick a Young diagram \(Y\) that defines a representation in each stack. For each term include the Abelian line required by the embedding into the parent group. Equation (74) then gives a collective operator</p>
+<p>\[
+W_Y=\sum_{i=1}^{K}W_{R_Y^i,q_i}.
+\]</p>
+<p>All terms acquire the same parent center phase, determined by the number of boxes. Comparing the phases of bare fundamentals under the individual centers would give \(K\) answers depending on the ranks.</p>
+<p>The motivation comes from the <a href="https://arxiv.org/abs/2111.06404">construction of averages by Heckman, Turner and Yu</a>. For a sum of corresponding local operators, connected correlators discard contributions from independent sectors with different labels. Dividing by \(K\) then produces a mean of single-sector correlators. In the holographic application the sectors can have separate semiclassical throats with the same AdS radius. Restricting attention to collective observables is essential to the interpretation as an average.</p>
+<p>We propose allowing \(N_i=M+\epsilon_i\), with \(|\epsilon_i|\ll M\). For the choice \(\sum_i N_i=LM\), the polarization with gauge group \(SU(LM)/\mathbb Z_L\) has electric center \(\mathbb Z_M\). Here \(L\) denotes the order of the quotient in §8. A genuine electric representation must descend through this quotient. For example, a parent diagram with \(L\) boxes has trivial phase on the gauged subgroup and unit charge under the residual center.</p>
+<p>The construction gives a common charge assignment for suitable lines. Identifying their observables with a gravitational average is a further proposal. At short distances the interactions distinguishing the full brane system become accessible, and sufficiently detailed sampling can resolve the separate sectors.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=48">§5.2.1, equations (68)–(74), pp. 47–48</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=65">§8.1, equations (101)–(105) and figure 25, pp. 64–68</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=89">Appendix E, pp. 88–90</a></p>
+</section>
+<section aria-labelledby="rearranging-branches">
+<h2 id="rearranging-branches"><a href="#rearranging-branches"><span class="num" aria-hidden="true">08</span>What changes when the branches are contracted or rearranged?</a></h2>
+<p>Retract the two inner intervals in the seven-dimensional example. Reducing their topological theories along the intervals combines both physical boundaries with the junction. The result is a single physical boundary for the outer SymTFT. It still carries the two simple gauge algebras and the photon. Physically bringing the two singularities together is a different operation. The wrapped membranes between them become massless, restoring the missing gauge bosons of \(\mathfrak{su}(N)\). In an isolated multi-sector model there may be no corresponding parent fixed point at all.</p>
+<p>The distinction also arises when comparing geometric constructions. In the earlier <a href="../2307.13027/index.html">analysis of compact K3 models</a>, Abelian degrees of freedom occur at a boundary shared by several local symmetry theories. With a SymTree we can study such a junction without a compact gravitational completion. In <a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a> several relative theories at corners can in turn be assembled into a tree. The later <a href="../2611.25012/index.html">bordism construction of interfaces</a> gives a two-ended example in which matching conditions suffice even though fusion changes the physical boundary.</p>
+<p>With three local sectors one can first merge the first two or the last two. Different filtrations of a geometry can make these choices natural. A test is to contract the intermediate interval in each tree and compare the resulting junctions with identical external boundary conditions. Equation (8) allows the partition functions to differ by a phase. The examples studied here exhibit no such obstruction. Determining the comparison for junctions coupled to additional gapless sectors remains open.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2310.12980v2#page=13">§2, figures 4–6 and equations (7)–(9), pp. 12–14</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=40">§4.3, retraction, p. 39</a> · <a href="https://arxiv.org/pdf/2310.12980v2#page=70">§9, p. 69</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2310.12980v2">arXiv:2310.12980v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/1212.1692">Relative quantum field theory</a><br>Daniel S. Freed, Constantin Teleman · <a href="https://arxiv.org/abs/1212.1692">arXiv:1212.1692</a></li>
+<li><a href="https://arxiv.org/abs/2112.02092">Symmetry TFTs from String Theory</a><br>Fabio Apruzzi, Federico Bonetti, Iñaki García Etxebarria, Saghar S. Hosseini, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2112.02092">arXiv:2112.02092</a></li>
+<li><a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2209.03343">arXiv:2209.03343</a></li>
+<li><a href="https://arxiv.org/abs/1503.04806">On the Defect Group of a 6D SCFT</a><br>Michele Del Zotto, Jonathan J. Heckman, Daniel S. Park, Tom Rudelius · <a href="https://arxiv.org/abs/1503.04806">arXiv:1503.04806</a></li>
+<li><a href="https://arxiv.org/abs/2111.06404">Disorder Averaging and its UV (Dis)Contents</a><br>Jonathan J. Heckman, Andrew P. Turner, Xingyang Yu · <a href="https://arxiv.org/abs/2111.06404">arXiv:2111.06404</a></li>
+<li><a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2307.13027">arXiv:2307.13027</a></li>
+<li><a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2408.12600">arXiv:2408.12600</a></li>
+<li><a href="../2611.25012/index.html">Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms</a><br>Max Hübner, Ling Lin, Daniel Robbins, Subham Roy · <a href="https://arxiv.org/abs/2611.25012">arXiv:2611.25012</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner, Xingyang Yu. <cite>SymTrees and Multi-Sector QFTs</cite>. Physical Review D <strong>109</strong> (10), 106013 (2024). <a href="https://doi.org/10.1103/PhysRevD.109.106013">10.1103/PhysRevD.109.106013</a></p>
+<div class="citebar"><a href="2310.12980.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Baume:2023kkf,
+    author = {Baume, Florent and Heckman, Jonathan J. and H{\&#34;u}bner, Max and Torres, Ethan and Turner, Andrew P. and Yu, Xingyang},
+    title = &#34;{SymTrees and Multi-Sector QFTs}&#34;,
+    eprint = &#34;2310.12980&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    reportNumber = &#34;ZMP-HH/23-13, CERN-TH-2023-183&#34;,
+    doi = &#34;10.1103/PhysRevD.109.106013&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;109&#34;,
+    number = &#34;10&#34;,
+    pages = &#34;106013&#34;,
+    year = &#34;2024&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2712726">INSPIRE</a> · First submitted <time datetime="2023-10-19">19 October 2023</time> · Published online <time datetime="2024-05-10">10 May 2024</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On the Holographic Dual of a Symmetry Operator at Finite Temperature | Max Hübner</title>
+<meta name="description" content="A twisted thermal trace measures brane tension in the black hole probe regime. The BTZ circle and a small R-symmetry rotation give two independent checks.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2503.16427/">
+<meta name="citation_title" content="On the Holographic Dual of a Symmetry Operator at Finite Temperature">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Chitraang Murdia">
+<meta name="citation_publication_date" content="2025/12/15">
+<meta name="citation_arxiv_id" content="2503.16427">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2503.16427">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/sg2d-frj1">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="112">
+<meta name="citation_issue" content="12">
+<meta name="citation_firstpage" content="126010">
+<meta name="citation_online_date" content="2025/12/15">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2503.16427/#article", "@type": "ScholarlyArticle", "abstract": "Topological symmetry operators of holographic large $N$ CFT$_D$\u0027s are dual to dynamical branes in the gravity dual AdS$_{D+1}$. We use this correspondence to establish a dictionary between thermal expectation values of symmetry operators in the Euclidean CFT$_D$ and the evaluation of gravitational saddles in the presence of a dynamical brane. Expectation values of $0$-form symmetry operators in the CFT$_D$ are then related to branes wrapped on volume minimizing cycles in the bulk, i.e., the Euclidean continuation of a black hole horizon. We illustrate with some representative examples, including gravity in AdS$_3$, duality / triality defects in 4D $\\mathcal{N} = 4$ Super Yang-Mills theory, and the dual of R-symmetry operators probing 5D BPS black holes.", "author": [{"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Chitraang Murdia"}], "datePublished": "2025-12-15", "description": "A twisted thermal trace measures brane tension in the black hole probe regime. The BTZ circle and a small R-symmetry rotation give two independent checks.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2503.16427v2", "encodingFormat": "application/pdf"}, "headline": "On the Holographic Dual of a Symmetry Operator at Finite Temperature", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2503.16427"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/sg2d-frj1"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2025", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "112"}, "issueNumber": "12"}, "name": "On the Holographic Dual of a Symmetry Operator at Finite Temperature", "pagination": "126010", "sameAs": ["https://arxiv.org/abs/2503.16427", "https://inspirehep.net/literature/2902257", "https://doi.org/10.1103/sg2d-frj1"], "url": "https://www.max-hubner.com/papers/2503.16427/", "version": "arXiv:2503.16427v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#twisted-trace"><span aria-hidden="true">01</span>Twisted traces</a>
+<a href="#noninvertible-insertion"><span aria-hidden="true">02</span>Non-invertible defects</a>
+<a href="#two-fillings"><span aria-hidden="true">03</span>Competing fillings</a>
+<a href="#tension"><span aria-hidden="true">04</span>Measuring tension</a>
+<a href="#btz-length"><span aria-hidden="true">05</span>The BTZ circle</a>
+<a href="#seven-branes"><span aria-hidden="true">06</span>Duality and triality</a>
+<a href="#index"><span aria-hidden="true">07</span>The R-symmetry index</a>
+<a href="#two-sides"><span aria-hidden="true">08</span>Two-sided preparation</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/holography/index.html#group-2503.16427">Symmetries in holography</a></nav>
+<article>
+<header>
+<h1>On the Holographic Dual of a Symmetry Operator at Finite Temperature</h1>
+<p class="authors">Jonathan J. Heckman, Max Hübner, Chitraang Murdia</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>112</strong> (12), 126010 (2025)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2503.16427">arXiv:2503.16427</a>
+<a href="https://arxiv.org/pdf/2503.16427v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/2902257">INSPIRE</a>
+<a href="https://doi.org/10.1103/sg2d-frj1">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A symmetry operator inserted in a thermal trace can measure the tension of a brane in the gravitational dual. Jonathan J. Heckman, Max Hübner and Chitraang Murdia propose comparing the Euclidean saddles with and without the insertion. When the black hole dominates both traces and the brane is a geometric probe, the logarithm of the suppression equals the horizon area times the brane tension. In thermal anti-de Sitter space the same spatial cycle can shrink away. The contrast is particularly simple in three dimensions, where the calculation reduces to the length of a circle. For a supersymmetric black hole in five dimensions, a small R-symmetry rotation gives an independent check through the variation of the superconformal index.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#twisted-trace">What can a thermal trace tell us about a topological operator?</a></li><li><a href="#noninvertible-insertion">How does a non-invertible symmetry enter the ensemble?</a></li><li><a href="#two-fillings">Which cycle survives the Hawking–Page transition?</a></li><li><a href="#tension">When can the boundary measurement be inverted to obtain a tension?</a></li><li><a href="#btz-length">How does the BTZ example reduce to a particle worldline?</a></li><li><a href="#seven-branes">Do two realizations of a duality have the same thermal cost?</a></li><li><a href="#index">Why does a small R-symmetry rotation measure the entropy in an index?</a></li><li><a href="#two-sides">What does an insertion on one side of an eternal black hole prepare?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2503.16427v2">arXiv:2503.16427v2</a> · <time datetime="2025-10-08">8 October 2025</time></p>
+<p>Topological symmetry operators of holographic large $N$ CFT$_D$&#39;s are dual to dynamical branes in the gravity dual AdS$_{D+1}$. We use this correspondence to establish a dictionary between thermal expectation values of symmetry operators in the Euclidean CFT$_D$ and the evaluation of gravitational saddles in the presence of a dynamical brane. Expectation values of $0$-form symmetry operators in the CFT$_D$ are then related to branes wrapped on volume minimizing cycles in the bulk, i.e., the Euclidean continuation of a black hole horizon. We illustrate with some representative examples, including gravity in AdS$_3$, duality / triality defects in 4D $\mathcal{N} = 4$ Super Yang-Mills theory, and the dual of R-symmetry operators probing 5D BPS black holes.</p>
+</section>
+<section aria-labelledby="twisted-trace">
+<h2 id="twisted-trace"><a href="#twisted-trace"><span class="num" aria-hidden="true">01</span>What can a thermal trace tell us about a topological operator?</a></h2>
+<p>Suppose we know how a symmetry acts on every local operator of a conformal field theory (CFT). We can surround a charged insertion by a sphere carrying the symmetry operator \(U\) and shrink the sphere. The result tells us how the insertion transforms. If we have a gravitational dual, this calculation still leaves a question unanswered. What does it cost to place the object implementing the transformation in the interior of the spacetime?</p>
+<p>In <a href="../2401.09538/index.html">our earlier work on the holographic dual of a topological symmetry operator</a>, we argued that the bulk object can have a metric-dependent worldvolume action. A test of this claim requires a configuration in which its support has a physically meaningful size. Consider the CFT on \(S^1_\beta\times S^{D-1}\), with \(\beta\) the inverse temperature. Wrap the zero-form symmetry operator on the entire spatial sphere at one Euclidean time. The observable is</p>
+<p>\[
+\langle U\rangle_\beta =
+\frac{\operatorname{Tr}(e^{-\beta H}U)}
+     {\operatorname{Tr}(e^{-\beta H})}.
+\]</p>
+<p>We can move the insertion around the thermal circle. We cannot shrink it to a point within the boundary spacetime. The spatial sphere represents a nontrivial homology class. Whether it remains nontrivial in the interior depends on how the thermal boundary is filled. This lets two geometries with the same asymptotic data give very different answers.</p>
+<p>The normalization removes any overall factor common to the partition functions. For a single dominant saddle the logarithm of the ratio is consequently sensitive to the change in the dimensionless Euclidean action. We will need to check saddle dominance separately in the numerator and denominator.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=2">§1 and §2, equations (1.1)–(1.2) and (2.1)–(2.2), pp. 1–2</a></p>
+</section>
+<section aria-labelledby="noninvertible-insertion">
+<h2 id="noninvertible-insertion"><a href="#noninvertible-insertion"><span class="num" aria-hidden="true">02</span>How does a non-invertible symmetry enter the ensemble?</a></h2>
+<p>For a conserved charge \(Q\), insertion of \(U=\exp(i\nu Q)\) weights each charge sector by a phase. If \(N_{E,q}\) counts states of energy \(E\) and charge \(q\), the numerator is a sum of \(N_{E,q}\exp(-\beta E+i\nu q)\). This admits a description in terms of an imaginary chemical potential. Even in this simple case the answer need not have unit modulus. Distinct states contribute phases that can cancel.</p>
+<p>Now consider a duality defect carrying a topological field theory of its own. There may be no continuous family of such operations near the identity. Provided the defect defines an operator on the Hilbert space in question, we can still perform the Euclidean path integral with this defect on the time slice. Equation (2.2) takes this insertion as the definition. It requires neither an infinitesimal charge nor an inverse. The choice of theory on the defect, including its normalization, matters for the resulting trace.</p>
+<p>In the gravitational description we must specify which brane is inserted. The calculation in §2 assumes that this brane can detach completely from the asymptotic boundary. For instance, specifying a particular noncentral element of a non-Abelian group can require a choice of frame transported from infinity. A configuration with a flux tube extending back to the boundary would have an additional contribution to its action. The detached calculation does not determine it.</p>
+<p>Even for a detached brane we should distinguish the real part of its action from the phase. The former can be controlled by its volume. The latter can retain information about a background charge or a topological worldvolume coupling.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=3">§2, equations (2.1)–(2.2) and notes 1–3, pp. 2–3</a> · <a href="https://arxiv.org/pdf/2503.16427v2#page=7">§2.1, note 7, p. 6</a></p>
+</section>
+<section aria-labelledby="two-fillings">
+<h2 id="two-fillings"><a href="#two-fillings"><span class="num" aria-hidden="true">03</span>Which cycle survives the Hawking–Page transition?</a></h2>
+<p>Take antiperiodic fermions around the thermal circle. The two fillings we retain are thermal anti-de Sitter space (AdS) and Euclidean AdS–Schwarzschild. Their competition underlies <a href="https://arxiv.org/abs/hep-th/9803131">Witten’s account of the thermal transition in the boundary gauge theory</a>. A useful way to distinguish the fillings is to follow the two factors of the boundary manifold towards smaller radius.</p>
+<p>In thermal AdS the time circle remains finite at the origin while the spatial sphere shrinks. A brane governed by its volume can contract with this sphere. In the black hole geometry the time circle closes off at \(r=r_+\). The remaining sphere has finite area. Smoothness fixes the period of Euclidean time in terms of the AdS radius \(\ell\) and \(r_+\),</p>
+<p>\[
+\beta=\frac{4\pi\ell^2 r_+}{D r_+^2+(D-2)\ell^2}.
+\]</p>
+<p>The mass parameter has been eliminated using the zero of the metric function. The spatial volume increases with \(r\), so the brane has a minimum at the tip of the Euclidean cigar. We refer to the sphere there as the horizon.</p>
+<p>To compare the actions, regulate both geometries at a large radius and first match the proper lengths of their boundary circles. Using the same coordinate period at the cutoff would give different boundary metrics. After removing the cutoff, equation (2.8) gives the sign of \(I_{\rm th}-I_{\rm bh}\) as the sign of \(r_+^2-\ell^2\). On the large black hole branch the black hole wins for \(r_+&gt;\ell\). At the crossing, substitution in the period gives \(\beta=2\pi\ell/(D-1)\). These comparisons concern the saddles before the insertion.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=4">§2, equations (2.3)–(2.9) and figure 1, pp. 3–5</a> · <a href="https://arxiv.org/pdf/2503.16427v2#page=15">Appendix A, p. 14</a></p>
+</section>
+<section aria-labelledby="tension">
+<h2 id="tension"><a href="#tension"><span class="num" aria-hidden="true">04</span>When can the boundary measurement be inverted to obtain a tension?</a></h2>
+<p>Write \(\Delta I=I_{\rm th}-I_{\rm bh}\) and denote the change of black hole action by \(I_B\). For a probe this is the action of the wrapped brane in the original metric. Dropping fluctuation prefactors and dividing both saddle sums by the untwisted black hole contribution gives</p>
+<p>\[
+\langle U\rangle_\beta\simeq
+\frac{e^{-\Delta I}+e^{-I_B}}{e^{-\Delta I}+1}.
+\]</p>
+<p>This expression is useful close to the transition. In thermal AdS, with \(\Delta I\) large and negative, the leading result is one. When \(\Delta I\) is large and positive the denominator is controlled by the black hole. For the same to be true in the numerator we also need \(\Delta I-\operatorname{Re} I_B\gg1\). Otherwise the cost of the brane can make the thermal AdS contribution important again. This second inequality follows directly from the ratio. It illustrates the danger of extracting a tension too close to the crossing.</p>
+<p>When both tests hold and the real action is geometric, the <a href="../../research/holography/index.html#thermal">thermal expectation value</a> gives the effective tension \(T_B\) through</p>
+<p>\[
+\begin{aligned}
+-\log|\langle U\rangle_\beta|&amp;\simeq T_B A,\\
+A&amp;=\operatorname{Vol}(S^{D-1}_{\rm unit})r_+^{D-1}
+=4G_N S_{\rm BH}.
+\end{aligned}
+\]</p>
+<p>The Euclidean brane has codimension two. A transverse disk consequently detects a conical deficit \(\chi\), with \(T_B=\chi/(8\pi G_N)\) in this approximation. Dividing the logarithm by the black hole entropy gives the fraction \(\chi/(2\pi)\). In particular, a small deficit can give a large suppression when the entropy is large. Small backreaction does not require the expectation value to be close to one.</p>
+<p>As an illustration of the competition, set the phase to zero and take \(\Delta I=5\) and \(I_B=8\) in the two-saddle expression. The black hole outweighs thermal AdS in the denominator by a factor \(e^5\). In the numerator thermal AdS outweighs the black hole by \(e^3\). The ratio is about \(0.0070\), whereas retaining the black hole alone would give \(e^{-8}\), about \(0.00034\). These are illustrative action differences. They show why suppression by itself is insufficient evidence for the probe formula, even when the ordinary partition function is well approximated by a black hole.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=5">§§2–2.1, equations (2.9)–(2.16) and figure 2, pp. 4–7</a></p>
+</section>
+<section aria-labelledby="btz-length">
+<h2 id="btz-length"><a href="#btz-length"><span class="num" aria-hidden="true">05</span>How does the BTZ example reduce to a particle worldline?</a></h2>
+<p>In three bulk dimensions the codimension-two object is a particle. Choose a rectangular boundary torus with coordinate periods \(2\pi T\) in Euclidean time and \(2\pi R\) in space. Here \(T=\beta/(2\pi)\) has units of length. Denote the radial coordinate by \(z\), with the conformal boundary at \(z=0\).</p>
+<p>In the nonrotating Bañados–Teitelboim–Zanelli (BTZ) solution, the time component of the metric contains \(1-z^2/T^2\). The time circle disappears at \(z=T\). The spatial metric component is \(g_{xx}=\ell^2/z^2\), so the shortest representative of the spatial circle has length</p>
+<p>\[
+L_{\min}=\int_0^{2\pi R}\frac{\ell}{T}\,dx
+=\frac{2\pi\ell R}{T}.
+\]</p>
+<p>The action of a particle of mass \(m\) winding once is \(mL_{\min}\). One can obtain the same result in a different way. Introduce a conical defect and subtract the original black hole action. Equation (3.4) gives \(2\pi\ell Rm/T\) for the shift. The agreement identifies the effective tension in this example. In the other solid torus the spatial circle closes at \(z=R\), so the minimum length in its class is zero.</p>
+<p>The calculation predicts a linear dependence on \(R/T\) for the logarithmic suppression in the black hole regime. A question particular to three dimensions is how this changes upon summing over additional fillings of the torus. The <a href="https://arxiv.org/abs/0712.0155">sum over geometries studied by Maloney and Witten</a> gives a setting in which to pose this question. The two-saddle calculation omits those terms.</p>
+<p>One can also check the entropy dependence without computing either regularized vacuum action. In three dimensions the entropy is \(L_{\min}/(4G_N)\). Dividing the particle action by this entropy gives \(4G_Nm\). A particle with deficit \(8\pi G_Nm\) therefore reproduces the same fraction \(\chi/(2\pi)\) at every aspect ratio at which this saddle calculation applies.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=8">§3.1, equations (3.1)–(3.4), notes 8–9 and figure 3, pp. 7–8</a></p>
+</section>
+<section aria-labelledby="seven-branes">
+<h2 id="seven-branes"><a href="#seven-branes"><span class="num" aria-hidden="true">06</span>Do two realizations of a duality have the same thermal cost?</a></h2>
+<p>Consider four-dimensional \(\mathcal N=4\) super Yang–Mills theory. A duality operation generally changes the coupling or the choice of genuine lines. To take a trace we need to return to the same theory. We choose a fixed coupling and compatible global data, including the boundary conditions for the two-form potentials. The constructions of <a href="https://arxiv.org/abs/2111.01141">Kaidi, Ohmori and Zheng</a> and <a href="https://arxiv.org/abs/2204.09025">Choi, Córdova, Hsin, Lam and Shao</a> explain how duality and triality operations can give non-invertible defects in four dimensions.</p>
+<p>In <a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a>, the underlying transformation is implemented by a seven-brane. The <a href="../../research/branes/index.html#duality-cuts">cut ending on the seven-brane</a> controls how charges transform. For the thermal problem, wrapping the internal \(S^5\) leaves three dimensions of the eight-dimensional worldvolume. They can wrap the spatial \(S^3\) at the Euclidean horizon.</p>
+<p>The seven-brane also determines a deficit. For example, at axio-dilaton \(i\) the Kodaira fibers III and III* have deficit fractions \(3/12\) and \(9/12\). A specification of the fixed coupling alone clearly does not determine the action. The paper discusses how stacking an additional topological theory can change the bulk tension while retaining the underlying duality operation.</p>
+<p>Inserting a tabulated fraction into the probe formula gives an estimate. These fractions are of order one. Treating the geometry as fixed is a separate approximation whose accuracy needs to be established for the chosen brane.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=10">§3.2, Kodaira table and notes 10–11, p. 9</a></p>
+</section>
+<section aria-labelledby="index">
+<h2 id="index"><a href="#index"><span class="num" aria-hidden="true">07</span>Why does a small R-symmetry rotation measure the entropy in an index?</a></h2>
+<p>For a supersymmetric black hole in \(\mathrm{AdS}_5\) one can compare with a boundary calculation. The black hole is extremal. The finite Euclidean circle now enters a superconformal index, with complex fugacities and a fermion grading. The interpretation of the resulting ratio differs from that of a thermal average with positive Boltzmann weights.</p>
+<p>Use the three R-charges \(Q_a\) and two angular momenta \(J_j\). The microscopic calculation of <a href="https://arxiv.org/abs/1810.11442">Cabo-Bizet, Cassani, Martelli and Murthy</a> relates the index to the gravitational action. In the entropy extremization of <a href="https://arxiv.org/abs/1705.05383">Hosseini, Hristov and Zaffaroni</a>, the R-charge potentials \(\varphi_a\) and angular potentials \(\omega_j\) obey a linear constraint. Its Lagrange multiplier satisfies \(-2\pi i\Lambda_{\rm crit}=S_{\rm BH}\). At the critical point the derivative of the on-shell action with respect to each \(\varphi_a\) is therefore \(2\pi i Q_a-S_{\rm BH}\). The same entropy enters all three derivatives because each potential occurs with the same coefficient in the constraint.</p>
+<p>Insert \(U_\alpha=\exp(2\pi i\sum_a\alpha_a\widehat Q_a)\). In the conventions of §3.3 this shifts \(\varphi_a\) by \(-\alpha_a\). Varying these potentials alone need not preserve the constraint. We evaluate a formal ratio with the insertion, expanding about the original constrained saddle. Its first variation gives</p>
+<p>\[
+\log\langle U_\alpha\rangle_{\rm Index}
+\simeq 2\pi i\sum_a\alpha_a Q_a
+-S_{\rm BH}\sum_a\alpha_a.
+\]</p>
+<p>The imaginary term measures the charge of the black hole linked by the brane. For the real term, <a href="../2501.17911/index.html">the Cartan monodromy solutions</a> give \(\chi/(2\pi)=\sum_a\alpha_a\) on the small-angle branch used here. The resulting area term agrees with the index calculation. Extrapolating the linear expression around an entire period would lose the periodicity of the rotation. The check is local in the angles and leading order at large \(N\).</p>
+<p>Appendix B.2 considers a related experiment with nearly extremal R-charged black holes of vanishing angular momenta. The ensemble now holds \(\beta\) and the charge potentials fixed. Its density operator contains the Boltzmann factor and the charge weights, with no fermion grading. One again expects a phase from linking the charged black hole and a real action from the brane at the outer horizon. Here the deficit calculation supplies a prediction for the trace. In the supersymmetric example the variation of the known index instead supplies a quantity against which to check that prediction.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=11">§3.3, equations (3.5)–(3.17), figure 4 and note 15, pp. 10–12</a> · <a href="https://arxiv.org/pdf/2503.16427v2#page=17">Appendix B.2, a separate near-extremal ensemble, pp. 16–17</a></p>
+</section>
+<section aria-labelledby="two-sides">
+<h2 id="two-sides"><a href="#two-sides"><span class="num" aria-hidden="true">08</span>What does an insertion on one side of an eternal black hole prepare?</a></h2>
+<p>Prepare two copies of the CFT in the thermofield double. In a paired energy basis, with the sum including degeneracies, the state is</p>
+<p>\[
+|\Psi_\beta\rangle=
+Z_\beta^{-1/2}\sum_n e^{-\beta E_n/2}
+|n\rangle_L\otimes |n\rangle_R .
+\]</p>
+<p>Insert \(U_R\) on the right. Contracting the left states sets the two energy labels equal, leaving \(\sum_n e^{-\beta E_n}\langle n|U_R|n\rangle/Z_\beta\). This is precisely the trace with which we started. No assumption about a gravitational saddle is needed for this identity.</p>
+<p>In <a href="https://arxiv.org/abs/hep-th/0106112">Maldacena’s two-sided description</a>, a Euclidean path integral prepares initial data for the Lorentzian black hole. Including the wrapped brane modifies that preparation. The overlap just computed says how the insertion affects the state at the preparation surface. Real-time propagation of the corresponding perturbation requires a further calculation.</p>
+<p>There is also a prior question about the phrase “two copies.” In the subsequent <a href="../2505.23887/index.html">work on symmetry theories and Wigner’s function</a>, the two ends of the Euclidean preparation carry choices of topological boundary condition. One can ask which choices allow the common preparation assumed here. This question about the global form of the theories is separate from the cost of inserting an operator once the pair has been fixed.</p>
+<p>Another possible test is to replace the thermal boundary by \(S^m\times S^n\). An operator wrapping \(S^m\) would generate a symmetry of degree \(n-1\). To repeat the argument one would need competing fillings and a stable brane representative in the appropriate homology class. This extension is proposed in §4.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2503.16427v2#page=14">§4, note 16 and equations (4.1)–(4.2), p. 13</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2503.16427v2">arXiv:2503.16427v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2401.09538/index.html">On the Holographic Dual of a Topological Symmetry Operator</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2401.09538">arXiv:2401.09538</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/9803131">Anti-de Sitter Space, Thermal Phase Transition, And Confinement In Gauge Theories</a><br>Edward Witten · <a href="https://arxiv.org/abs/hep-th/9803131">arXiv:hep-th/9803131</a></li>
+<li><a href="https://arxiv.org/abs/0712.0155">Quantum Gravity Partition Functions in Three Dimensions</a><br>Alexander Maloney, Edward Witten · <a href="https://arxiv.org/abs/0712.0155">arXiv:0712.0155</a></li>
+<li><a href="https://arxiv.org/abs/2111.01141">Kramers-Wannier-like duality defects in (3+1)d gauge theories</a><br>Justin Kaidi, Kantaro Ohmori, Yunqin Zheng · <a href="https://arxiv.org/abs/2111.01141">arXiv:2111.01141</a></li>
+<li><a href="https://arxiv.org/abs/2204.09025">Non-invertible Condensation, Duality, and Triality Defects in 3+1 Dimensions</a><br>Yichul Choi, Clay Córdova, Po-Shen Hsin, Ho Tat Lam, Shu-Heng Shao · <a href="https://arxiv.org/abs/2204.09025">arXiv:2204.09025</a></li>
+<li><a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Xingyang Yu, Hao Y. Zhang · <a href="https://arxiv.org/abs/2212.09743">arXiv:2212.09743</a></li>
+<li><a href="https://arxiv.org/abs/1810.11442">Microscopic origin of the Bekenstein-Hawking entropy of supersymmetric AdS$_{\bf 5}$ black holes</a><br>Alejandro Cabo-Bizet, Davide Cassani, Dario Martelli, Sameer Murthy · <a href="https://arxiv.org/abs/1810.11442">arXiv:1810.11442</a></li>
+<li><a href="https://arxiv.org/abs/1705.05383">An extremization principle for the entropy of rotating BPS black holes in AdS$_5$</a><br>Seyed Morteza Hosseini, Kiril Hristov, Alberto Zaffaroni · <a href="https://arxiv.org/abs/1705.05383">arXiv:1705.05383</a></li>
+<li><a href="../2501.17911/index.html">Metric Isometries, Holography, and Continuous Symmetry Operators</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2501.17911">arXiv:2501.17911</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0106112">Eternal Black Holes in AdS</a><br>Juan M. Maldacena · <a href="https://arxiv.org/abs/hep-th/0106112">arXiv:hep-th/0106112</a></li>
+<li><a href="../2505.23887/index.html">Symmetry Theories, Wigner&#39;s Function, Compactification, and Holography</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2505.23887">arXiv:2505.23887</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Jonathan J. Heckman, Max Hübner, Chitraang Murdia. <cite>On the Holographic Dual of a Symmetry Operator at Finite Temperature</cite>. Physical Review D <strong>112</strong> (12), 126010 (2025). <a href="https://doi.org/10.1103/sg2d-frj1">10.1103/sg2d-frj1</a></p>
+<div class="citebar"><a href="2503.16427.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Heckman:2025isn,
+    author = {Heckman, Jonathan J. and H{\&#34;u}bner, Max and Murdia, Chitraang},
+    title = &#34;{On the holographic dual of a symmetry operator at finite temperature}&#34;,
+    eprint = &#34;2503.16427&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1103/sg2d-frj1&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;112&#34;,
+    number = &#34;12&#34;,
+    pages = &#34;126010&#34;,
+    year = &#34;2025&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2902257">INSPIRE</a> · First submitted <time datetime="2025-03-20">20 March 2025</time> · Published online <time datetime="2025-12-15">15 December 2025</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms | Max Hübner</title>
+<meta name="description" content="A bordism interface explains why the circle reduction of a frozen D₅ singularity has an electric symmetry with a kernel and a faithful magnetic dual.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2611.25012/">
+<meta name="citation_title" content="Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Ling Lin">
+<meta name="citation_author" content="Daniel Robbins">
+<meta name="citation_author" content="Subham Roy">
+<meta name="citation_publication_date" content="2026/11/18">
+<meta name="citation_arxiv_id" content="2611.25012">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2611.25012">
+<meta name="citation_language" content="en">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2611.25012/#article", "@type": "ScholarlyArticle", "abstract": "M-theory local models may exhibit torsional cycles and other non-trivial topology which interpolate between quantum field theory sectors localized at singularities and the asymptotic regions of the local model. We show that such structures give rise, in standard decoupling limits, to additional topological sectors which can couple non-trivially to the localized QFT. From a symmetry topological field theory (SymTFT) perspective, the physical boundary conditions associated to such local models are modified. We give a construction of SymTFT interfaces from geometric bordisms interpolating between the local singularity and the asymptotic boundary. We apply this construction to the circle compactification of a frozen $D_5$ singularity, identifying a topological interface between the $\\mathbb{Z}_4$ SymTFT of the full theory and the $\\mathbb{Z}_2$ SymTFT of its local $\\mathfrak{su}(2)$ gauge sector. We show that the resulting coupling between the gauge theory and an additional topological quantum field theory accounts for the apparent mismatch between electric and magnetic symmetries of the frozen theory.", "author": [{"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Ling Lin"}, {"@type": "Person", "name": "Daniel Robbins"}, {"@type": "Person", "name": "Subham Roy"}], "datePublished": "2026-11-18", "description": "A bordism interface explains why the circle reduction of a frozen D₅ singularity has an electric symmetry with a kernel and a faithful magnetic dual.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2611.25012v1", "encodingFormat": "application/pdf"}, "headline": "Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2611.25012"}], "inLanguage": "en", "name": "Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms", "sameAs": ["https://arxiv.org/abs/2611.25012", "https://inspirehep.net/literature/3231207"], "url": "https://www.max-hubner.com/papers/2611.25012/", "version": "arXiv:2611.25012v1"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#operator-endpoints"><span aria-hidden="true">01</span>Operator endpoints</a>
+<a href="#compact-fluxes"><span aria-hidden="true">02</span>Dynamical torsion</a>
+<a href="#bordism-fields"><span aria-hidden="true">03</span>Bordism fields</a>
+<a href="#toroidal-complement"><span aria-hidden="true">04</span>The toroidal model</a>
+<a href="#frozen-extension"><span aria-hidden="true">05</span>The frozen extension</a>
+<a href="#crossing-surfaces"><span aria-hidden="true">06</span>Crossing the interface</a>
+<a href="#physical-boundary"><span aria-hidden="true">07</span>The physical boundary</a>
+<a href="#electric-and-magnetic"><span aria-hidden="true">08</span>Three polarizations</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/symtft/index.html#group-2611.25012">Symmetry theories and interfaces</a></nav>
+<article>
+<header>
+<h1>Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms</h1>
+<p class="authors">Max Hübner, Ling Lin, Daniel Robbins, Subham Roy</p>
+<p class="journal">Preprint · 18 November 2026</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2611.25012">arXiv:2611.25012</a>
+<a href="https://arxiv.org/pdf/2611.25012v1">PDF · v1</a>
+<a href="https://inspirehep.net/literature/3231207">INSPIRE</a>
+<a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">In a circle compactification of the frozen D₅ singularity, the local gauge sector has a center of order two. The full six-dimensional theory admits an electric one-form symmetry of order four, with an order-two subgroup that acts trivially. Max Hübner, Ling Lin, Daniel Robbins and Subham Roy derive the coupling to a topological field theory responsible for this difference. Cutting out a neighborhood of the gauge sector produces a bordism between two internal boundaries. Reduction on the bordism gives an interface that selects which extended operators can reach the gauge theory. After gauging the full electric symmetry, the dual magnetic three-form symmetry acts faithfully. The authors also give a criterion for identifying independent interface fields and compare a toroidal example in which the extra sector decouples.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#operator-endpoints">How can the symmetry at infinity be larger than the gauge center?</a></li><li><a href="#compact-fluxes">Which torsion fluxes are dynamical?</a></li><li><a href="#bordism-fields">When does a bordism support its own interface fields?</a></li><li><a href="#toroidal-complement">Can the extra topological sector decouple completely?</a></li><li><a href="#frozen-extension">What produces a cyclic group of order four in the frozen model?</a></li><li><a href="#crossing-surfaces">Which operators can pass through the interface?</a></li><li><a href="#physical-boundary">How does fusion produce a new physical boundary?</a></li><li><a href="#electric-and-magnetic">What happens to the trivially acting subgroup after gauging?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2611.25012v1">arXiv:2611.25012v1</a> · <time datetime="2026-11-18">18 November 2026</time></p>
+<p>M-theory local models may exhibit torsional cycles and other non-trivial topology which interpolate between quantum field theory sectors localized at singularities and the asymptotic regions of the local model. We show that such structures give rise, in standard decoupling limits, to additional topological sectors which can couple non-trivially to the localized QFT. From a symmetry topological field theory (SymTFT) perspective, the physical boundary conditions associated to such local models are modified. We give a construction of SymTFT interfaces from geometric bordisms interpolating between the local singularity and the asymptotic boundary. We apply this construction to the circle compactification of a frozen $D_5$ singularity, identifying a topological interface between the $\mathbb{Z}_4$ SymTFT of the full theory and the $\mathbb{Z}_2$ SymTFT of its local $\mathfrak{su}(2)$ gauge sector. We show that the resulting coupling between the gauge theory and an additional topological quantum field theory accounts for the apparent mismatch between electric and magnetic symmetries of the frozen theory.</p>
+</section>
+<section aria-labelledby="operator-endpoints">
+<h2 id="operator-endpoints"><a href="#operator-endpoints"><span class="num" aria-hidden="true">01</span>How can the symmetry at infinity be larger than the gauge center?</a></h2>
+<p>A symmetry topological field theory (SymTFT) describes a quantum field theory on one boundary of a slab. The other boundary, called the symmetry boundary, specifies the global form. In six spacetime dimensions a Wilson line can be obtained from a two-dimensional operator extending across the slab. This construction needs an allowed end at each boundary. Fixing the symmetry boundary alone can therefore leave a question about the existence of the charged line.</p>
+<p>The question arises in the <a href="https://arxiv.org/abs/2410.07318">analysis of frozen singularities by Cvetič, Dierigl, Lin, Torres and Zhang</a>. A fractional holonomy of the M-theory three-form around the singularity changes the gauge algebra. Wrapped M2- and M5-branes then give an apparent discrepancy between electric and magnetic charges. Some of the topological operators suggested by the link of the singularity lack endpoints at the physical boundary.</p>
+<p>Suppose a bulk symmetry operator has a nontrivial linking phase only with surfaces that cannot end there. It acts trivially on every line obtained from surfaces traversing the slab. Removing it from the outset would obscure what happens upon gauging, when one sums over backgrounds for the full group. A useful way to investigate the missing endpoints is to insert an interface parallel to the physical boundary. A surface can cross the interface, stop on it, or fail to have an allowed continuation.</p>
+<p>In the compactified frozen example we can identify the interface geometrically and determine each of these possibilities. This gives a concrete realization of the observation by <a href="https://arxiv.org/abs/1401.0740">Kapustin and Seiberg</a> that coupling a quantum field theory to a topological theory can change its extended operators while preserving the local field content. The geometry fixes the coupling in this case.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=3">§1, equations (1.1)–(1.8) and figure 1, pp. 3–8</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=51">Appendix A, figure 6 and equations (A.12)–(A.14), pp. 51–52</a></p>
+</section>
+<section aria-labelledby="compact-fluxes">
+<h2 id="compact-fluxes"><a href="#compact-fluxes"><span class="num" aria-hidden="true">02</span>Which torsion fluxes are dynamical?</a></h2>
+<p>Let \(X\) be an internal space of real dimension \(m\), with an asymptotic boundary \(\partial X\). In the flux sum we distinguish a field specified at infinity from a fluctuation with compact support. On a space truncated at large radius the latter is described by relative cohomology. The map</p>
+<p>\[
+j^*:H^k(X,\partial X;\mathbb Z)\longrightarrow H^k(X;\mathbb Z)
+\]</p>
+<p>forgets the boundary trivialization. A class that becomes zero under this map can still be a nonzero compactly supported flux. If the boundary trivialization is fixed, summing over the fluxes includes such a class.</p>
+<p>For the class of models in §2 let \(Z=\operatorname{Tor}H_1(X;\mathbb Z)\). The universal coefficient theorem and Poincaré–Lefschetz duality identify two relevant finite groups.</p>
+<p>\[
+\operatorname{Tor}H^2(X)\simeq Z^\vee,\qquad
+\operatorname{Tor}H^{m-1}(X,\partial X)\simeq Z ,
+\]</p>
+<p>where \(Z^\vee\) denotes the group of characters. The first supplies background fluxes in the reduction under consideration. The second supplies discrete dynamical fields. The torsion linking form evaluates a character on a group element. For dual generators of a cyclic summand of order \(k\) this gives \(1/k\) modulo one.</p>
+<p>For example, when \(m=4\), the seven-dimensional action descending from the kinetic term includes</p>
+<p>\[
+\frac{2\pi}{k}\int_{M_7}
+\big(C_2\cup\delta b_4+b_1\cup\delta C_5\big).
+\]</p>
+<p>Here \(C_2,C_5\) are backgrounds and \(b_1,b_4\) are summed over. The coupling pairs each background with a discrete curvature. Ordinary differential forms alone would miss the torsion periods. We use differential cohomology for the reduction, assuming the expected refinement of the pairing between absolute and relative torsion classes. The field degrees in this formula are specific to a four-dimensional internal space. The frozen example will instead have five internal dimensions.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=11">§2.2, equations (2.11)–(2.25), pp. 11–13</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=16">§2.3, equations (2.35)–(2.41) and note 10, pp. 16–17</a></p>
+</section>
+<section aria-labelledby="bordism-fields">
+<h2 id="bordism-fields"><a href="#bordism-fields"><span class="num" aria-hidden="true">03</span>When does a bordism support its own interface fields?</a></h2>
+<p>Take a tube \(X_L\) around the localized sector, an asymptotic cylinder \(X_A\) and a smooth interpolating region \(B\). The two ends \(\partial_L B\) and \(\partial_A B\) determine the SymTFTs on the two sides. Compactifying on \(B\) itself gives an interface. The radial construction in <a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a> also permits several branches and a dynamical junction. Here we want a criterion for when a two-sided interface is topological.</p>
+<p>The relevant sequence is</p>
+<p>\[
+H^{n-1}(\partial B)\xrightarrow{d_{n-1}}H^n(B,\partial B)
+\xrightarrow{\iota^n}H^n(B)\xrightarrow{r_n}H^n(\partial B).
+\]</p>
+<p>Restriction by \(r_n\) identifies the tangential components of the bulk fields with interface fields. To understand the connecting map, extend a closed boundary form \(\alpha\) along a collar and multiply by a cutoff \(\chi(r)\) equal to one near its end. The relative representative \(d(\chi\alpha)=\chi'(r)\,dr\wedge\alpha\) has a normal leg. The corresponding spacetime operation contracts a bulk field with the radial vector. This is the local form of the second matching condition. The integral sequence also retains torsion data invisible to this differential-form illustration.</p>
+<p>As in <a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a>, exactness removes the fields already specified by those conditions. The independent classes lie in \(\operatorname{im}\iota^n=\ker r_n\). Vanishing in all relevant degrees leaves pure matching. A finite image permits additional topological fields. A free part can also give propagating fields.</p>
+<p>A cylinder \(B=Y\times[0,1]\) gives a useful check. Each inclusion of an end is a homotopy equivalence. With common choices of generators the restriction therefore sends \(u\) to \((u,u)\). Its kernel vanishes even if \(H^n(Y)\) contains many torsion classes. The cylinder transmits these fields unchanged. Calculating only the absolute cohomology of the cylinder would incorrectly assign an entire copy of the transmitted fields to the interface.</p>
+<p>This is a first diagnostic. A geometric reduction can include symmetries acting only on a tower of massive states removed in the limit. One must still check which modes survive and whether parameters of the theory permit a separate local limit around \(X_L\).</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=21">§§3.1–3.2, figure 2, equations (3.3)–(3.10) and notes 15–16, pp. 21–25</a></p>
+</section>
+<section aria-labelledby="toroidal-complement">
+<h2 id="toroidal-complement"><a href="#toroidal-complement"><span class="num" aria-hidden="true">04</span>Can the extra topological sector decouple completely?</a></h2>
+<p>Remove small neighborhoods of the sixteen singularities of \(T^4/\mathbb Z_2\). The smooth complement has sixteen boundary components \(S^3/\mathbb Z_2\), each contributing one order-two class in degree two. In the interior, four circles of the original torus and a Hopf circle give five independent torsion classes in first homology. The six free two-cycles form three pairs with intersection matrix</p>
+<p>\[
+U(2)=\begin{pmatrix}0&amp;2\\2&amp;0\end{pmatrix}.
+\]</p>
+<p>The earlier <a href="../2307.13027/index.html">study of generalized symmetries in compact models</a> uses this complement to determine which cycles can close upon <a href="../../research/branes/index.html#compact-gluing">gluing the singular patches back into K3</a>. Here we keep the complement and separate tubular neighborhoods of the three pairs of tori from the remaining bordism.</p>
+<p>Each intersection matrix maps a pair of integers onto the sublattice of even pairs. Its cokernel is \(\mathbb Z_2^2\), so the three blocks account for six factors in the gauge defect group \(D\). The other ten factors consist of five torsion classes and five partners under linking. In the notation of equation (4.21),</p>
+<p>\[
+H^2(\partial X)=D\oplus T,\qquad
+D\simeq(\mathbb Z_2)^6,\quad T\simeq(\mathbb Z_2)^{10}.
+\]</p>
+<p>The two summands are orthogonal under the linking pairing. The interface passes the \(D\) fields to the local side, while the \(T\) fields have no continuation there. In the polarization of equation (4.26) the six gauge factors act faithfully on Wilson lines. The other ten act trivially. No mixed term links the sectors in the kinetic reduction.</p>
+<p>There is an important limitation to this seven-dimensional model. Expanding the internal volume lowers the Kaluza–Klein scale. The energy cutoff must decrease as well to stay below it. The calculation illustrates the interface in this low-energy truncation. Existence of an autonomous local field theory in the limit is unsettled.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=14">§2.2, equation (2.26), p. 14</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=25">§§4.1–4.2, figures 3–4, equations (4.1)–(4.26) and note 17, pp. 25–30</a></p>
+</section>
+<section aria-labelledby="frozen-extension">
+<h2 id="frozen-extension"><a href="#frozen-extension"><span class="num" aria-hidden="true">05</span>What produces a cyclic group of order four in the frozen model?</a></h2>
+<p>For a frozen \(D_5\) singularity the local gauge algebra is \(\mathfrak{sp}(1)\simeq\mathfrak{su}(2)\). After a further circle reduction we can use the geometric duality studied by <a href="https://arxiv.org/abs/1508.06679">Tachikawa</a>. The M-theory geometry in this description is</p>
+<p>\[
+X=(Y^{\mathrm{ell}}_{I_2}\times S^1)/\mathbb Z_2 .
+\]</p>
+<p>The elliptic surface has a central fiber of type \(I_2\). A half-shift on the circle accompanies the action on the fibration. The resulting space has a twisted circle of \(A_1\) singularities supporting the gauge sector, together with \(\operatorname{Tor}H_1(X)=\mathbb Z_2\).</p>
+<p>Resolve the exceptional curve and keep the classes relevant to the center symmetries. The degree-two map from relative to absolute cohomology on the resolution sends the generator \(\omega_2\) to \(2\eta_2+\tau_2\), where \(\eta_2\) is free and \(\tau_2\) has order two. Consequently the boundary group in this sector is</p>
+<p>\[
+\frac{\mathbb Z\langle\eta_2\rangle\oplus
+\mathbb Z_2\langle\tau_2\rangle}
+{\langle 2\eta_2+\tau_2\rangle}
+\simeq\mathbb Z_4.
+\]</p>
+<p>Indeed, twice the image of the free generator equals the torsion generator, and four times the image vanishes. Dropping \(\tau_2\) before taking the quotient would give order two. This latter operation computes the electric defect group of the gauge sector alone. The magnetic defect group of the gauge sector similarly has order two, now realized by the even subgroup of the boundary group in degree three.</p>
+<p>The relative cycle calculation gives a way to see the torsion correction before passing to cohomology. In Appendix B the exceptional curve \(E\) maps to twice a relative class \(C\). Sweeping around the twist circle gives the related equation</p>
+<p>\[
+j_*\tau(E)=2\tau(C)+W ,
+\]</p>
+<p>where \(W\) has order two. The boundary of \(\tau(C)\) has order four on the outer link. Twice that class therefore has the same order-two boundary as \(W\). Their sum has vanishing boundary. Duality turns this relation into the degree-two map used above.</p>
+<p>This calculation locates the coupling in a single map. Had the relative generator mapped to \(2\eta_2\) alone, the torsion summand would remain independent and the quotient would be a product of two order-two groups. The relation involving \(\tau_2\) rules out that factorization.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=31">§§5–5.1, table 1 and equations (5.1)–(5.13), pp. 31–34</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=57">Appendix B.2, generator maps, pp. 57–59</a></p>
+</section>
+<section aria-labelledby="crossing-surfaces">
+<h2 id="crossing-surfaces"><a href="#crossing-surfaces"><span class="num" aria-hidden="true">06</span>Which operators can pass through the interface?</a></h2>
+<p>Contract the exceptional curve again and excise the tube around the singular circle. The <a href="../2203.10102/index.html">homology calculation for a fibration over a circle</a> separates fiber classes modulo monodromy from invariant classes swept around the circle. Following their representatives into the bordism gives \(\iota^n=0\) in all degrees. There are still nontrivial relations between the fields on its two sides.</p>
+<p>Write \(A_2,A_4\) for the order-four fields at infinity and \(A'_2,A'_4\) for the order-two fields of the local model. The two bulk actions have coefficients \(2\pi/4\) and \(2\pi/2\), respectively, multiplying the pairing of the two-form with the derivative of the four-form. In finite cochain conventions the tangential restrictions to the interface obey</p>
+<p>\[
+A'_2=A_2\bmod 2,\qquad A_4=2A'_4\bmod4.
+\]</p>
+<p>Take a surface \(\Sigma\) along the interface. The unit local electric surface has phase</p>
+<p>\[
+(-1)^{\int_\Sigma A'_2}
+=\exp\!\left(\frac{2\pi i}{4}\,2\int_\Sigma A_2\right).
+\]</p>
+<p>It continues as the charge-two surface on the asymptotic side. An odd electric charge has no such continuation to the local Wilson line. For a magnetic operator on a four-dimensional support the substitution goes the other way. Its charge \(q\) gives the local phase \((-1)^{q\int A'_4}\). An odd multiple reaches the local ’t Hooft defect. An even multiple can end at the interface itself.</p>
+<p>For a numerical check take an outer two-form holonomy of three modulo four. Its reduction has holonomy one modulo two, and the local phase is minus one. The unit outer surface would give minus \(i\), while its square gives precisely minus one. This illustrates why reducing the background modulo two and passing an operator of unit charge across the interface are different operations.</p>
+<p>The normal components matter as well. Equation (5.58) fixes the one-form and three-form interface fields by contractions of the bulk fields. Together with the two tangential identifications this accounts for all four fields in the interface action. There is no independent field left to integrate over on the isolated interface.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=39">§5.2, equations (5.42)–(5.58), figure 5 and table 2, pp. 39–43</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=53">Appendix B.1, pp. 53–56</a></p>
+</section>
+<section aria-labelledby="physical-boundary">
+<h2 id="physical-boundary"><a href="#physical-boundary"><span class="num" aria-hidden="true">07</span>How does fusion produce a new physical boundary?</a></h2>
+<p>Bring the interface up to the ordinary boundary of the local gauge sector. To follow the result, write the order-four coefficients using order-two fields with chosen lifts.</p>
+<p>\[
+A_2=E_2+2C_2,\qquad A_4=2E_4+B_4\pmod4 .
+\]</p>
+<p>With this substitution the seven-dimensional action takes the following form modulo \(2\pi\).</p>
+<p>\[
+S_7=2\pi\int_{W_7}\left(
+\tfrac12 E_2\,dE_4+\tfrac12 C_2\,dB_4
++\tfrac14 E_2\,dB_4\right).
+\]</p>
+<p>The last term survives because the product of the two quotient representatives carries a linking coefficient of one quarter. It couples the two pairs. Treating the lifts as independent flat order-two gauge fields would discard the extension.</p>
+<p>The ordinary boundary provides the Wilson and ’t Hooft endpoints for \(E_2\) and \(E_4\). The gluing conditions also impose a Dirichlet condition on \(B_4\). A gauge transformation with a nonvanishing parameter at this boundary can now contribute a physical degree of freedom. Denoting the resulting discrete three-form by \(k_3\), one has</p>
+<p>\[
+B_4|_{M_6}=dk_3,\qquad
+S_6\supset 2\pi\int_{M_6}\tfrac12 C_2\,dk_3 .
+\]</p>
+<p>A \(B_4\) operator can terminate on the holonomy of \(k_3\). There is no corresponding endpoint for a \(C_2\) operator. The same result follows by varying the coupled action obtained directly on the resolution. There the term involving \(k_3\) comes from linking the torsion classes in degrees two and four. Thus the <a href="../../research/symtft/index.html#interface">modified endpoint conditions</a> follow both from the flux sum and from fusing an interface with no independent fields into the gauge boundary.</p>
+<p>Appendix A gives a field theory construction of the endpoint rule. One gauges a bulk symmetry on only half the slab. The new multiplier sets the corresponding four-form to zero on that half, leaving the order-two theory next to the ordinary boundary. Sliding the gauging interface onto the boundary then removes the same electric endpoint. This construction is internal to the SymTFT. Gauging a symmetry of the six-dimensional theory is a separate choice at the other end.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=35">§5.1, equations (5.18)–(5.29) and notes 21–23, pp. 35–37</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=43">§5.3, equations (5.59)–(5.63), pp. 43–44</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=51">Appendix A, figure 6, p. 51</a></p>
+</section>
+<section aria-labelledby="electric-and-magnetic">
+<h2 id="electric-and-magnetic"><a href="#electric-and-magnetic"><span class="num" aria-hidden="true">08</span>What happens to the trivially acting subgroup after gauging?</a></h2>
+<p>Keep the physical boundary fixed and change the polarization at the symmetry boundary. In the electric theory we fix \(E_2,C_2\). A Lagrange multiplier in the partition function enforces</p>
+<p>\[
+\tfrac12 dC_2+\tfrac14 dE_2=0\pmod 1.
+\]</p>
+<p>This is flatness of the combined order-four background. Only even electric surfaces reach gauge lines, so the order-two subgroup acts trivially. The quotient acts as the center of \(SU(2)\).</p>
+<p>Gauging the entire electric group sums over the single flat \(\mathbb Z_4\) field. In the Fourier kernel of equation (5.68) the cross term \(E_2 B_4/4\) couples the gauge and topological sectors. All four magnetic charges now have endpoints at the physical boundary. The dual three-form symmetry acts faithfully. Gauging only the electric kernel gives a third possibility.</p>
+<table>
+<thead><tr><th>Polarization</th><th>Fixed fields at the symmetry boundary</th><th>Symmetry in six dimensions</th></tr></thead>
+<tbody>
+<tr><td>Electric</td><td>\(E_2,C_2\)</td><td>One-form \(\mathbb Z_4\) with order-two kernel</td></tr>
+<tr><td>Magnetic</td><td>\(E_4,B_4\)</td><td>Faithful three-form \(\mathbb Z_4\)</td></tr>
+<tr><td>Mixed</td><td>\(E_2,B_4\)</td><td>Faithful one-form and three-form \(\mathbb Z_2\) symmetries with a mixed anomaly</td></tr>
+</tbody>
+</table>
+<p>The mixed anomaly detects the same coupling from a different global form. None of these choices changes the order-two electric and magnetic data of the isolated gauge sector.</p>
+<p>Two questions remain. Distinct bordisms with identical ends might give equivalent couplings after fusion, up to decoupled topological theories. Finding the data that determine this equivalence would clarify which features of the interior survive a local limit. Also, the six-dimensional calculation sets aside free cohomology classes. Appendix C identifies candidates for the Kaluza–Klein and instanton sectors, but the seven-dimensional origin of an additional scalar parameter remains unclear. Establishing that uplift is necessary for a complete account of the original frozen theory.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2611.25012v1#page=44">§5.3, table 3 and equations (5.63)–(5.69), pp. 44–46</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=46">§6, pp. 46–48</a> · <a href="https://arxiv.org/pdf/2611.25012v1#page=60">Appendix C, pp. 60–61</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2611.25012v1">arXiv:2611.25012v1</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/2410.07318">Frozen Generalized Symmetries</a><br>Mirjam Cvetič, Markus Dierigl, Ling Lin, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2410.07318">arXiv:2410.07318</a></li>
+<li><a href="https://arxiv.org/abs/1401.0740">Coupling a QFT to a TQFT and Duality</a><br>Anton Kapustin, Nathan Seiberg · <a href="https://arxiv.org/abs/1401.0740">arXiv:1401.0740</a></li>
+<li><a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a><br>Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner, Xingyang Yu · <a href="https://arxiv.org/abs/2310.12980">arXiv:2310.12980</a></li>
+<li><a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2408.12600">arXiv:2408.12600</a></li>
+<li><a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2307.13027">arXiv:2307.13027</a></li>
+<li><a href="https://arxiv.org/abs/1508.06679">Frozen</a><br>Yuji Tachikawa · <a href="https://arxiv.org/abs/1508.06679">arXiv:1508.06679</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Max Hübner, Ling Lin, Daniel Robbins, Subham Roy. <cite>Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms</cite>. <a href="https://arxiv.org/abs/2611.25012">arXiv:2611.25012</a> (2026).</p>
+<div class="citebar"><a href="2611.25012.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Hubner:2026lti,
+    author = {H{\&#34;u}bner, Max and Lin, Ling and Robbins, Daniel and Roy, Subham},
+    title = &#34;{Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms}&#34;,
+    eprint = &#34;2611.25012&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    month = &#34;11&#34;,
+    year = &#34;2026&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/3231207">INSPIRE</a> · First submitted <time datetime="2026-11-18">18 November 2026</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

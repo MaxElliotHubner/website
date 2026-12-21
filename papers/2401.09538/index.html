@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On the Holographic Dual of a Topological Symmetry Operator | Max Hübner</title>
+<meta name="description" content="Why a topological CFT operator can have a dynamical bulk dual. Linked insertions, entanglement wedge reconstruction and the assumptions behind the stress response.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2401.09538/">
+<meta name="citation_title" content="On the Holographic Dual of a Topological Symmetry Operator">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Chitraang Murdia">
+<meta name="citation_publication_date" content="2024/08/06">
+<meta name="citation_arxiv_id" content="2401.09538">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2401.09538">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/PhysRevD.110.046007">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="110">
+<meta name="citation_issue" content="4">
+<meta name="citation_firstpage" content="046007">
+<meta name="citation_online_date" content="2024/08/06">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2401.09538/#article", "@type": "ScholarlyArticle", "abstract": "We study the holographic dual of a topological symmetry operator in the context of the AdS/CFT correspondence. Symmetry operators arise from topological field theories localized on a subspace of the boundary CFT spacetime. We use bottom up considerations to construct the topological sector associated with their bulk counterparts. In particular, by exploiting the structure of entanglement wedge reconstruction we argue that the bulk counterpart has a non-topological worldvolume action, i.e., it describes a dynamical object. As a consequence, we find that there are no global $p$-form symmetries for $p \\geq 0$ in asymptotically AdS spacetimes, which includes the case of non-invertible symmetries. Provided one has a suitable notion of subregion-subregion duality, our argument for the absence of bulk global symmetries applies to more general spacetimes. These considerations also motivate us to consider for general QFTs (holographic or not) the notion of lower-form symmetries, namely, $(-m)$-form symmetries for $m \\geq 2$.", "author": [{"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Chitraang Murdia"}], "datePublished": "2024-08-06", "description": "Why a topological CFT operator can have a dynamical bulk dual. Linked insertions, entanglement wedge reconstruction and the assumptions behind the stress response.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2401.09538v2", "encodingFormat": "application/pdf"}, "headline": "On the Holographic Dual of a Topological Symmetry Operator", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2401.09538"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/PhysRevD.110.046007"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2024", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "110"}, "issueNumber": "4"}, "name": "On the Holographic Dual of a Topological Symmetry Operator", "pagination": "046007", "sameAs": ["https://arxiv.org/abs/2401.09538", "https://inspirehep.net/literature/2748811", "https://doi.org/10.1103/PhysRevD.110.046007"], "url": "https://www.max-hubner.com/papers/2401.09538/", "version": "arXiv:2401.09538v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#linked-insertions"><span aria-hidden="true">01</span>Linked operators</a>
+<a href="#radial-resolution"><span aria-hidden="true">02</span>Radial resolution</a>
+<a href="#wilson-transport"><span aria-hidden="true">03</span>Stress energy</a>
+<a href="#bulk-global-symmetry"><span aria-hidden="true">04</span>Bulk global symmetries</a>
+<a href="#non-abelian-dressing"><span aria-hidden="true">05</span>Non-Abelian dressing</a>
+<a href="#edge-modes"><span aria-hidden="true">06</span>Edge modes</a>
+<a href="#parameter-walls"><span aria-hidden="true">07</span>Lower-form symmetries</a>
+<a href="#brane-constructions"><span aria-hidden="true">08</span>Thermal observables</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/holography/index.html#group-2401.09538">Symmetries in holography</a></nav>
+<article>
+<header>
+<h1>On the Holographic Dual of a Topological Symmetry Operator</h1>
+<p class="authors">Jonathan J. Heckman, Max Hübner, Chitraang Murdia</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>110</strong> (4), 046007 (2024)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2401.09538">arXiv:2401.09538</a>
+<a href="https://arxiv.org/pdf/2401.09538v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/2748811">INSPIRE</a>
+<a href="https://doi.org/10.1103/PhysRevD.110.046007">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A symmetry operator can be topological in a conformal field theory and carry stress energy in its gravitational dual. Jonathan J. Heckman, Max Hübner and Chitraang Murdia argue for this conclusion by reconstructing a charged operator twice, first on its own and then linked with the symmetry operator. Deep enough in anti-de Sitter space, one can resolve only a single transformed operator in the second configuration. Comparing the two radial profiles by parallel transport identifies where a contribution to stress energy should arise. Under the assumptions of semiclassical reconstruction, this gives an obstruction to topological global symmetry generators in the bulk, including non-invertible candidates. The argument requires no microscopic brane construction. It also leaves room for the original topological theory to survive on the dynamical brane.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#linked-insertions">Why study a linked pair of operators?</a></li><li><a href="#radial-resolution">How far into AdS can the two insertions be resolved separately?</a></li><li><a href="#wilson-transport">How can a change in the radial profile source stress energy?</a></li><li><a href="#bulk-global-symmetry">Does a non-invertible CFT symmetry imply a global symmetry of gravity?</a></li><li><a href="#non-abelian-dressing">Why might a non-Abelian operator remain attached to the boundary?</a></li><li><a href="#edge-modes">Can one split a non-invertible defect into smaller regions?</a></li><li><a href="#parameter-walls">What would a minus-two-form symmetry mean for a defect theory?</a></li><li><a href="#brane-constructions">From wrapped branes to thermal observables</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2401.09538v2">arXiv:2401.09538v2</a> · <time datetime="2024-10-21">21 October 2024</time></p>
+<p>We study the holographic dual of a topological symmetry operator in the context of the AdS/CFT correspondence. Symmetry operators arise from topological field theories localized on a subspace of the boundary CFT spacetime. We use bottom up considerations to construct the topological sector associated with their bulk counterparts. In particular, by exploiting the structure of entanglement wedge reconstruction we argue that the bulk counterpart has a non-topological worldvolume action, i.e., it describes a dynamical object. As a consequence, we find that there are no global $p$-form symmetries for $p \geq 0$ in asymptotically AdS spacetimes, which includes the case of non-invertible symmetries. Provided one has a suitable notion of subregion-subregion duality, our argument for the absence of bulk global symmetries applies to more general spacetimes. These considerations also motivate us to consider for general QFTs (holographic or not) the notion of lower-form symmetries, namely, $(-m)$-form symmetries for $m \geq 2$.</p>
+</section>
+<section aria-labelledby="linked-insertions">
+<h2 id="linked-insertions"><a href="#linked-insertions"><span class="num" aria-hidden="true">01</span>Why study a linked pair of operators?</a></h2>
+<p>Draw a circle around a local operator in a two-dimensional conformal field theory (CFT). Changing the radius of a topological symmetry line leaves the correlator invariant as long as the line crosses no other insertions. How can one detect the size of such a circle? One can insert a second charged operator and ask whether it lies inside. The ability to place a probe between the original operator and the line matters. Holographic reconstruction changes precisely this ability.</p>
+<p>More generally, let \(N\) generate a \(p\)-form symmetry of a \(D\)-dimensional CFT, with \(D\geq 2\) and initially \(p\geq 0\). Its support is a closed manifold \(Y\) of dimension \(q\). In the simplest linking configuration a charged operator \(O\) has dimension \(p\), so</p>
+<p>\[
+p+q=D-1,\qquad O\longmapsto O^{(N)}.
+\]</p>
+<p>We assume the action on \(O\) is nontrivial. The notation allows for a more general outcome than multiplication by a phase. The defect \(N\) can itself support a topological field theory (TFT), with the ambient CFT fields supplying its background fields. It commutes with the CFT stress tensor. Nothing here requires an inverse for \(N\). The description of <a href="https://arxiv.org/abs/1412.5148">higher-form symmetries by Gaiotto, Kapustin, Seiberg and Willett</a> gives the basic linking construction.</p>
+<p>Now assume a semiclassical asymptotically anti-de Sitter (AdS) dual. Smearing \(N\) alone presents a difficulty. Close to the boundary, small displacements of its support appear to give back exactly the same operator. Smearing the linked pair has an observable consequence. At a sufficiently coarse resolution, only the action of the line on the enclosed operator remains accessible. This observation lets us ask about the bulk dual of \(N\) without specifying a CFT Lagrangian or imposing supersymmetry.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=4">§2, equations (2.1)–(2.5), pp. 3–6</a></p>
+</section>
+<section aria-labelledby="radial-resolution">
+<h2 id="radial-resolution"><a href="#radial-resolution"><span class="num" aria-hidden="true">02</span>How far into AdS can the two insertions be resolved separately?</a></h2>
+<p>In Poincaré coordinates the conformal boundary is at \(z=0\). Increasing \(z\) corresponds to coarse graining the boundary theory. In Euclidean signature enclose the configuration in a ball \(B\) of characteristic radius \(r(B)\). Denoting reconstructed operators by tildes, the two regimes in figure 2 are</p>
+<p>\[
+\begin{aligned}
+z\ll z_* &amp;:\quad \widetilde O\oplus\widetilde N,\\
+z\gg z_* &amp;:\quad \widetilde O^{(N)},\\
+z_* &amp;\sim r(B).
+\end{aligned}
+\]</p>
+<p>Here \(\oplus\) simply records two distinguishable insertions. To estimate \(z_*\), consider a bulk surface anchored on \(\partial B\) and homologous to \(B\). Rescaling the boundary configuration and the radial coordinate by the same factor preserves the Poincaré AdS metric. The maximal depth of the surface scales accordingly. The Euclidean ball has all \(D\) dimensions, so this construction serves as a geometric estimate. An entanglement entropy calculation would start from a spatial region of dimension \(D-1\). The precise crossover depends on the coarse graining scheme.</p>
+<p>In Lorentzian signature we can use an entanglement wedge directly. A zero-form symmetry generator on a single time slice would fill space. Allowing its support to extend in time lets us surround a local insertion by a compact curve with spacelike and timelike segments. We enclose the whole configuration in a causal diamond and use the wedge bounded in part by the <a href="https://arxiv.org/abs/0705.0016">Hubeny–Rangamani–Takayanagi extremal surface</a>.</p>
+<p>For a concrete illustration of the scale in figure 4, take the vacuum geometry of AdS₃. Place the curve inside the diamond \(|t|+|x|\leq R\). At \(t=0\) the bounding geodesic ends at \(x=\pm R\). Its length functional is proportional to \(\int dx\,\sqrt{1+(dz/dx)^2}/z\). Translation invariance in \(x\) gives \(z\sqrt{1+(dz/dx)^2}=z_{\max}\). Integrating from the turning point yields</p>
+<p>\[
+x^2+z^2=R^2,\qquad z_{\max}=R.
+\]</p>
+<p>Doubling the size of the diamond doubles the depth of this wedge. The equality is exact for the vacuum geodesic. The identification of a scale for resolving the linked pair remains an estimate, even in this example.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=8">§§2.1–2.2, figures 2–4 and note 15, pp. 7–10</a></p>
+</section>
+<section aria-labelledby="wilson-transport">
+<h2 id="wilson-transport"><a href="#wilson-transport"><span class="num" aria-hidden="true">03</span>How can a change in the radial profile source stress energy?</a></h2>
+<p>Compare two preparations with the same charged insertion. Without \(N\) the operator continues as \(\widetilde O\) along the radial direction. In the linked preparation the profile passes from \(\widetilde O\) to \(\widetilde O^{(N)}\). The stress tensors of two configurations related everywhere by a constant symmetry transformation could agree perfectly. Here the transformation enters over a particular range of \(z\). The issue is the cost of the interpolation.</p>
+<p>A gauge field in the bulk makes ordinary subtraction ambiguous. The charged fields at nearby radii \(z\) and \(z'=z+\delta z\) are expressed in independently chosen local frames. A Wilson defect \(\widetilde W(z',z)\) transports one to the other. It sweeps out one dimension more than the charged operator, giving a line for a local insertion and a surface for a line insertion. Equations (2.7) and (2.8) compare the following differences across the transition, here denoted by \(\Delta_0\) and \(\Delta_N\).</p>
+<p>\[
+\begin{aligned}
+\Delta_0 &amp;= \widetilde O(z')\,\widetilde W(z',z)-\widetilde O(z),\\
+\Delta_N &amp;= \widetilde O^{(N)}(z')\,\widetilde W^{(N)}(z',z)
+              -\widetilde O(z).
+\end{aligned}
+\]</p>
+<p>For a small radial step the first expression approximates \(\delta z\,D_z\widetilde O\). The second uses the transport appropriate to the linked configuration. This prescription also tells us what one would have to check in an explicit bulk solution. A difference removable by a change of gauge would disappear from the covariant comparison.</p>
+<p>Consider a charged scalar \(\phi=\rho e^{i\theta}\) with \(D_z=\partial_z-iQA_z\), where \(Q\) is its charge. The radial kinetic term contains</p>
+<p>\[
+|D_z\phi|^2=(\partial_z\rho)^2+
+\rho^2(\partial_z\theta-QA_z)^2.
+\]</p>
+<p>Even a phase rotation at fixed amplitude can therefore cost energy if the gauge field fails to compensate the gradient. We argue that the linked insertion changes the transported profile and that the bulk stress tensor detects this change. A purely topological insertion would supply no such stress energy. This is the dynamical step of the argument. Its application to a general defect assumes a physical change of the covariant profile detectable by the stress tensor. The scalar illustrates the mechanism for a familiar kinetic term.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=8">§2.1, equations (2.6)–(2.8), figure 3 and notes 16–19, pp. 7–9</a></p>
+</section>
+<section aria-labelledby="bulk-global-symmetry">
+<h2 id="bulk-global-symmetry"><a href="#bulk-global-symmetry"><span class="num" aria-hidden="true">04</span>Does a non-invertible CFT symmetry imply a global symmetry of gravity?</a></h2>
+<p>The reconstruction argument gives an obstruction. Suppose a bulk global symmetry has a topological generator \(N^{\mathrm{AdS}}\) that can be moved to the conformal boundary. Suppose also that its action is visible there and that reconstruction of this boundary operator recovers the original generator. The linked comparison would then assign a response to local metric fluctuations to \(N^{\mathrm{AdS}}\). This contradicts the assumed topological character of the generator. The reasoning for nonnegative form degree uses a detectable action on a charged object and requires no group inverse.</p>
+<p>One might worry that precisely such changes of operator already occur in ordinary field theory. A line crossing a topological wall can change its label at a junction. In <a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a>, a string crossing a seven-brane branch cut gives a microscopic example. A degree of freedom localized at the junction accounts for the change. In the radial comparison there is no independently inserted junction. At each well-resolved slice the operators link without colliding. They subsequently cease to be separately resolvable. This distinction is essential to the interpretation of the change in stress energy.</p>
+<p>There is still a role for a symmetry topological field theory (SymTFT) in one higher dimension. Extending the charged object along an interval increases its dimension by one while the generator retains dimension \(q\). This preserves linking. The <a href="../../research/symtft/index.html#boundary-data">boundary conditions of the SymTFT</a> specify which extended operators can end. In the gravitational description, figure 6 places this topological sector in a thin region next to the conformal boundary.</p>
+<p>At finite depth we parameterize the action of the dynamical brane schematically by</p>
+<p>\[
+S_{\mathrm{brane}}\sim
+\tau_q\int_Y d^q\xi\,\sqrt{\det M}+S_{\mathrm{top}}.
+\]</p>
+<p>The tensor \(M\) can depend on the induced metric and additional worldvolume and bulk fields. For a D-brane this allows a Dirac–Born–Infeld term alongside the Wess–Zumino couplings. Dimensional analysis gives \(\tau_q\sim\ell_*^{-q}\). Localization within AdS and a bulk effective description motivate the estimate \(\ell_{\mathrm{AdS}}\gg\ell_*\gtrsim\ell_{\mathrm{pl}}\). Neither the tension nor the detailed field content is fixed by reconstruction.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=7">§2, p. 6</a> · <a href="https://arxiv.org/pdf/2401.09538v2#page=12">§§2.4–2.6, figure 6, note 22 and equations (2.9)–(2.11), pp. 11–15</a></p>
+</section>
+<section aria-labelledby="non-abelian-dressing">
+<h2 id="non-abelian-dressing"><a href="#non-abelian-dressing"><span class="num" aria-hidden="true">05</span>Why might a non-Abelian operator remain attached to the boundary?</a></h2>
+<p>For a continuous \(U(1)\) symmetry we can identify the topological sector by computing the same charge in two ways. Let \(j_{D-1}\) be the boundary current form, \(F^{\mathrm{dual}}\) the bulk electric flux form and \(J_D\) the current sourced by an electric line. Choose a bulk chain \(C_D\) with boundary \(Y_{D-1}\). With the normalization of §3, Stokes’ theorem and the gauge field equation give</p>
+<p>\[
+\int_{Y_{D-1}}F^{\mathrm{dual}}
+=\int_{C_D}dF^{\mathrm{dual}}
+=\int_{C_D}J_D.
+\]</p>
+<p>For a unit line crossing the chain once with positive orientation, the last integral is one. Exponentiating with coefficient \(2\pi i\eta\) gives the phase \(e^{2\pi i\eta}\) of the boundary generator acting on a unit charge. Thus a bulk intersection computes the boundary linking. This calculation matches the topological coupling while leaving the metric-dependent terms undetermined.</p>
+<p>For a connected non-Abelian group \(G\), the equation becomes \(d_A F^{\mathrm{dual}}=J_D\). Comparing Lie algebra elements at different points requires parallel transport. Ordinary Stokes’ theorem no longer gives the element-specific generator by the same steps. A dressing extending to the boundary can retain a choice of frame and hence a particular \(g\in G\). This is one role of the factor \(Z\) in equation (2.5).</p>
+<p>An isolated codimension-two vortex described by its holonomy retains the conjugacy class of \(g\) under gauge transformations. The <a href="https://arxiv.org/abs/hep-th/0612073">Gukov–Witten construction</a> supplies the relevant class of defects. Already in pure gauge theory, topological vortices of this kind are restricted to central elements. The distinction between a group element and its class thus arises even before accounting for gravitational dynamics.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=16">§3, equations (3.1)–(3.8) and note 24, pp. 15–18</a></p>
+</section>
+<section aria-labelledby="edge-modes">
+<h2 id="edge-modes"><a href="#edge-modes"><span class="num" aria-hidden="true">06</span>Can one split a non-invertible defect into smaller regions?</a></h2>
+<p>A separate argument starts from <a href="https://arxiv.org/abs/1810.05338">Harlow and Ooguri’s analysis of global symmetries in AdS/CFT</a>. Tile a boundary spatial region \(R\) with pieces \(R_i\) small enough that their individual entanglement wedges miss an operator deep in the bulk. With the requisite reconstruction from the complementary regions, each localized factor commutes with the interior operator. If the full symmetry operation can be assembled from those factors, it cannot act nontrivially on that operator either.</p>
+<p>For non-invertible defects both fusion and cutting require care. Fusion can produce sums. We restrict the discussion to the case where the fusion in question involves condensation defects, so that one can still follow a single extended object. Cutting its TFT along a face can expose edge degrees of freedom. Write the operator on a piece as</p>
+<p>\[
+\mathcal N[R_i]=N[R_i]\,E[\partial R_i].
+\]</p>
+<p>Here \(N[R_i]\) denotes the path integral over the topological fields and \(E\) includes the modes on the boundary of the piece. Along a common face there are now two sets of modes. The proposed gluing procedure turns on local interactions to gap them in pairs. Modes along the outer boundary of \(R\) can survive.</p>
+<p>The coupled wire constructions of <a href="https://arxiv.org/abs/cond-mat/0108445">Kane, Mukhopadhyay and Lubensky</a> and <a href="https://arxiv.org/abs/1111.2617">Teo and Kane</a> motivate this step. Gapping neighboring left- and right-movers can leave a three-dimensional Chern–Simons theory with chiral modes at its edges. Equation (4.2) similarly proposes a deformation from the product of the dressed pieces to \(\mathcal N[R]\). Extending the splittability argument requires suitable gapping deformations that preserve the claimed action on the interior operator. Their existence is an additional hypothesis, separate from the radial comparison.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=19">§4, equations (4.1)–(4.2) and figures 7–8, pp. 18–20</a></p>
+</section>
+<section aria-labelledby="parameter-walls">
+<h2 id="parameter-walls"><a href="#parameter-walls"><span class="num" aria-hidden="true">07</span>What would a minus-two-form symmetry mean for a defect theory?</a></h2>
+<p>Start with a parameter \(\lambda\) of a CFT. The operator for a \((-1)\)-form symmetry fills spacetime, leaving no room to draw a linking sphere. Instead we consider the family of theories parameterized by \(\lambda\). If the parameter specifies the asymptotic value of a non-normalizable bulk field mode, a change from \(\lambda_1\) to \(\lambda_2\) can be modeled by a codimension-one wall. A kink in the modulus field across this wall gives a direct source of stress energy.</p>
+<p>For a \((-2)\)-form symmetry the formal support of the generator would have dimension \(D+1\). Section 5.1 proposes viewing the \(D\)-dimensional theory as a defect in a theory of precisely that dimension. A spacetime-filling parameter transformation of the ambient theory then has the desired support. More generally the proposal uses</p>
+<p>\[
+\mathrm{QFT}_D\subset\mathrm{QFT}_{D+m-1},\qquad m\geq 2.
+\]</p>
+<p>This is a speculative construction relative to an ambient theory. Whether an intrinsic definition exists remains open. In particular, relating a parameter of a given gravitational bulk to such an operation on its boundary requires explaining where the ambient theory comes from. A further question is how much of the radial argument survives on a more general holographic screen. One would need a prescription for coarse graining and a reconstruction region whose depth tracks the size of the boundary region.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=11">§2.3 and figure 5, pp. 10–12</a> · <a href="https://arxiv.org/pdf/2401.09538v2#page=21">§§5.1–5.2 and figures 9–10, pp. 20–22</a></p>
+</section>
+<section aria-labelledby="brane-constructions">
+<h2 id="brane-constructions"><a href="#brane-constructions"><span class="num" aria-hidden="true">08</span>From wrapped branes to thermal observables</a></h2>
+<p>In earlier work, <a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a>, we started with magnetic branes wrapped at infinity. Their linking with branes engineering charged defects gives the symmetry action. The present paper approaches the same problem from the boundary. Given that action, how much of the dynamics of the brane can one infer upon moving into the interior?</p>
+<p>Two later papers address quantities left undetermined here. In <a href="../2501.17911/index.html">Metric Isometries, Holography, and Continuous Symmetry Operators</a>, a monodromy of the internal geometry realizes a continuous symmetry. For the Cartan solutions in §3.5.1, the asymptotic deficit angle \(\chi\) gives a tension \(\chi/(8\pi G_5)\) in equation (3.24). The flux spreads deeper in the bulk. This provides a concrete example of the limits of a localized brane description.</p>
+<p>In <a href="../2503.16427/index.html">On the Holographic Dual of a Symmetry Operator at Finite Temperature</a>, the brane contributes to the action of a black hole saddle. In the probe approximation its tension times the area of the wrapped surface controls the leading suppression of the <a href="../../research/holography/index.html#thermal">thermal expectation value of the symmetry operator</a>. This gives a way to study the metric-dependent term through a boundary trace.</p>
+<p>A related question about the dressing admits a separate test. In <a href="../2603.12323/index.html">On the SymTFTs of Finite Non-Abelian Symmetries</a>, a surface joining a bulk line to the boundary keeps track of the order of group multiplication. This later finite-group construction makes <a href="../../research/symtft/index.html#noncommuting">the role of the attachment</a> explicit in a topological theory. It isolates a question about gauge invariance that can be studied independently of the brane tension.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2401.09538v2#page=15">§2.6, equation (2.9), pp. 14–15</a> · <a href="https://arxiv.org/pdf/2401.09538v2#page=18">§3, isometries of the internal space, pp. 17–18</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2401.09538v2">arXiv:2401.09538v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/1412.5148">Generalized Global Symmetries</a><br>Davide Gaiotto, Anton Kapustin, Nathan Seiberg, Brian Willett · <a href="https://arxiv.org/abs/1412.5148">arXiv:1412.5148</a></li>
+<li><a href="https://arxiv.org/abs/0705.0016">A Covariant Holographic Entanglement Entropy Proposal</a><br>Veronika E. Hubeny, Mukund Rangamani, Tadashi Takayanagi · <a href="https://arxiv.org/abs/0705.0016">arXiv:0705.0016</a></li>
+<li><a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Xingyang Yu, Hao Y. Zhang · <a href="https://arxiv.org/abs/2212.09743">arXiv:2212.09743</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0612073">Gauge Theory, Ramification, And The Geometric Langlands Program</a><br>Sergei Gukov, Edward Witten · <a href="https://arxiv.org/abs/hep-th/0612073">arXiv:hep-th/0612073</a></li>
+<li><a href="https://arxiv.org/abs/1810.05338">Symmetries in quantum field theory and quantum gravity</a><br>Daniel Harlow, Hirosi Ooguri · <a href="https://arxiv.org/abs/1810.05338">arXiv:1810.05338</a></li>
+<li><a href="https://arxiv.org/abs/cond-mat/0108445">The Fractional Quantum Hall effect in an array of quantum wires</a><br>C. L. Kane, Ranjan Mukhopadhyay, T. C. Lubensky · <a href="https://arxiv.org/abs/cond-mat/0108445">arXiv:cond-mat/0108445</a></li>
+<li><a href="https://arxiv.org/abs/1111.2617">From Luttinger liquid to non-Abelian quantum Hall states</a><br>Jeffrey C. Y. Teo, C. L. Kane · <a href="https://arxiv.org/abs/1111.2617">arXiv:1111.2617</a></li>
+<li><a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2209.03343">arXiv:2209.03343</a></li>
+<li><a href="../2501.17911/index.html">Metric Isometries, Holography, and Continuous Symmetry Operators</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2501.17911">arXiv:2501.17911</a></li>
+<li><a href="../2503.16427/index.html">On the Holographic Dual of a Symmetry Operator at Finite Temperature</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2503.16427">arXiv:2503.16427</a></li>
+<li><a href="../2603.12323/index.html">On the SymTFTs of Finite Non-Abelian Symmetries</a><br>Oren Bergman, Jonathan J. Heckman, Max Hübner, Daniele Migliorati, Xingyang Yu, Hao Y. Zhang · <a href="https://arxiv.org/abs/2603.12323">arXiv:2603.12323</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Jonathan J. Heckman, Max Hübner, Chitraang Murdia. <cite>On the Holographic Dual of a Topological Symmetry Operator</cite>. Physical Review D <strong>110</strong> (4), 046007 (2024). <a href="https://doi.org/10.1103/PhysRevD.110.046007">10.1103/PhysRevD.110.046007</a></p>
+<div class="citebar"><a href="2401.09538.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Heckman:2024oot,
+    author = {Heckman, Jonathan J. and H{\&#34;u}bner, Max and Murdia, Chitraang},
+    title = &#34;{On the holographic dual of a topological symmetry operator}&#34;,
+    eprint = &#34;2401.09538&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1103/PhysRevD.110.046007&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;110&#34;,
+    number = &#34;4&#34;,
+    pages = &#34;046007&#34;,
+    year = &#34;2024&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2748811">INSPIRE</a> · First submitted <time datetime="2024-01-17">17 January 2024</time> · Published online <time datetime="2024-08-06">6 August 2024</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

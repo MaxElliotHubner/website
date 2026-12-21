@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds | Max Hübner</title>
+<meta name="description" content="How inverse twisted sectors supply missing orbifold line charges, and why discrete torsion removes all finite line charges in a type IIA quotient of order 27.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2504.10484/">
+<meta name="citation_title" content="Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds">
+<meta name="citation_author" content="Noah Braeger">
+<meta name="citation_author" content="Vivek Chakrabhavi">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_publication_date" content="2025/12/18">
+<meta name="citation_arxiv_id" content="2504.10484">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2504.10484">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.21468/SciPostPhys.19.6.160">
+<meta name="citation_journal_title" content="SciPost Physics">
+<meta name="citation_volume" content="19">
+<meta name="citation_issue" content="6">
+<meta name="citation_firstpage" content="160">
+<meta name="citation_online_date" content="2025/12/18">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2504.10484/#article", "@type": "ScholarlyArticle", "abstract": "String / M-theory backgrounds with degrees of freedom at a localized singularity provide a general template for generating strongly correlated systems decoupled from lower-dimensional gravity. There are by now several complementary procedures for extracting the associated generalized symmetry data from orbifolds of the form $\\mathbb{R}^6 / \\Gamma$, including methods based on the boundary topology of the asymptotic geometry, as well as the adjacency matrix for fermionic degrees of freedom in the quiver gauge theory of probe branes. In this paper we show that this match between the two methods also works in non-supersymmetric and discrete torsion backgrounds. In particular, a refinement of geometric boundary data based on Chen-Ruan cohomology matches the expected answer based on quiver data. Additionally, we also show that free (i.e., non-torsion) factors count the number of higher-dimensional branes which couple to the localized singularity. We use this to also extract quadratic pairing terms in the associated symmetry theory (SymTh) for these systems, and explain how these considerations generalize to a broader class of backgrounds.", "author": [{"@type": "Person", "name": "Noah Braeger"}, {"@type": "Person", "name": "Vivek Chakrabhavi"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}], "datePublished": "2025-12-18", "description": "How inverse twisted sectors supply missing orbifold line charges, and why discrete torsion removes all finite line charges in a type IIA quotient of order 27.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2504.10484v2", "encodingFormat": "application/pdf"}, "headline": "Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2504.10484"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.21468/SciPostPhys.19.6.160"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2025", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "SciPost Physics"}, "volumeNumber": "19"}, "issueNumber": "6"}, "name": "Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds", "pagination": "160", "sameAs": ["https://arxiv.org/abs/2504.10484", "https://inspirehep.net/literature/2911705", "https://doi.org/10.21468/SciPostPhys.19.6.160"], "url": "https://www.max-hubner.com/papers/2504.10484/", "version": "arXiv:2504.10484v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#screening"><span aria-hidden="true">01</span>Screening of lines</a>
+<a href="#twisted-sectors"><span aria-hidden="true">02</span>Twisted sectors</a>
+<a href="#integral-charges"><span aria-hidden="true">03</span>Integral charges</a>
+<a href="#order-nine"><span aria-hidden="true">04</span>The order-nine quiver</a>
+<a href="#two-covers"><span aria-hidden="true">05</span>Two different covers</a>
+<a href="#three-nodes"><span aria-hidden="true">06</span>The three-node quiver</a>
+<a href="#linking"><span aria-hidden="true">07</span>Linking pairings</a>
+<a href="#flavor-extensions"><span aria-hidden="true">08</span>Flavor extensions</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/orbifolds/index.html#group-2504.10484">Orbifolds beyond supersymmetry</a></nav>
+<article>
+<header>
+<h1>Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds</h1>
+<p class="authors">Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner</p>
+<p class="journal"><cite>SciPost Physics</cite> <strong>19</strong> (6), 160 (2025)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2504.10484">arXiv:2504.10484</a>
+<a href="https://arxiv.org/pdf/2504.10484v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/2911705">INSPIRE</a>
+<a href="https://doi.org/10.21468/SciPostPhys.19.6.160">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A change of discrete torsion can remove every finite line charge while the rotations defining an orbifold stay fixed. Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman and Max Hübner show this for a type IIA quotient of order twenty-seven. They compare two descriptions of the charge spectrum, one using open strings on a D0-brane and one retaining the fixed sets seen by twisted closed strings. For the Abelian products studied here, a choice of discrete torsion selects a component of a covering group quiver. The same charges can be computed on a simpler geometric cover. The agreement extends to the free rank of the quiver cokernel. Pairing inverse twisted sectors also determines quadratic couplings in the five-dimensional symmetry theory.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#screening">What would it mean for two orbifolds to have the same line charges?</a></li><li><a href="#twisted-sectors">What information does a closed string retain about a fixed point?</a></li><li><a href="#integral-charges">How do the twisted sectors enter an integral charge group?</a></li><li><a href="#order-nine">Where are the two missing charges of the order-nine quiver?</a></li><li><a href="#two-covers">Why do two different covers enter the discrete torsion calculation?</a></li><li><a href="#three-nodes">How can discrete torsion remove all the finite line charges?</a></li><li><a href="#linking">Which sectors pair in the five-dimensional symmetry theory?</a></li><li><a href="#flavor-extensions">What else can we infer from the singular strata?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2504.10484v2">arXiv:2504.10484v2</a> · <time datetime="2025-05-31">31 May 2025</time></p>
+<p>String / M-theory backgrounds with degrees of freedom at a localized singularity provide a general template for generating strongly correlated systems decoupled from lower-dimensional gravity. There are by now several complementary procedures for extracting the associated generalized symmetry data from orbifolds of the form $\mathbb{R}^6 / \Gamma$, including methods based on the boundary topology of the asymptotic geometry, as well as the adjacency matrix for fermionic degrees of freedom in the quiver gauge theory of probe branes. In this paper we show that this match between the two methods also works in non-supersymmetric and discrete torsion backgrounds. In particular, a refinement of geometric boundary data based on Chen-Ruan cohomology matches the expected answer based on quiver data. Additionally, we also show that free (i.e., non-torsion) factors count the number of higher-dimensional branes which couple to the localized singularity. We use this to also extract quadratic pairing terms in the associated symmetry theory (SymTh) for these systems, and explain how these considerations generalize to a broader class of backgrounds.</p>
+</section>
+<section aria-labelledby="screening">
+<h2 id="screening"><a href="#screening"><span class="num" aria-hidden="true">01</span>What would it mean for two orbifolds to have the same line charges?</a></h2>
+<p>In type IIA string theory take \(X=\mathbb R^6/\Gamma\), with a specified action of \(\Gamma\subset\operatorname{Spin}(6)\) on spinors. A D2-brane wrapping two internal dimensions or a D4-brane wrapping four leaves a worldline in the remaining four dimensions. When the wrapping is noncompact this is an external probe of infinite mass. Compact wrappings give dynamical particles. Two probes whose charges differ by the charge of such a particle are equivalent under screening.</p>
+<p>The finite group \(D^{(1)}\) of line charges includes electric and magnetic information. A choice of mutually local charges then specifies which lines are genuine in an absolute theory. In <a href="../2404.17639/index.html">our earlier work on non-supersymmetric orbifolds</a> we used the response of two fractional D0-branes to a rotation of their separation to measure the integer Dirac pairing. If \(A^F_{ij}\) counts oriented fermion arrows in their quiver, the pairing and the finite group are</p>
+<p>\[
+\Omega^F=A^F-(A^F)^t,\qquad
+D^{(1)}=\operatorname{Tor}\operatorname{coker}\Omega^F .
+\]</p>
+<p>Consider first the diagonal action of order three on the three complex coordinates. Between successive nodes of the cyclic quiver there are three arrows. The Smith form of the pairing has diagonal \(3,3,0\). The smooth link has first and third homology both of order three, in agreement with the finite part of the quiver answer. The zero on the diagonal contributes a free generator associated with the center of mass.</p>
+<p>When the link is singular, even comparing the numbers of free generators becomes interesting. The probe can see degrees of freedom localized on singular sets extending to infinity. We ask how to recover this information directly from the link without resolving the cone.</p>
+<p>For a non-supersymmetric action we specify the stage of the instability at which the comparison is made. As in <a href="../2406.08485/index.html">our study of the topology at null infinity</a>, a transition can change the link itself. Changing a discrete torsion class in the calculations below instead compares distinct backgrounds with the same initial coordinate action.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=6">§§2–2.1, equations (2.1)–(2.8) and figure 1, pp. 5–9</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=21">§4, p. 20</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=59">Appendix A.1, equations (A.1)–(A.3), pp. 58–59</a></p>
+</section>
+<section aria-labelledby="twisted-sectors">
+<h2 id="twisted-sectors"><a href="#twisted-sectors"><span class="num" aria-hidden="true">02</span>What information does a closed string retain about a fixed point?</a></h2>
+<p>A string on a quotient can close up to an element \(g\) of the orbifold group. Its constant configurations lift to points fixed by \(g\). If a second element \(h\) acts on the string it changes the twist to \(hgh^{-1}\). Thus the trace within a given sector involves only the centralizer \(C(g)\), and a change of representative within a conjugacy class gives an equivalent sector.</p>
+<p>Applied to the link \(Y=S^5/\Gamma\), this gives the inertia orbifold. In terms of the covering sphere it decomposes as</p>
+<p>\[
+IY=\bigsqcup_{[g]}Y_g,\qquad
+Y_g=(S^5)^g/C(g).
+\]</p>
+<p>The identity gives back the full quotient. Two distinct nontrivial classes can have exactly the same fixed set and still give separate summands. This is the information lost by retaining only the underlying topological space. For diagonal Abelian actions we can display the fixed sets by projecting to the triangle \(x_i=|z_i|^2\), \(\sum_i x_i=1\). Above an edge one coordinate vanishes, leaving a three-sphere in the cover. Above a vertex there is a circle. Labelling each face by its stabilizer lets us list the nonempty sectors.</p>
+<p>The degree of a class also carries information about the twist. For normal eigenvalues \(e^{2\pi i\theta_a}\), \(0&lt;\theta_a&lt;1\), the age is \(\iota_g=\sum_a\theta_a\). The <a href="https://arxiv.org/abs/math/0004129">orbifold cohomology of Chen and Ruan</a> motivates assigning a class of degree \(p\) on this sector the shifted degree \(p+2\iota_g\). The shift reflects the worldsheet charge of the twisted ground state. It can be fractional. For branes we need an integral dimension of the wrapping cycle and integer coefficients that retain torsion. These are two separate requirements.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=11">§§3.1–3.2, equations (3.1)–(3.19) and figure 2, pp. 10–14</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=23">§4.1, equations (4.3)–(4.12) and figure 3, pp. 22–24</a></p>
+</section>
+<section aria-labelledby="integral-charges">
+<h2 id="integral-charges"><a href="#integral-charges"><span class="num" aria-hidden="true">03</span>How do the twisted sectors enter an integral charge group?</a></h2>
+<p>Consider \(g\) and its inverse. Each nontrivial normal rotation contributes \(\theta_a\) to one age and \(1-\theta_a\) to the other. The total shift \(2\iota_g+2\iota_{g^{-1}}\) is the real codimension of the fixed locus. In particular it is integral. Our prescription groups distinct inverse sectors in pairs. For a common fixed locus of real codimension \(c\), the homological contribution of such a pair in degree \(n\) takes the form</p>
+<p>\[
+H_n(Y_g;\mathbb Z)\oplus H_{n-c}(Y_{g^{-1}};\mathbb Z).
+\]</p>
+<p>This assigns the total shift to one copy. Exchanging the labels exchanges the copies. Self-inverse sectors require separate treatment. For the Abelian type II examples the nonidentity elements responsible for codimension-two torsion occur in distinct pairs. A fixed circle contributes no torsion of its own. This modified integral construction is designed for the charge problem. Ordinary rational Chen–Ruan cohomology would lose the finite cyclic summands.</p>
+<p>At zero discrete torsion let \(\Gamma_{\rm fix}\) be generated by all elements fixing points on the sphere and let \(A^\vee=\operatorname{Hom}(A,U(1))\). We propose the exact sequence</p>
+<p>\[
+\begin{aligned}
+0\longrightarrow\operatorname{Ab}(\Gamma_{\rm fix})^\vee
+&amp;\longrightarrow \operatorname{Tor}\big(H^{\rm orb}_1(Y)\oplus H^{\rm orb}_3(Y)\big)\\
+&amp;\longrightarrow D^{(1)}\longrightarrow0 .
+\end{aligned}
+\]</p>
+<p>The quotient matters already in a supersymmetric example. For coordinate weights \((1,1,4)\) modulo six the stabilizer of the third coordinate circle has order two. The two torsion groups in the middle have orders three and six. The order-two kernel leaves \(\mathbb Z_3\oplus\mathbb Z_3\). A wrapped D4-brane can carry flavor as well as gauge charge, so keeping every geometric class would overcount the independent gauge charges. The fixed circle still leaves a trace in the free rank.</p>
+<p>One can see the relation to screening in a resolution. Over an ADE circle an exceptional two-sphere times the circle gives a three-cycle. The lattice generated by the exceptional cycles need not be the full free lattice. A class represented by a rational combination of the exceptional cycles can become torsion after contraction. The same use of rational representatives for relative charges occurs in <a href="../2203.10022/index.html">our analysis of thimbles in elliptic fibrations</a>. Agreement after tensoring with the rationals would miss exactly this index of lattices.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=16">§3.2, equations (3.20)–(3.25) and note 12, pp. 15–16</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=21">§3.4, equations (3.42)–(3.45), p. 20</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=28">§4.1, figure 5 and equations (4.25)–(4.26), pp. 27–28</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=27">§4.1, equations (4.20)–(4.22), p. 26</a></p>
+</section>
+<section aria-labelledby="order-nine">
+<h2 id="order-nine"><a href="#order-nine"><span class="num" aria-hidden="true">04</span>Where are the two missing charges of the order-nine quiver?</a></h2>
+<p>Take spin weights \((5,7,1,5)\) modulo nine. The vector action has three conjugate pairs of weights \(\pm8,\pm3,\pm6\). The cube of the generator and its inverse fix a three-sphere. The ordinary first homology of the link is \(\mathbb Z_9/\mathbb Z_3=\mathbb Z_3\). In our <a href="../../research/orbifolds/index.html#orders-five-and-nine">earlier comparison with the probe</a> adding its magnetic dual accounted for only half the finite cyclic factors.</p>
+<p>Each nonidentity sector with fixed points now gives a copy of the lens space \(S^3/\mathbb Z_3\). The ages in the normal plane are \(1/3\) and \(2/3\), in some order. The total shift is two. A generator of first homology in one copy contributes in degree one, its counterpart in the inverse sector in degree three. Using subscripts to distinguish the contributions, we find</p>
+<p>\[
+\begin{aligned}
+\operatorname{Tor} H_1^{\rm orb}(Y)&amp;=\mathbb Z_{3,\rm untw}\oplus\mathbb Z_{3,\rm tw},\\
+\operatorname{Tor} H_3^{\rm orb}(Y)&amp;=\mathbb Z_{9,\rm untw}\oplus\mathbb Z_{3,\rm tw}.
+\end{aligned}
+\]</p>
+<p>The fixed subgroup removes an order-three subgroup of the untwisted order-nine factor. Four factors of order three remain. The extra pair has a concrete origin in two different closed string boundary conditions over a single stratum.</p>
+<p>The identity and the two nonempty twisted sectors also carry three independent locally constant functions. More generally the proposal for the quiver cokernel, allowing discrete torsion \(\alpha\), is</p>
+<p>\[
+\operatorname{coker}\Omega^F_{X,\alpha}
+\simeq D^{(1)}_\alpha\oplus\mathbb Z^{r_\alpha+1}.
+\]</p>
+<p>In the order-nine example the quiver has three zero entries in its Smith form. Removing the universal free generator gives \(r=2\), the rank assigned to the higher-dimensional sector. Specifying a Lie algebra requires more than this count. In the supersymmetric ADE examples one can use the transverse surface singularity to supply that information.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=17">§3.2, equations (3.24)–(3.25), p. 16</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=30">§4.1, equations (4.28)–(4.43) and figure 8, pp. 29–33</a></p>
+</section>
+<section aria-labelledby="two-covers">
+<h2 id="two-covers"><a href="#two-covers"><span class="num" aria-hidden="true">05</span>Why do two different covers enter the discrete torsion calculation?</a></h2>
+<p>Discrete torsion is a choice of class in \(H^2(\Gamma;U(1))\). Given a representative cocycle \(\alpha\), the phase for commuting elements \(g,h\) is \(\alpha(g,h)/\alpha(h,g)\). The same data change how the group acts on open string endpoints. As explained by <a href="https://arxiv.org/abs/hep-th/9807235">Douglas</a>, the Chan–Paton matrices furnish a projective representation,</p>
+<p>\[
+U_g U_h=\alpha(g,h)U_{gh}.
+\]</p>
+<p>For the quiver we follow <a href="https://arxiv.org/abs/hep-th/0011192">Feng, Hanany, He and Prezas</a> and lift these representations to ordinary representations of a Schur covering group \(\Delta\). The representation determining the arrows descends from \(\Gamma\), so the central kernel acts trivially on it. Tensoring a node with that representation preserves the node’s central character. Consequently the quiver separates into blocks. We select the block for the chosen discrete torsion before taking the cokernel. A change of generators can permute the labels of isomorphic blocks.</p>
+<p>The second cover is geometric. Starting from <a href="https://arxiv.org/abs/math/0005299">Ruan’s twisted orbifold cohomology</a> one might assign local coefficients separately to each sector. The identity sector would remain unchanged. The quiver results indicate that even the charges attributed to the untwisted geometry can change. For the Abelian products considered here we propose instead to compute with untwisted integral coefficients on a cover of the original quotient. For \(\Gamma=\mathbb Z_N\times\mathbb Z_M\) and a torsion class of order \(k\), the prescription is</p>
+<p>\[
+\Gamma_\alpha\simeq\mathbb Z_{N/k}\times\mathbb Z_{M/k},
+\qquad X_\alpha=\mathbb R^6/\Gamma_\alpha .
+\]</p>
+<p>Restrict the original action to the subgroup generated by the \(k\)-th powers of the two generators. Recompute the fixed subgroup and the inertia sectors there. The larger group \(\Delta\) organizes all choices of phases, while the smaller group \(\Gamma_\alpha\) computes the geometry for a chosen phase.</p>
+<p>For example, write a group element as \((a,b)\) in additive coordinates. A phase of order \(k\) between two such elements can be written \(\exp(2\pi i s(ab'-ba')/k)\), with \(s\) coprime to \(k\). Setting successively \((a',b')=(1,0)\) and \((0,1)\) shows that the phase is trivial against every element precisely when both \(a\) and \(b\) are multiples of \(k\). This explains why each cyclic order is divided by \(k\).</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=17">§3.3, equations (3.26)–(3.41), pp. 16–20</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=40">§5, equations (5.1)–(5.10), pp. 39–41</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=60">Appendices A.2–C, pp. 59–63</a></p>
+</section>
+<section aria-labelledby="three-nodes">
+<h2 id="three-nodes"><a href="#three-nodes"><span class="num" aria-hidden="true">06</span>How can discrete torsion remove all the finite line charges?</a></h2>
+<p>Consider \(\mathbb Z_9\times\mathbb Z_3\) acting with spin weights \((2,0,1,6)\) and \((0,1,0,2)\) for the two generators. Equation (5.17) gives the corresponding coordinate action with weights \((2,1,3)\) and \((1,1,0)\). The group of discrete torsion classes has order three. The two nonzero choices have the same order and give isomorphic quivers.</p>
+<p>At zero discrete torsion, in addition to the untwisted sector, there are two pairs of three-sphere quotients and four circle sectors. Each pair contributes one order-three generator in degree one and another in degree three. Together with the ordinary first homology of order three this gives three electric generators. The nine nonempty sectors account for the free rank. Independently, the Smith form of the antisymmetrized 27-node quiver has twelve units, six threes and nine zeros.</p>
+<p>For either nonzero class the effective group is cyclic of order three, with coordinate weights \((2,1,0)\). Both nonidentity elements fix the third coordinate circle. There is no torsion in first homology from a circle, and the full effective group is generated by elements with fixed points. The resulting quiver has three nodes. Keeping the arrows between distinct nodes as in (5.27) gives</p>
+<p>\[
+A^F=\begin{pmatrix}0&amp;1&amp;1\\1&amp;0&amp;1\\1&amp;1&amp;0\end{pmatrix},
+\qquad \Omega^F=0 .
+\]</p>
+<p>Diagonal entries would cancel in the antisymmetrization. Every arrow between different nodes has a reverse, so the image of the pairing is zero. Its cokernel is the entire free lattice \(\mathbb Z^3\).</p>
+<table>
+<thead><tr><th>Class</th><th>Nodes</th><th>Finite line group</th><th>Free rank</th></tr></thead>
+<tbody><tr><td>\(0\)</td><td>27</td><td>\((\mathbb Z_3)^6\)</td><td>9</td></tr>
+<tr><td>\(+1\)</td><td>3</td><td>Trivial</td><td>3</td></tr>
+<tr><td>\(-1\)</td><td>3</td><td>Trivial</td><td>3</td></tr></tbody>
+</table>
+<p>The full 33-node quiver combines all three rows. Its free rank of fifteen is a check on the decomposition. A different outcome occurs for the \(\mathbb Z_8\times\mathbb Z_2\) examples. Switching on the available torsion leaves the finite group \((\mathbb Z_2)^2\) unchanged while reducing the free rank from six to two.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=43">§5.1, equations (5.11)–(5.19), pp. 42–43</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=46">§5.1, equations (5.20)–(5.31), pp. 45–47</a></p>
+</section>
+<section aria-labelledby="linking">
+<h2 id="linking"><a href="#linking"><span class="num" aria-hidden="true">07</span>Which sectors pair in the five-dimensional symmetry theory?</a></h2>
+<p>Knowing two cyclic charge groups still leaves the question of what phase a generator of one measures on a generator of the other. The geometry supplies a pairing. On the inertia orbifold the involution \(\operatorname{Inv}(x,g)=(x,g^{-1})\) identifies the two underlying fixed spaces. Pull a class on the second back to the first. We can now compute an ordinary intersection or linking number there. Pairings between distinct inversion orbits vanish in this construction.</p>
+<p>Suppose the common space has real dimension \(d\). Before the age shifts, free cohomology classes in degrees \(p\) and \(d-p\) pair to an integer. Torsion classes in degrees \(p\) and \(d-p+1\) have a linking value in \(\mathbb Q/\mathbb Z\). For the three-dimensional sectors of the order-nine example this is a pairing of two degree-two torsion classes. The same two classes on the full five-dimensional space would have the wrong total degree. The age shifts supply precisely the missing codimension.</p>
+<p>On reducing the type IIA theory over the link, the pairing fixes the levels of terms in the five-dimensional action. A typical discrete contribution for two-form fields \(B_2,C_2\) has the form</p>
+<p>\[
+\frac{L}{2\pi}\int B_2\wedge dC_2 .
+\]</p>
+<p>Equation (6.18) separates untwisted terms, including a coupling between a one-form and a three-form potential, from contributions on singular strata. The continuous sector has terms \(\int F_2^a\wedge H_3^a/(2\pi)\), with \(H_3^a\) Lagrange multipliers. The explicit pairing examples in §6.1.1 use zero discrete torsion. For a nonzero choice the action uses pairings and ranks on the effective cover. The computation concentrates on quadratic terms. Higher products needed for a general anomaly calculation involve additional data.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=49">§6.1, equations (6.1)–(6.11), pp. 48–50</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=52">§§6.1.1–6.2, equations (6.12)–(6.19), pp. 51–53</a></p>
+</section>
+<section aria-labelledby="flavor-extensions">
+<h2 id="flavor-extensions"><a href="#flavor-extensions"><span class="num" aria-hidden="true">08</span>What else can we infer from the singular strata?</a></h2>
+<p>For a supersymmetric quotient the transverse ADE singularities supply an independent description of the flavor algebra. One can then ask whether a flavor bundle and a background for the one-form symmetry may be chosen independently. The <a href="../../research/geometry/index.html#excision">excision of the flavor loci</a> in <a href="../2203.10102/index.html">our earlier cutting and gluing construction</a> compares first homology before and after restoring tubular neighborhoods of the singular circles. Section 7 applies the same procedure to the effective cover.</p>
+<p>For example, take \(\mathbb Z_{27}\times\mathbb Z_3\) with coordinate weights \((1,3,23)\) and \((0,1,2)\). A nonzero torsion class gives the order-nine cover with weights \((1,3,5)\). Its charge sequence leads in the electric frame to</p>
+<p>\[
+0\longrightarrow\mathbb Z_3\longrightarrow\mathbb Z_9
+\longrightarrow SU(3)\longrightarrow SU(3)/\mathbb Z_3
+\longrightarrow1 .
+\]</p>
+<p>Every preimage in \(\mathbb Z_9\) of a generator of the flavor center has order nine. This non-split extension gives a 2-group. For more general non-supersymmetric actions, reconstructing the flavor algebra from the quiver and extending the comparison to non-Abelian orbifold groups remain open problems.</p>
+<p>The role of twisted sectors can become even more pronounced in higher dimensions. Take the order-\(NM\) action with weights \((N,-N,M,-M)\) on four complex coordinates for coprime \(N,M\). The stabilizers on the two disjoint three-spheres generate the whole group. The ordinary first homology of the seven-sphere quotient vanishes. Yet there are \(N-1\) copies of the lens space of order \(M\) and \(M-1\) copies of the lens space of order \(N\) in the twisted sectors. These supply all the electric line charges of (7.7).</p>
+<p>There is a useful retrospective comparison with <a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a>. A twist of a Dirac operator can also detect stabilizers invisible to an ordinary bundle on the quotient. The resulting spectral phases probe anomalies. Matching the charge groups here leaves those phases undetermined.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2504.10484v2#page=54">§7, equations (7.1)–(7.7) and figure 12, pp. 53–56</a> · <a href="https://arxiv.org/pdf/2504.10484v2#page=57">§8, pp. 56–57</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2504.10484v2">arXiv:2504.10484v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2404.17639/index.html">Generalized Symmetries of Non-Supersymmetric Orbifolds</a><br>Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2404.17639">arXiv:2404.17639</a></li>
+<li><a href="../2406.08485/index.html">Celestial Topology, Symmetry Theories, and Evidence for a Non-SUSY D3-Brane CFT</a><br>Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2406.08485">arXiv:2406.08485</a></li>
+<li><a href="https://arxiv.org/abs/math/0004129">A New Cohomology Theory for Orbifold</a><br>Weimin Chen, Yongbin Ruan · <a href="https://arxiv.org/abs/math/0004129">arXiv:math/0004129</a></li>
+<li><a href="../2203.10022/index.html">Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</a><br>Max Hübner, David R. Morrison, Sakura Schäfer-Nameki, Yi-Nan Wang · <a href="https://arxiv.org/abs/2203.10022">arXiv:2203.10022</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/9807235">D-branes and Discrete Torsion</a><br>Michael R. Douglas · <a href="https://arxiv.org/abs/hep-th/9807235">arXiv:hep-th/9807235</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0011192">Discrete Torsion, Covering Groups and Quiver Diagrams</a><br>Bo Feng, Amihay Hanany, Yang-Hui He, Nikolaos Prezas · <a href="https://arxiv.org/abs/hep-th/0011192">arXiv:hep-th/0011192</a></li>
+<li><a href="https://arxiv.org/abs/math/0005299">Discrete torsion and twisted orbifold cohomology</a><br>Yongbin Ruan · <a href="https://arxiv.org/abs/math/0005299">arXiv:math/0005299</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+<li><a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2512.17906">arXiv:2512.17906</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner. <cite>Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds</cite>. SciPost Physics <strong>19</strong> (6), 160 (2025). <a href="https://doi.org/10.21468/SciPostPhys.19.6.160">10.21468/SciPostPhys.19.6.160</a></p>
+<div class="citebar"><a href="2504.10484.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Braeger:2025rov,
+    author = {Braeger, Noah and Chakrabhavi, Vivek and Heckman, Jonathan J. and H{\&#34;u}bner, Max},
+    title = &#34;{Generalized symmetries of non-SUSY and discrete torsion string backgrounds}&#34;,
+    eprint = &#34;2504.10484&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.21468/SciPostPhys.19.6.160&#34;,
+    journal = &#34;SciPost Phys.&#34;,
+    volume = &#34;19&#34;,
+    number = &#34;6&#34;,
+    pages = &#34;160&#34;,
+    year = &#34;2025&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2911705">INSPIRE</a> · First submitted <time datetime="2025-04-14">14 April 2025</time> · Published online <time datetime="2025-12-18">18 December 2025</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

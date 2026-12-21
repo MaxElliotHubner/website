@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generalized Symmetries of Non-Supersymmetric Orbifolds | Max Hübner</title>
+<meta name="description" content="How D0-brane fermions measure line charges in unstable type IIA orbifolds, why fixed spheres add charges and how to follow branes through a decay.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2404.17639/">
+<meta name="citation_title" content="Generalized Symmetries of Non-Supersymmetric Orbifolds">
+<meta name="citation_author" content="Noah Braeger">
+<meta name="citation_author" content="Vivek Chakrabhavi">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_publication_date" content="2025/03/20">
+<meta name="citation_arxiv_id" content="2404.17639">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2404.17639">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/PhysRevD.111.066015">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="111">
+<meta name="citation_issue" content="6">
+<meta name="citation_firstpage" content="066015">
+<meta name="citation_online_date" content="2025/03/20">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2404.17639/#article", "@type": "ScholarlyArticle", "abstract": "We determine generalized symmetries for 4D theories engineered via type II strings on non-supersymmetric orbifold backgrounds $\\mathbb{R}^{3,1} \\times \\mathbb{R}^6 / \\Gamma$. Probe branes detect generalized symmetries via the adjacency matrix for fermionic degrees of freedom in an associated quiver gauge theory. In situations where the tachyons are sequestered away from the boundary $S^5 / \\Gamma$, this exactly matches the result extracted from singular homology. In situations with an unsequestered tachyon which stretches out to the boundary, the presence of tachyonic pulses partitions up the space into several distinct sectors, and the net contribution again matches with the answer expected via quiver methods. For IIA backgrounds, the presence of a localized closed string tachyon leads to transitions in the spectrum of states, generalized symmetries, higher-group symmetries, as well as the level matrix of the associated symmetry topological field theory (SymTFT). For IIB backgrounds with a stack of spacetime filling probe D3-branes, the onset of a radiatively generated potential leads to similar considerations involving scale dependent transitions in the symmetries of the theory, including structures such as duality defects / interfaces.", "author": [{"@type": "Person", "name": "Noah Braeger"}, {"@type": "Person", "name": "Vivek Chakrabhavi"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}], "datePublished": "2025-03-20", "description": "How D0-brane fermions measure line charges in unstable type IIA orbifolds, why fixed spheres add charges and how to follow branes through a decay.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2404.17639v3", "encodingFormat": "application/pdf"}, "headline": "Generalized Symmetries of Non-Supersymmetric Orbifolds", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2404.17639"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/PhysRevD.111.066015"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2025", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "111"}, "issueNumber": "6"}, "name": "Generalized Symmetries of Non-Supersymmetric Orbifolds", "pagination": "066015", "sameAs": ["https://arxiv.org/abs/2404.17639", "https://inspirehep.net/literature/2781644", "https://doi.org/10.1103/PhysRevD.111.066015"], "url": "https://www.max-hubner.com/papers/2404.17639/", "version": "arXiv:2404.17639v3"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#line-charges"><span aria-hidden="true">01</span>Measuring a charge</a>
+<a href="#fermion-pairing"><span aria-hidden="true">02</span>Fermion arrows</a>
+<a href="#smith-form"><span aria-hidden="true">03</span>Smith normal form</a>
+<a href="#fixed-sphere"><span aria-hidden="true">04</span>A fixed three-sphere</a>
+<a href="#order-seventeen"><span aria-hidden="true">05</span>The order-17 decay</a>
+<a href="#flavor-center"><span aria-hidden="true">06</span>Flavor and the center</a>
+<a href="#interpolating-cycles"><span aria-hidden="true">07</span>Transport of cycles</a>
+<a href="#scale-and-time"><span aria-hidden="true">08</span>D3-branes and scale</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/orbifolds/index.html#group-2404.17639">Orbifolds beyond supersymmetry</a></nav>
+<article>
+<header>
+<h1>Generalized Symmetries of Non-Supersymmetric Orbifolds</h1>
+<p class="authors">Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>111</strong> (6), 066015 (2025)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2404.17639">arXiv:2404.17639</a>
+<a href="https://arxiv.org/pdf/2404.17639v3">PDF · v3</a>
+<a href="https://inspirehep.net/literature/2781644">INSPIRE</a>
+<a href="https://doi.org/10.1103/PhysRevD.111.066015">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A decaying orbifold of order seventeen can produce a local sector with line charges of order seven. No subgroup of the original finite charge group accounts for them. Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman and Max Hübner follow these changes using a D0-brane probe of type IIA string theory. They derive the electric and magnetic pairing from the response of stretched fermionic strings to rotations. A second calculation using the topology at infinity agrees in the examples with instabilities confined to the tip. When a tachyon extends to the boundary, an order-nine example exhibits two additional factors of order three. For type IIB with D3-branes the authors use the geometry of a partial resolution to compare symmetry operators at different energy scales.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#line-charges">Which charges can we measure while a singularity decays?</a></li><li><a href="#fermion-pairing">Why does the Dirac pairing count only fermion arrows?</a></li><li><a href="#smith-form">How do we extract finite charges when the pairing has a kernel?</a></li><li><a href="#fixed-sphere">When does the first homology of the link miss a pair of charges?</a></li><li><a href="#order-seventeen">How can a charge of order seven emerge from an order-seventeen quotient?</a></li><li><a href="#flavor-center">What can a residual singularity tell us about flavor symmetry?</a></li><li><a href="#interpolating-cycles">Which brane wrappings pass through the transition?</a></li><li><a href="#scale-and-time">How does the interpretation change for D3-branes in type IIB?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2404.17639v3">arXiv:2404.17639v3</a> · <time datetime="2025-02-13">13 February 2025</time></p>
+<p>We determine generalized symmetries for 4D theories engineered via type II strings on non-supersymmetric orbifold backgrounds $\mathbb{R}^{3,1} \times \mathbb{R}^6 / \Gamma$. Probe branes detect generalized symmetries via the adjacency matrix for fermionic degrees of freedom in an associated quiver gauge theory. In situations where the tachyons are sequestered away from the boundary $S^5 / \Gamma$, this exactly matches the result extracted from singular homology. In situations with an unsequestered tachyon which stretches out to the boundary, the presence of tachyonic pulses partitions up the space into several distinct sectors, and the net contribution again matches with the answer expected via quiver methods. For IIA backgrounds, the presence of a localized closed string tachyon leads to transitions in the spectrum of states, generalized symmetries, higher-group symmetries, as well as the level matrix of the associated symmetry topological field theory (SymTFT). For IIB backgrounds with a stack of spacetime filling probe D3-branes, the onset of a radiatively generated potential leads to similar considerations involving scale dependent transitions in the symmetries of the theory, including structures such as duality defects / interfaces.</p>
+</section>
+<section aria-labelledby="line-charges">
+<h2 id="line-charges"><a href="#line-charges"><span class="num" aria-hidden="true">01</span>Which charges can we measure while a singularity decays?</a></h2>
+<p>Consider a heavy electric probe in four dimensions. In type IIA string theory on \(\mathbb R^{3,1}\times X\), with \(X=\mathbb R^6/\Gamma\), we can construct one by wrapping a D2-brane on a cone over a circle in \(Y=S^5/\Gamma\). The radial direction and the circle take up two of its three worldvolume dimensions. The remaining direction gives the worldline of the probe. A D2-brane on a compact two-cycle gives a dynamical particle which may screen some of its charge.</p>
+<p>The distinction between compact and relative cycles gives a useful first description of the electric charge lattice modulo screening,</p>
+<p>\[
+H_2(X,Y)\big/\operatorname{im}\big[H_2(X)\to H_2(X,Y)\big].
+\]</p>
+<p>For a cone the boundary map identifies this group with \(H_1(Y)\). In the smooth link case a D4-brane on a linking three-cycle of \(Y\) gives a surface operator measuring the charge. The <a href="../../research/branes/index.html#boundary-cycles">dimensions of the two operators</a> follow directly from the electric and magnetic brane construction in <a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a>.</p>
+<p>We choose a type II projection that removes the bulk tachyon. Twisted sectors can still have negative mass squared. When the instability is localized at the tip, a distant measuring surface can remain in place while the compact cycles and hence the possible screening particles change. We work at early times and again in local models between successive transitions. The noncompact internal space decouples four-dimensional gravity. It does not ensure an isolated four-dimensional conformal field theory. The more limited question of which heavy charges can be screened has an independent answer from a brane probe.</p>
+<p>Two separations of scales enter the probe description. First, the characteristic length \(g_s\ell_s\) associated to the inverse D0-brane mass at weak string coupling \(g_s\) is small compared with the string length \(\ell_s\) setting the tachyon timescale. Second, for the pairing measurement the motion of the probe should be slow compared with the frequencies of the stretched strings. We use a fixed local model for this adiabatic calculation.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=5">§§2–2.1, equations (2.1)–(2.4), pp. 4–6</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=10">§2.2, p. 9</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=11">§2.2.1, note 17, p. 10</a></p>
+</section>
+<section aria-labelledby="fermion-pairing">
+<h2 id="fermion-pairing"><a href="#fermion-pairing"><span class="num" aria-hidden="true">02</span>Why does the Dirac pairing count only fermion arrows?</a></h2>
+<p>A D0-brane at the orbifold point can separate into fractional branes labelled by irreducible representations \(\gamma_i\) of \(\Gamma\). To find the strings between them we specify the group action on the spinor \(\mathbf 4\) of \(\operatorname{Spin}(6)\simeq SU(4)\). It induces the action on the vector \(\mathbf 6=\wedge^2\mathbf 4\). The tensor products give two adjacency matrices,</p>
+<p>\[
+\mathbf 4\otimes\gamma_i=\bigoplus_j A^F_{ij}\gamma_j,\qquad
+\mathbf 6\otimes\gamma_i=\bigoplus_j A^B_{ij}\gamma_j .
+\]</p>
+<p>Without supersymmetry we need a physical reason to prefer one of these matrices. Separate two particles by a vector \(\vec r\) in the three spatial directions external to the orbifold. At large separation the stretched strings are heavy. We integrate them out and ask how the ground state changes as we slowly rotate the direction of separation at fixed distance.</p>
+<p>The answer is visible in the reduction of the D3-brane gauge theory on a spatial three-torus. Components of the gauge field become position variables of the D0-branes. The bosonic mass term is proportional to \(|\vec r|^2\phi^\dagger\phi\), independent of the direction. Each fermionic doublet, on the other hand, has a two-level Hamiltonian with a term proportional to \(\vec r\cdot\vec\sigma\). Its eigenspaces vary over the sphere of directions and give a Berry phase under adiabatic transport.</p>
+<p>Reversing the string reverses the relative position entering this Hamiltonian and hence the sign of the Berry curvature on the sphere. With a choice of orientation, the integer Dirac pairing of particles with fractional brane multiplicities \(n_i,m_j\) is therefore</p>
+<p>\[
+\sum_{i,j}n_i K_{ij}m_j,\qquad K_{ij}=A^F_{ij}-A^F_{ji}.
+\]</p>
+<p>For instance, take the normalized positive eigenvector of \(\hat r\cdot\vec\sigma\) in a patch around the north pole. In spherical angles it is \((\cos(\theta/2),e^{i\varphi}\sin(\theta/2))^t\). With connection \(-i\langle +|d|+\rangle\) the curvature is \(\tfrac12\sin\theta\,d\theta\wedge d\varphi\). Its integral over the sphere is \(2\pi\), giving one unit in the pairing. Knowing only the phase on a single equatorial circuit would obscure the sign of this integer.</p>
+<p>The argument uses the quadratic fluctuations at large separation. It extends an observation familiar from <a href="https://arxiv.org/abs/hep-th/0206072">Denef’s supersymmetric quiver mechanics</a> to probes whose bosonic and fermionic multiplicities can differ.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=11">§2.2.1, equations (2.12)–(2.21), figure 1 and note 17, pp. 10–13</a></p>
+</section>
+<section aria-labelledby="smith-form">
+<h2 id="smith-form"><a href="#smith-form"><span class="num" aria-hidden="true">03</span>How do we extract finite charges when the pairing has a kernel?</a></h2>
+<p>Pairing with a dynamical particle gives an integral vector of charges. Screening identifies vectors differing by one in the image of \(K\). Following the description of global structures by <a href="https://arxiv.org/abs/2204.06495">Del Zotto and García Etxebarria</a>, the same pairing enters a five-dimensional symmetry topological field theory with two-form potentials \(C^i\),</p>
+<p>\[
+S_5=\frac{1}{4\pi}\int K_{ij} C^i\wedge dC^j,\qquad
+D^{(1)}=\operatorname{Tor}\operatorname{coker}K .
+\]</p>
+<p>The finite defect group contains both electric and magnetic charges. To specify a theory with genuine line operators one chooses a mutually local set, a polarization. The group of characters acting on the selected charges is the corresponding one-form symmetry.</p>
+<p>For an example take the spin weights \((1,1,1,-3)\) modulo five. Label the nodes by integers modulo five. The three arrows of step one and one of step two give the first row of \(K\) as \((0,3,1,-1,-3)\). All other rows are cyclic shifts. Their sums vanish, so the determinant of the full matrix tells us very little.</p>
+<p>Delete the last row and column. The Pfaffian of the resulting alternating matrix is \(3\cdot3-1\cdot1+(-1)\cdot3=5\), and its determinant is 25. Thus the rank is four. Both null vectors are proportional to the vector of ones, so all maximal minors have the same absolute value. The entries have greatest common divisor one and the nonzero invariant factors of an integral alternating pairing occur in equal pairs. This gives</p>
+<p>\[
+\operatorname{SNF}(K)=\operatorname{diag}(1,1,5,5,0).
+\]</p>
+<p>The zero contributes a free copy of \(\mathbb Z\) to the cokernel. Each five contributes a finite cyclic summand. The vector action has weights \(\pm2\) repeated three times and is free on the sphere. The first homology of the link gives exactly the electric factor of order five.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=8">§2.1, equations (2.5)–(2.7), p. 7</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=22">§3.1, equations (3.9)–(3.13) and figure 3, pp. 21–22</a></p>
+</section>
+<section aria-labelledby="fixed-sphere">
+<h2 id="fixed-sphere"><a href="#fixed-sphere"><span class="num" aria-hidden="true">04</span>When does the first homology of the link miss a pair of charges?</a></h2>
+<p>Keep the order of the orbifold group fixed at nine and vary the action on the spinors. In the vector representation each weight is a sum of two different entries in the list of four spin weights. This determines which coordinate planes can be fixed. As in the analysis of supersymmetric orbifolds by <a href="https://arxiv.org/abs/2201.08372">Del Zotto, Heckman, Meynet, Moscrop and Zhang</a>, Armstrong’s theorem computes the fundamental group of the ordinary quotient by killing the subgroup \(H\) generated by elements with fixed points on the sphere. Here the group is Abelian, so \(H_1(Y)=\Gamma/H\).</p>
+<table>
+<thead><tr><th>Spin weights</th><th>Fixed set on the sphere</th><th>Ordinary \(H_1(Y)\)</th><th>Finite \(D^{(1)}\)</th></tr></thead>
+<tbody>
+<tr><td>\((2,3,-4,-1)\)</td><td>None</td><td>\(\mathbb Z_9\)</td><td>\((\mathbb Z_9)^2\)</td></tr>
+<tr><td>\((3,5,-6,-2)\)</td><td>Circle</td><td>\(\mathbb Z_3\)</td><td>\((\mathbb Z_3)^2\)</td></tr>
+<tr><td>\((-4,-2,1,5)\)</td><td>Three-sphere</td><td>\(\mathbb Z_3\)</td><td>\((\mathbb Z_3)^4\)</td></tr>
+</tbody>
+</table>
+<p>In the last row the spin weights reduce to \((5,7,1,5)\) and the vector weights are \(\pm8,\pm6,\pm3\). The cube of the generator fixes two complex coordinates. The unit sphere there descends to a lens space \(S^3/\mathbb Z_3\) in the link. The nine-node fermionic pairing has Smith entries \(1,1,3,3,3,3,0,0,0\). Even after adding the magnetic dual to the ordinary first homology, two factors of order three are missing.</p>
+<p>The distinction is that a tachyon can propagate along the entire codimension-two stratum. For cyclic examples we found the empirical correction</p>
+<p>\[
+D^{(1)}\simeq(\Gamma/H)^2\oplus
+\bigoplus_i(\Gamma/H_{S_i})^{|H_i|-1}.
+\]</p>
+<p>Here \(H_i\) fixes the generic point of a codimension-two component \(S_i\), and \(H_{S_i}\) includes stabilizers at enhancements on its closure. In the last row both groups have order three. The two extra summands fit a picture in which a pulse in the transverse cone carries an additional torsion cycle of the lens space. In <a href="../2504.10484/index.html">later work on orbifold cohomology</a> we recovered the pair from the <a href="../../research/orbifolds/index.html#inertia">two inverse twisted sectors</a>. A microscopic description of their transport in the pulse is a further dynamical question.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=15">§§2.2.2–2.2.3, equations (2.22)–(2.26), pp. 14–15</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=28">§§3.3–3.4, pp. 27–31</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=34">§3.6, equations (3.43)–(3.48), pp. 33–34</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=51">Appendix A, pp. 50–52</a></p>
+</section>
+<section aria-labelledby="order-seventeen">
+<h2 id="order-seventeen"><a href="#order-seventeen"><span class="num" aria-hidden="true">05</span>How can a charge of order seven emerge from an order-seventeen quotient?</a></h2>
+<p>Choose the spin action \((4,6,-7,-3)\) modulo seventeen. The initial link is smooth, with an electric charge of order seventeen and a magnetic dual of the same order. To determine the next local models we use the worldsheet and toric description of <a href="https://arxiv.org/abs/hep-th/0406039">Morrison, Narayan and Plesser</a>. A convenient choice of holomorphic weights is \((1,3,-10)\). For a twisted operator in sector \(j\) in the chosen chiral ring, the sum of fractional parts gives</p>
+<p>\[
+R_j=\frac{j}{17}+\left\{\frac{3j}{17}\right\}
++\left\{\frac{-10j}{17}\right\}.
+\]</p>
+<p>The sign of the holomorphic weight matters for the projection. In this ring the sum of the integer parts of \(j k_a/17\), with \(k_a\) the three weights, must be odd. For \(j=1\) the last term is \(-1\) and the other terms vanish. For \(j=6\) the second term is one and the last is \(-4\), again giving an odd sum.</p>
+<p>The operators \(T_1,T_6\) survive the type II projection and have charges \(11/17,15/17\). Both are relevant. We assume the most relevant deformation acts first and recompute relevance in the resulting cones. This is a sequence of worldsheet renormalization group calculations. The ordering supplies a model for the stages of decay without specifying their durations in spacetime.</p>
+<p>The original fan has generators \(\alpha_1=(17,-3,10)\), \(\alpha_2=(0,1,0)\), \(\alpha_3=(0,0,1)\). Insert the ray through \(T_1=(1,0,1)\). The absolute determinants of the new triples give their lattice indices,</p>
+<p>\[
+\begin{aligned}
+|\det(T_1,\alpha_1,\alpha_2)|&amp;=7,\\
+|\det(T_1,\alpha_1,\alpha_3)|&amp;=3,\\
+|\det(T_1,\alpha_2,\alpha_3)|&amp;=1.
+\end{aligned}
+\]</p>
+<p>We obtain two isolated supersymmetric quotients and one smooth patch. In separate local limits the quivers give \((\mathbb Z_7)^2\) and \((\mathbb Z_3)^2\). The new orders already preclude an interpretation in terms of taking subgroups of the original defect group.</p>
+<p>The second point \(T_6=(6,-1,4)\) equals \((T_1+\alpha_1+\alpha_3)/3\). Its new coefficients sum to one. The operator has become marginal and subdividing the order-three cone gives three smooth patches. Generic metric blowups can then resolve the order-seven singularity. A smooth endpoint thus requires further choices beyond condensing the first tachyon.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=24">§3.2, equations (3.15)–(3.22) and figures 4–6, pp. 23–26</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=54">Appendix B, equations (B.1)–(B.5) and figure 21, pp. 53–55</a></p>
+</section>
+<section aria-labelledby="flavor-center">
+<h2 id="flavor-center"><a href="#flavor-center"><span class="num" aria-hidden="true">06</span>What can a residual singularity tell us about flavor symmetry?</a></h2>
+<p>A local cone produced by the decay can itself have a singular link. In §3.3 the initially free order-nine action in the first row of the table gives an order-four patch with a transverse \(\mathbb C^2/\mathbb Z_2\) singularity. This is locally supersymmetric and supplies a flavor algebra \(\mathfrak{su}(2)\). The finite line group of the patch is \(\mathbb Z_2\oplus\mathbb Z_2\). Choose the electric polarization.</p>
+<p>There is further information in the order-four group before dividing out the stabilizer. The <a href="../../research/geometry/index.html#excision">effect of restoring the flavor locus</a> was studied in <a href="../2203.10102/index.html">our work on cutting and gluing orbifolds</a>. In the present example the resulting sequence is</p>
+<p>\[
+0\longrightarrow\mathbb Z_2\longrightarrow\mathbb Z_4
+\longrightarrow SU(2)\longrightarrow SO(3)\longrightarrow1 .
+\]</p>
+<p>The generator of \(\mathbb Z_4\) maps to the nontrivial central element of \(SU(2)\). Every lift of this central element has order four. The finite extension therefore fails to split, giving a 2-group relating the electric one-form symmetry to the \(SO(3)\) flavor symmetry. The order-eight patch in the order-twenty-three flow gives the analogous extension with electric group \(\mathbb Z_4\).</p>
+<p>In using this argument one needs the local flavor sector. If the transverse four-dimensional quotient itself breaks supersymmetry, a non-split extension of abstract finite groups alone no longer provides this identification of the continuous symmetry.</p>
+<p>The center also appears in a different calculation for non-Abelian quotients. Start with an ADE subgroup of \(SU(2)\) and add a commuting cyclic twist of odd order \(N\) as in §4.1. The quiver has \(N\) copies of the original nodes. The spin doublet and the two singlets connect neighboring copies in opposite directions. Antisymmetrization gives the affine ADE intersection matrix times a cyclic difference matrix. The finite answer consists of \(N-1\) copies of the center of the simply connected ADE group. Here the transverse cyclic quotient of a plane introduces a codimension-two instability.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=29">§3.3, equations (3.28)–(3.29), pp. 28–29</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=33">§3.5, equations (3.39)–(3.42), p. 32</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=36">§4.1, equations (4.2)–(4.13), pp. 35–37</a></p>
+</section>
+<section aria-labelledby="interpolating-cycles">
+<h2 id="interpolating-cycles"><a href="#interpolating-cycles"><span class="num" aria-hidden="true">07</span>Which brane wrappings pass through the transition?</a></h2>
+<p>Excise small neighborhoods of the residual singularities from a partial resolution and truncate the original cone at large radius. The remaining six-dimensional region \(W\) has an outer boundary \(Y_{\rm old}\) and inner boundary \(Y_{\rm new}\), possibly disconnected. With opposite orientations on the two ends we write</p>
+<p>\[
+\partial W=Y_{\rm old}\sqcup(-Y_{\rm new}).
+\]</p>
+<p>If cycles \(a,b\) at the two ends are joined by a chain in \(W\), their images in \(H_*(W)\) agree. Conversely the equality means their difference bounds. A cycle with zero image can cap off independently. To distinguish these possibilities, §5.1 compares \(H_k(W,\partial W)\) with the groups relative to just one end. For the smooth cobordisms considered there, degrees two and four allow one to track boundaries of dimensions one and three. Adding an absolute cycle in \(W\) changes the interpolating chain while leaving its boundary fixed.</p>
+<p>The order-seventeen example shows why this ambiguity matters. The outgoing link has components of orders three and seven. Filling the two components by their cones gives the partial resolution, which retracts onto the weighted projective plane with weights \((1,3,7)\). The Mayer–Vietoris sequence gives</p>
+<p>\[
+H_2(W)\simeq H_4(W)\simeq\mathbb Z .
+\]</p>
+<p>Reduction of the bulk form fields gives Abelian degrees of freedom on the junction. The three finite orders are pairwise coprime. An order-seventeen charge has no nontrivial image by a homomorphism to \(\mathbb Z_3\times\mathbb Z_7\). Equation (5.22) instead embeds the original group in the \(U(1)\) factor of the junction description. A defect passing through acquires an operator of the junction theory. This is the mechanism of dressing in <a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a>.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=42">§5.1, equations (5.5)–(5.14) and figure 15, pp. 41–44</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=48">§5.2, equations (5.16)–(5.22), pp. 47–48</a></p>
+</section>
+<section aria-labelledby="scale-and-time">
+<h2 id="scale-and-time"><a href="#scale-and-time"><span class="num" aria-hidden="true">08</span>How does the interpretation change for D3-branes in type IIB?</a></h2>
+<p>In type IIA we approximate the time dependence by a sequence of jumps in the level matrix \(K\). The interface at each jump is a Euclidean theory on a time slice. For a stack of spacetime-filling D3-branes in type IIB we use successive partial resolutions to model changes with energy scale. At large brane number the gauge coupling inherits vanishing one-loop running from the parent theory, while double-trace couplings can still run. The energy intervals and their junctions describe how the charged degrees of freedom reorganize in the quiver.</p>
+<p>For isolated singularities we can follow the symmetries visible in link homology. A D3-brane on the cone over a circle now gives a surface defect. A D3-brane on a linking three-cycle gives the line acting on it. Wrapping a D3-brane on a circle at infinity instead gives a three-dimensional generator of a zero-form symmetry. Together with D5- and NS5-branes on three-cycles the latter generators have a noncommutative composition law. For a free cyclic action of order \(m\) the group in (5.2) is</p>
+<p>\[
+(\mathbb Z_m\times\mathbb Z_m)\rtimes\mathbb Z_m .
+\]</p>
+<p>A seven-brane wrapping the whole link can also implement an approximate duality interface at suitable axio-dilaton in the planar description. Deforming it through the handles of \(W\) leaves brane and antibrane fusion products. How these change the couplings of its three-dimensional theory remains open.</p>
+<p>A further question is when the change becomes visible at infinity. In <a href="../2406.08485/index.html">our subsequent study of celestial topology</a> we followed an outgoing interface to future null infinity. That causal comparison requires assumptions about propagation beyond the homology calculation, especially if several pulses can overlap.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2404.17639v3#page=17">§2.3, figure 2, pp. 16–18</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=38">§§5–5.1, equations (5.1)–(5.4), pp. 37–40</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=45">§5.1, figures 16–18, pp. 44–47</a> · <a href="https://arxiv.org/pdf/2404.17639v3#page=49">§6, pp. 48–49</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2404.17639v3">arXiv:2404.17639v3</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2209.03343">arXiv:2209.03343</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0206072">Quantum Quivers and Hall/Hole Halos</a><br>Frederik Denef · <a href="https://arxiv.org/abs/hep-th/0206072">arXiv:hep-th/0206072</a></li>
+<li><a href="https://arxiv.org/abs/2204.06495">Global Structures from the Infrared</a><br>Michele Del Zotto, Iñaki García Etxebarria · <a href="https://arxiv.org/abs/2204.06495">arXiv:2204.06495</a></li>
+<li><a href="https://arxiv.org/abs/2201.08372">Higher Symmetries of 5d Orbifold SCFTs</a><br>Michele Del Zotto, Jonathan J. Heckman, Shani Nadir Meynet, Robert Moscrop, Hao Y. Zhang · <a href="https://arxiv.org/abs/2201.08372">arXiv:2201.08372</a></li>
+<li><a href="../2504.10484/index.html">Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds</a><br>Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2504.10484">arXiv:2504.10484</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0406039">Localized tachyons in \(\mathbb{C}^3/\mathbb{Z}_N\)</a><br>David R. Morrison, K. Narayan, M. Ronen Plesser · <a href="https://arxiv.org/abs/hep-th/0406039">arXiv:hep-th/0406039</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+<li><a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a><br>Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner, Xingyang Yu · <a href="https://arxiv.org/abs/2310.12980">arXiv:2310.12980</a></li>
+<li><a href="../2406.08485/index.html">Celestial Topology, Symmetry Theories, and Evidence for a Non-SUSY D3-Brane CFT</a><br>Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2406.08485">arXiv:2406.08485</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Noah Braeger, Vivek Chakrabhavi, Jonathan J. Heckman, Max Hübner. <cite>Generalized Symmetries of Non-Supersymmetric Orbifolds</cite>. Physical Review D <strong>111</strong> (6), 066015 (2025). <a href="https://doi.org/10.1103/PhysRevD.111.066015">10.1103/PhysRevD.111.066015</a></p>
+<div class="citebar"><a href="2404.17639.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Braeger:2024jcj,
+    author = {Braeger, Noah and Chakrabhavi, Vivek and Heckman, Jonathan J. and H{\&#34;u}bner, Max},
+    title = &#34;{Generalized symmetries of nonsupersymmetric orbifolds}&#34;,
+    eprint = &#34;2404.17639&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1103/PhysRevD.111.066015&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;111&#34;,
+    number = &#34;6&#34;,
+    pages = &#34;066015&#34;,
+    year = &#34;2025&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2781644">INSPIRE</a> · First submitted <time datetime="2024-04-26">26 April 2024</time> · Published online <time datetime="2025-03-20">20 March 2025</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

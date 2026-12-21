@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1-form Symmetries of 4d N=2 Class S Theories | Max Hübner</title>
+<meta name="description" content="How regular punctures, outer-automorphism twists and surface endpoints determine line charges in class S, and why a shrinking torus can yield extra charges.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2102.01693/">
+<meta name="citation_title" content="1-form Symmetries of 4d N=2 Class S Theories">
+<meta name="citation_author" content="Lakshya Bhardwaj">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Sakura Schäfer-Nameki">
+<meta name="citation_publication_date" content="2021/11/24">
+<meta name="citation_arxiv_id" content="2102.01693">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2102.01693">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.21468/SciPostPhys.11.5.096">
+<meta name="citation_journal_title" content="SciPost Physics">
+<meta name="citation_volume" content="11">
+<meta name="citation_issue" content="5">
+<meta name="citation_firstpage" content="096">
+<meta name="citation_online_date" content="2021/11/24">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2102.01693/#article", "@type": "ScholarlyArticle", "abstract": "We determine the 1-form symmetry group for any 4d N = 2 class S theory constructed by compactifying a 6d N=(2,0) SCFT on a Riemann surface with arbitrary regular untwisted and twisted punctures. The 6d theory has a group of mutually non-local dimension-2 surface operators, modulo screening. Compactifying these surface operators leads to a group of mutually non-local line operators in 4d, modulo screening and flavor charges. Complete specification of a 4d theory arising from such a compactification requires a choice of a maximal subgroup of mutually local line operators, and the 1-form symmetry group of the chosen 4d theory is identified as the Pontryagin dual of this maximal subgroup. We also comment on how to generalize our results to compactifications involving irregular punctures. Finally, to complement the analysis from 6d, we derive the 1-form symmetry from a Type IIB realization of class S theories.", "author": [{"@type": "Person", "name": "Lakshya Bhardwaj"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Sakura Schäfer-Nameki"}], "datePublished": "2021-11-24", "description": "How regular punctures, outer-automorphism twists and surface endpoints determine line charges in class S, and why a shrinking torus can yield extra charges.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2102.01693v2", "encodingFormat": "application/pdf"}, "headline": "1-form Symmetries of 4d N=2 Class S Theories", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2102.01693"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.21468/SciPostPhys.11.5.096"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2021", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "SciPost Physics"}, "volumeNumber": "11"}, "issueNumber": "5"}, "name": "1-form Symmetries of 4d N=2 Class S Theories", "pagination": "096", "sameAs": ["https://arxiv.org/abs/2102.01693", "https://inspirehep.net/literature/1844570", "https://doi.org/10.21468/SciPostPhys.11.5.096"], "url": "https://www.max-hubner.com/papers/2102.01693/", "version": "arXiv:2102.01693v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#global-forms"><span aria-hidden="true">01</span>Global forms</a>
+<a href="#regular-insertions"><span aria-hidden="true">02</span>Regular punctures</a>
+<a href="#twisted-handle"><span aria-hidden="true">03</span>A twisted handle</a>
+<a href="#shrinking-torus"><span aria-hidden="true">04</span>Emergent charges</a>
+<a href="#twist-networks"><span aria-hidden="true">05</span>Twist networks</a>
+<a href="#boundary-cycles"><span aria-hidden="true">06</span>Boundary cycles</a>
+<a href="#irregular-endpoints"><span aria-hidden="true">07</span>Irregular endpoints</a>
+<a href="#beyond-inherited-lines"><span aria-hidden="true">08</span>Vacua and puncture lines</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/class-s/index.html#group-2102.01693">Line operators and confinement in class S</a></nav>
+<article>
+<header>
+<h1>1-form Symmetries of 4d N=2 Class S Theories</h1>
+<p class="authors">Lakshya Bhardwaj, Max Hübner, Sakura Schäfer-Nameki</p>
+<p class="journal"><cite>SciPost Physics</cite> <strong>11</strong> (5), 096 (2021)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2102.01693">arXiv:2102.01693</a>
+<a href="https://arxiv.org/pdf/2102.01693v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/1844570">INSPIRE</a>
+<a href="https://doi.org/10.21468/SciPostPhys.11.5.096">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A sphere with four regular punctures can give a four-dimensional gauge theory with a trivial one-form symmetry. Changing the twists at the punctures can give a nontrivial symmetry on the same surface. Lakshya Bhardwaj, Max Hübner and Sakura Schäfer-Nameki propose a rule for this calculation in class S. A surface defect that can wrap a small loop about a typical regular puncture contributes no independent line charge there, modulo screening and flavor charges. The authors determine how the remaining charges pair, including for networks of noncommuting twists in type D₄. Gauge theory descriptions and a type IIB construction support the rule. A separate example on a torus exhibits an emergent one-form symmetry when an instanton particle decouples in the four-dimensional limit.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#global-forms">Which theories can one distinguish by their lines?</a></li><li><a href="#regular-insertions">Why can a regular puncture be invisible to the one-form symmetry?</a></li><li><a href="#twisted-handle">Why do invariants and coinvariants appear on different cycles?</a></li><li><a href="#shrinking-torus">When can the four-dimensional limit produce extra lines?</a></li><li><a href="#twist-networks">How can regular punctures contribute through a network of twists?</a></li><li><a href="#boundary-cycles">Which boundary cycles represent line charges in type IIB?</a></li><li><a href="#irregular-endpoints">How can an open path supply a magnetic charge?</a></li><li><a href="#beyond-inherited-lines">From the line group to a vacuum and a puncture theory</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2102.01693v2">arXiv:2102.01693v2</a> · <time datetime="2021-02-05">5 February 2021</time></p>
+<p>We determine the 1-form symmetry group for any 4d N = 2 class S theory constructed by compactifying a 6d N=(2,0) SCFT on a Riemann surface with arbitrary regular untwisted and twisted punctures. The 6d theory has a group of mutually non-local dimension-2 surface operators, modulo screening. Compactifying these surface operators leads to a group of mutually non-local line operators in 4d, modulo screening and flavor charges. Complete specification of a 4d theory arising from such a compactification requires a choice of a maximal subgroup of mutually local line operators, and the 1-form symmetry group of the chosen 4d theory is identified as the Pontryagin dual of this maximal subgroup. We also comment on how to generalize our results to compactifications involving irregular punctures. Finally, to complement the analysis from 6d, we derive the 1-form symmetry from a Type IIB realization of class S theories.</p>
+</section>
+<section aria-labelledby="global-forms">
+<h2 id="global-forms"><a href="#global-forms"><span class="num" aria-hidden="true">01</span>Which theories can one distinguish by their lines?</a></h2>
+<p>Consider two theories with gauge group \(SO(6)\) and only adjoint matter. In one of them the smallest magnetic line can be purely magnetic. In the other it carries electric charge as well. This distinction can change even the group structure of the one-form symmetry. The analysis of <a href="https://arxiv.org/abs/1305.0318">Aharony, Seiberg and Tachikawa</a> explains how such choices can leave all correlators of local operators on \(\mathbb R^4\) unchanged.</p>
+<p>In class S one can make these choices directly on the compactification surface. Start with a six-dimensional \((2,0)\) theory of ADE type. Write \(G\) for the corresponding simply connected group and \(D=\widehat{Z(G)}\) for the characters of its center. A surface operator carries a label in \(D\) after screening by dynamical strings. Wrapping one direction on a curve gives a line in four dimensions. For a closed untwisted surface the result, following <a href="https://arxiv.org/abs/1309.0697">Tachikawa’s six-dimensional construction</a>, is</p>
+<p>\[
+\begin{aligned}
+\mathcal L &amp;= H_1(C_g,D),\\
+\langle a\otimes\alpha,b\otimes\beta\rangle
+ &amp;= (a\cdot b)\langle\alpha,\beta\rangle_{6d}
+ \quad\bmod 1.
+\end{aligned}
+\]</p>
+<p>The signed intersection multiplies a symmetric pairing of surface charges. Exponentiating the result with \(2\pi i\) measures the ambiguity from mutual nonlocality. A polarization \(\Lambda\) is a maximal subgroup on which this ambiguity vanishes. It selects genuine line charges. Their characters form the one-form symmetry \(\mathcal O=\widehat\Lambda\). This choice concerns the line sector of the relative theory. Local and surface operators can require further choices.</p>
+<p>For \(A_3\) on a torus we have \(\mathcal L=\mathbb Z_4^2\) with pairing \((em'-me')/4\) in electric and magnetic coordinates. The two generators \((2,0)\) and \((0,2)\) pair to one, hence zero modulo one. They give a polarization \(\mathbb Z_2^2\). The single generator \((1,2)\) instead squares to \((2,0)\) in the fusion law and has order four. These are the two \(SO(6)\) choices in §3.1, with respective one-form symmetries \(\mathbb Z_2^2\) and \(\mathbb Z_4\).</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=3">§1, note 1, p. 3</a> · <a href="https://arxiv.org/pdf/2102.01693v2#page=7">§§2–3.1, table 2 and equations (3.1)–(3.10), pp. 7–10</a></p>
+</section>
+<section aria-labelledby="regular-insertions">
+<h2 id="regular-insertions"><a href="#regular-insertions"><span class="num" aria-hidden="true">02</span>Why can a regular puncture be invisible to the one-form symmetry?</a></h2>
+<p>Remove a small disk about each of four points on a sphere. The boundary circles now supply three independent homology classes. If we simply inserted the punctured sphere into the closed-surface formula, a surface charge could wind about each of three punctures independently. A weakly coupled description gives a quick way to test this prescription.</p>
+<p>Take the \(A_{n-1}\) compactification realizing \(\mathfrak{su}(n)\) gauge theory with \(2n\) fundamental hypermultiplets. A dynamical fundamental can screen the fundamental Wilson line. This operation can transfer flavor charge to its endpoint. Throughout the calculation we identify lines modulo both screening and flavor charges. With this convention every electric center charge is screened. A magnetic line must be local with the fundamental matter, so its magnetic center charge also vanishes. The relative line group is trivial.</p>
+<p>We propose the following local relation. A small loop about a typical regular puncture carrying any admissible label is zero in \(\mathcal L\). A regular puncture has at most a simple pole of the Hitchin field in the description of §4. For an untwisted puncture all labels are admissible. Two curves differing by passage through the puncture differ by precisely such a small loop. We may therefore fill the puncture in for this calculation.</p>
+<p>A check with surviving charges comes from a torus with \(k\) untwisted regular insertions giving a circular quiver with gauge group \(SU(n)^k\). A bifundamental between consecutive nodes is neutral under center phases \(z_i,z_{i+1}\) if \(z_i z_{i+1}^{-1}=1\). Going around the quiver leaves a single diagonal \(\mathbb Z_n\). This is the electric choice for the unpunctured torus, independently of the number of nodes. The punctures still affect the matter content and the flavor symmetries.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=19">§§4–4.1, figure 7 and equations (4.1)–(4.5), pp. 19–21</a></p>
+</section>
+<section aria-labelledby="twisted-handle">
+<h2 id="twisted-handle"><a href="#twisted-handle"><span class="num" aria-hidden="true">03</span>Why do invariants and coinvariants appear on different cycles?</a></h2>
+<p>Place an order-two outer-automorphism twist \(o\) along the \(B\)-cycle of a torus. Follow a label \(x\) on the transverse \(A\)-cycle. At the crossing it changes to \(ox\). For the wrapped surface to close we need \(ox=x\). A parallel copy of \(B\) encounters no such crossing. We can put any label on it, then slide the whole loop around the transverse direction. This operation returns the loop with transformed label \(ox\). We must identify the two representatives. Thus on this handle</p>
+<p>\[
+\mathcal L_{\mathrm{handle}}=
+\underbrace{\ker(1-o)}_{A}
+\oplus
+\underbrace{D/(1-o)D}_{B}.
+\]</p>
+<p>The distinction between a subgroup of invariants and a quotient of coinvariants matters even when both groups are cyclic of the same order. For \(A_{2n-1}\), \(n\geq2\), the charge group is \(\mathbb Z_{2n}\) and \(o\) acts by inversion. If \(f\) generates the group, the only nonzero invariant is \(nf\). The quotient kills every even multiple of \(f\). With one positive intersection, the inherited pairing is</p>
+<p>\[
+\langle nf,(2m+1)f\rangle
+ = \frac{n(2m+1)}{2n}=\frac12\quad\bmod 1.
+\]</p>
+<p>For \(A_3\) the invariant \(2f\) itself maps to zero in the quotient. Using it on both cycles would miss the phase \(-1\). The two genuine generators one might have expected from the two cycles cannot be chosen simultaneously.</p>
+<p>There is a gauge theory check on adding an untwisted regular puncture. In the frame with symmetric and antisymmetric tensor matter of \(\mathfrak{su}(2n)\), both matter representations screen \(2W\) in terms of the fundamental Wilson charge \(W\). A magnetic charge \(jH\) must satisfy \(2j/(2n)=0\bmod 1\). Precisely \(nH\) survives as the nonzero magnetic charge, reproducing the same pairing.</p>
+<p>Which of the two cycles corresponds to an electric generator depends on the reduction. For \(D_{n+1}\) the same order-two twist leaves the vector character \(v\) invariant and identifies the two spinor characters in the quotient. With a short transverse circle the polarization generated on \(A\) gives the simply connected \(Sp(n)\) theory. With a short parallel circle the same choice gives \(SO(2n+1)\) with vanishing discrete theta parameter. The symmetry that acts electrically in the first description acts magnetically in the second. The geometric pairing makes sense without either assignment.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=11">§3.2, figures 1–3 and equations (3.13)–(3.23), pp. 11–15</a> · <a href="https://arxiv.org/pdf/2102.01693v2#page=21">§4.1, equations (4.2)–(4.3), p. 21</a></p>
+</section>
+<section aria-labelledby="shrinking-torus">
+<h2 id="shrinking-torus"><a href="#shrinking-torus"><span class="num" aria-hidden="true">04</span>When can the four-dimensional limit produce extra lines?</a></h2>
+<p>Repeat the twisted torus calculation for \(A_{2n}\). Now multiplication by two is invertible on \(\mathbb Z_{2n+1}\). The kernel and cokernel both vanish. Nevertheless the four-dimensional theory has a nontrivial one-form symmetry in each of its three polarizations. The discrepancy can be traced to a particular particle.</p>
+<p>Take the circle transverse to the twist to have small radius \(R_6\). Reducing on this circle gives maximally supersymmetric five-dimensional Yang–Mills theory with algebra \(\mathfrak{sp}(n)\) and discrete theta angle \(\pi\), as in <a href="https://arxiv.org/abs/1110.0531">Tachikawa’s analysis of twisted circle reduction</a>. At this value of the theta angle the instanton particle transforms in the fundamental representation. It screens the electric generator and obstructs the corresponding mutually nonlocal magnetic defect. Further reduction on a circle of finite radius \(R_5\) is consistent with the vanishing inherited group.</p>
+<p>To isolate the four-dimensional theory we instead send both radii to zero. In the normalization of §3.2,</p>
+<p>\[
+g_{4d}^2=R_6/R_5\ \text{fixed},\qquad
+m_{\mathrm{inst}}\sim R_6^{-1}\ \longrightarrow\ \infty.
+\]</p>
+<p>The instanton disappears from the finite-energy spectrum. The fundamental Wilson line is unscreened and the magnetic line becomes available. The resulting \(\mathcal N=4\) theory has relative charges \(\mathbb Z_2^2\). Each order-two subgroup gives a polarization, with emergent one-form symmetry \(\mathbb Z_2\).</p>
+<p>Two twists play different roles here. The outer automorphism acts on surface charges. The topological twist used to preserve supersymmetry on a curved surface couples rotations to R-symmetry. When the latter is nontrivial we expect protection of the BPS screening data under changes of area. The flat torus requires no such twist. The example pinpoints what one must check before extrapolating the inherited calculation to zero area.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=15">§3.2, equation (3.24) and the zero-area limit, pp. 15–16</a></p>
+</section>
+<section aria-labelledby="twist-networks">
+<h2 id="twist-networks"><a href="#twist-networks"><span class="num" aria-hidden="true">05</span>How can regular punctures contribute through a network of twists?</a></h2>
+<p>A loop about one end of an open twist line crosses the twist once. Only invariant labels close. The small-loop relation then allows passage through that puncture for precisely those labels. A loop enclosing both ends can carry more charges. This is the local origin of the <a href="../../research/class-s/index.html#transport">dependence on the transport of surface charges</a>.</p>
+<p>For \(2k\) typical regular punctures paired by \(k\) open lines of the same order-two type \(o\), collect the twists in a disk as in figure 10. A loop enclosing one pair carries \(D/D^o\), since an invariant label slides off both ends. The sum of the loops around all pairs can unwind on the other side of the surface. There are \(k-1\) independent loops. Curves crossing neighboring cuts supply their partners, with the label changed between the two crossings. For \(k\geq1\) the result is</p>
+<p>\[
+\mathcal L\simeq D^{2g}\oplus (D/D^o)^{2(k-1)} .
+\]</p>
+<p>On a sphere with four such punctures in \(A_{2n-1}\) this gives \(\mathbb Z_n^2\), with pairing \(1/n\) in the orientation of (4.10). The two crossings contribute with opposite intersection signs and opposite charge labels. Their contributions add.</p>
+<p>In type \(D_4\) the three nonzero characters \(s,c,v=s+c\) are permuted by triality. An order-three twist \(a\) cycles them and an involution \(b\) exchanges \(s,c\). Since \(bab=a^2\), moving cuts through one another can change their labels. In figure 33 a closed \(a\) cut conjugates one of two open \(b\) cuts to a different involution. This sphere has trivial \(\mathcal L\), whereas two identical open cuts alone give \(\mathbb Z_2^2\). For atypical regular punctures one must first resolve the insertion into typical ones. Figure 36 illustrates how this changes the network used in the calculation.</p>
+<p>Noncommuting transport can even tie together two handles on a closed surface. Take the configuration of figure 6 with \(b\) on \(B_1\) and \(a\) on \(B_2\). The first transverse cycle admits \(v\), while the second admits no nonzero label by itself. A curve in the homology class \(A_1+A_2\) can nevertheless close. Assign \(s\) to one segment and \(c\) to the other. The exchange by \(b\) and the transformation \(a(c)=s\) complete the circuit. This supplies a second independent order-two charge. The argument illustrates why separate counts of labels fixed on each handle can underestimate the line group. One has to allow curves that sample both twists before closing.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=18">§3.3, figure 6 and equations (3.26)–(3.28), p. 18</a> · <a href="https://arxiv.org/pdf/2102.01693v2#page=23">§4.2, figures 8–10 and equations (4.8)–(4.21), pp. 23–26</a> · <a href="https://arxiv.org/pdf/2102.01693v2#page=45">§§4.3–4.4, figures 32–37, pp. 45–48</a></p>
+</section>
+<section aria-labelledby="boundary-cycles">
+<h2 id="boundary-cycles"><a href="#boundary-cycles"><span class="num" aria-hidden="true">06</span>Which boundary cycles represent line charges in type IIB?</a></h2>
+<p>In the type IIB realization the compactification surface is the base of a noncompact Calabi–Yau threefold \(X\) with asymptotically locally Euclidean fibers. A D3-brane extending along a spacetime line wraps an internal three-chain ending at infinity. A D3-brane on a compact three-cycle gives a particle that can screen the line. Writing \(q\) for the map from ordinary to relative homology, we obtain with integer coefficients</p>
+<p>\[
+\begin{aligned}
+\mathcal L &amp;= H_3(X,\partial X)/\operatorname{im} q\\
+ &amp;\simeq \ker\big[H_2(\partial X)\longrightarrow H_2(X)\big].
+\end{aligned}
+\]</p>
+<p>Exactness gives both directions of this identification. The boundary of every relative chain becomes trivial in the interior. Conversely every boundary class that dies in \(X\) admits a filling there. Different fillings differ by a compact class. The linking pairing of the boundary cycles supplies the mutual locality test. For a torsion two-cycle one can see the fractional value directly. Bound a multiple of that cycle by a three-chain in the five-dimensional boundary, intersect the chain with a second torsion two-cycle and divide the signed count by the multiple used. A change of representative leaves the answer modulo one unchanged.</p>
+<p>Over the smooth part of the curve the fiber at infinity is \(S^3/\Gamma_{\mathrm{ADE}}\). Its first homology is \(D\). Fibering a one-cycle of this space over a path on the base recovers the surface label and its transport. Near a regular puncture the boundary has a further piece with the resolved surface fiber over a circle. The exceptional two-spheres considered there survive in \(X\), so they fail the kernel test.</p>
+<p>Now approach the puncture with a labeled curve from two sides. In the untwisted case the embeddings of its fiber cycle at the two points of the circle are homotopic. With a twist this comparison requires equality of the original and transported labels. Figures 42 and 43 give a geometric justification of the small-loop rule in these models. Extending the argument to more general degenerations requires the boundary geometry at the insertion.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=54">§6.2, equations (6.5)–(6.16) and figures 42–43, pp. 54–57</a></p>
+</section>
+<section aria-labelledby="irregular-endpoints">
+<h2 id="irregular-endpoints"><a href="#irregular-endpoints"><span class="num" aria-hidden="true">07</span>How can an open path supply a magnetic charge?</a></h2>
+<p>Place two identical irregular punctures \(P_k\) on a sphere in type \(A_{n-1}\). The singular boundary conditions studied by <a href="https://arxiv.org/abs/1005.1350">Nanopoulos and Xie</a> give asymptotically free \(\mathfrak{su}(n)\) gauge theory with \(2k\) fundamentals for \(0\leq k\leq n-1\). The topology of the complement is the same cylinder throughout. The behavior of a surface defect at either end changes with \(k\).</p>
+<p>For \(k&gt;0\) the fundamental matter screens the Wilson generator. Matching to the gauge theory suggests that a loop carrying any center character can contract across \(P_k\). For \(k=0\) the gauge theory is pure. Reduce first on the small circumference of the cylinder. A six-dimensional surface wrapped around it gives a five-dimensional Wilson line and ultimately a four-dimensional Wilson line. Its nonzero center charge persists, so this loop cannot slide off the end.</p>
+<p>The circumference accounts for just one copy of \(\mathbb Z_n\). We propose that a surface can also run along an oriented interval joining the two \(P_0\) punctures, ending on their codimension-two defects. Denote the resulting line by \(H\) and the circular one by \(W\), both with label \(f\). They intersect once, giving</p>
+<p>\[
+\mathcal L=\mathbb Z_n W\oplus\mathbb Z_n H,\qquad
+\langle W,H\rangle=1/n .
+\]</p>
+<p>This identifies the missing magnetic generator through its Dirac pairing. For \(A_1\) one can vary the number of \(P_0\) insertions. With \(r\geq1\) such punctures, equation (5.5) gives \(r-1\) additional pairs besides the handle charges. One may join each of the other punctures to a reference puncture and wind about each of them independently. A degeneration to a quiver gives a check of this count.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=48">§5, equations (5.1)–(5.6) and figures 38–40, pp. 48–51</a></p>
+</section>
+<section aria-labelledby="beyond-inherited-lines">
+<h2 id="beyond-inherited-lines"><a href="#beyond-inherited-lines"><span class="num" aria-hidden="true">08</span>From the line group to a vacuum and a puncture theory</a></h2>
+<p>Even in pure gauge theory the paired group leaves a dynamical question open. Which of its lines have area law in a specified vacuum? In <a href="../2106.10265/index.html">Liberating Confinement from Lagrangians</a> we used the same circle and interval after a deformation to four supercharges. Cycles on a second curve, specific to the vacuum, project onto combinations of \(W\) and \(H\). Intersecting the resulting perimeter subgroup with a polarization lets one compare different global forms in the same vacuum.</p>
+<p>There is also a local question even before the deformation. If a surface can terminate at a puncture, what line does it leave on the puncture? In <a href="../2201.00018/index.html">Relative Defects in Relative Theories</a> we distinguish the bulk charge that ends from the possibly different choices of a line realizing its endpoint. Shrinking a small loop can itself produce a puncture line. Quotienting unattached lines by those obtained through this operation isolates charges trapped at the puncture. This explains how an irregular insertion can supply lines even on a once-punctured sphere.</p>
+<p>A complementary question is how much information can be kept before choosing genuine operators. The later <a href="../2505.23887/index.html">work on Wigner functions of symmetry theories</a> studies a doubled partition vector for a relative theory, including the six-dimensional parent. The <a href="../../research/holography/index.html#polarization">choice of polarization in that description</a> concerns how to extract absolute observables. The twisted torus exposes a separate issue. Even a complete account of the inherited pairings leaves the mass dependence of the screening spectrum to be determined.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2102.01693v2#page=16">§3.2, screening in the shrinking limit, p. 16</a> · <a href="https://arxiv.org/pdf/2102.01693v2#page=50">§5, surface endpoints, pp. 50–51</a> · <a href="https://arxiv.org/pdf/2102.01693v2#page=57">§6.2, irregular extensions, p. 57</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2102.01693v2">arXiv:2102.01693v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/1305.0318">Reading between the lines of four-dimensional gauge theories</a><br>Ofer Aharony, Nathan Seiberg, Yuji Tachikawa · <a href="https://arxiv.org/abs/1305.0318">arXiv:1305.0318</a></li>
+<li><a href="https://arxiv.org/abs/1309.0697">On the 6d origin of discrete additional data of 4d gauge theories</a><br>Yuji Tachikawa · <a href="https://arxiv.org/abs/1309.0697">arXiv:1309.0697</a></li>
+<li><a href="https://arxiv.org/abs/1110.0531">On S-duality of 5d super Yang-Mills on \(S^1\)</a><br>Yuji Tachikawa · <a href="https://arxiv.org/abs/1110.0531">arXiv:1110.0531</a></li>
+<li><a href="https://arxiv.org/abs/1005.1350">Hitchin Equation, Irregular Singularity, and $N=2$ Asymptotical Free Theories</a><br>Dimitri Nanopoulos, Dan Xie · <a href="https://arxiv.org/abs/1005.1350">arXiv:1005.1350</a></li>
+<li><a href="../2106.10265/index.html">Liberating Confinement from Lagrangians: 1-form Symmetries and Lines in 4d N=1 from 6d N=(2,0)</a><br>Lakshya Bhardwaj, Max Hübner, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2106.10265">arXiv:2106.10265</a></li>
+<li><a href="../2201.00018/index.html">Relative Defects in Relative Theories: Trapped Higher-Form Symmetries and Irregular Punctures in Class S</a><br>Lakshya Bhardwaj, Simone Giacomelli, Max Hübner, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2201.00018">arXiv:2201.00018</a></li>
+<li><a href="../2505.23887/index.html">Symmetry Theories, Wigner&#39;s Function, Compactification, and Holography</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2505.23887">arXiv:2505.23887</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Lakshya Bhardwaj, Max Hübner, Sakura Schäfer-Nameki. <cite>1-form Symmetries of 4d N=2 Class S Theories</cite>. SciPost Physics <strong>11</strong> (5), 096 (2021). <a href="https://doi.org/10.21468/SciPostPhys.11.5.096">10.21468/SciPostPhys.11.5.096</a></p>
+<div class="citebar"><a href="2102.01693.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Bhardwaj:2021pfz,
+    author = &#34;Bhardwaj, Lakshya and Hubner, Max and Schafer-Nameki, Sakura&#34;,
+    title = &#34;{1-form Symmetries of 4d N=2 Class S Theories}&#34;,
+    eprint = &#34;2102.01693&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.21468/SciPostPhys.11.5.096&#34;,
+    journal = &#34;SciPost Phys.&#34;,
+    volume = &#34;11&#34;,
+    pages = &#34;096&#34;,
+    year = &#34;2021&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/1844570">INSPIRE</a> · First submitted <time datetime="2021-02-02">2 February 2021</time> · Published online <time datetime="2021-11-24">24 November 2021</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

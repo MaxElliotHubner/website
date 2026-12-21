@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations | Max Hübner</title>
+<meta name="description" content="How Lefschetz thimbles describe Wilson lines in elliptic fibrations, how matter screens their charges, and how center divisors detect mixed anomalies.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2203.10022/">
+<meta name="citation_title" content="Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="David R. Morrison">
+<meta name="citation_author" content="Sakura Schäfer-Nameki">
+<meta name="citation_author" content="Yi-Nan Wang">
+<meta name="citation_publication_date" content="2022/08/19">
+<meta name="citation_arxiv_id" content="2203.10022">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2203.10022">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.21468/SciPostPhys.13.2.030">
+<meta name="citation_journal_title" content="SciPost Physics">
+<meta name="citation_volume" content="13">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="030">
+<meta name="citation_online_date" content="2022/08/19">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2203.10022/#article", "@type": "ScholarlyArticle", "abstract": "We realize higher-form symmetries in F-theory compactifications on non-compact elliptically fibered Calabi-Yau manifolds. Central to this endeavour is the topology of the boundary of the non-compact elliptic fibration, as well as the explicit construction of relative 2-cycles in terms of Lefschetz thimbles. We apply the analysis to a variety of elliptic fibrations, including geometries where the discriminant of the elliptic fibration intersects the boundary. We provide a concrete realization of the 1-form symmetry group by constructing the associated charged line operator from the elliptic fibration. As an application we compute the symmetry topological field theories in the case of elliptic three-folds, which correspond to mixed anomalies in 5d and 6d theories.", "author": [{"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "David R. Morrison"}, {"@type": "Person", "name": "Sakura Schäfer-Nameki"}, {"@type": "Person", "name": "Yi-Nan Wang"}], "datePublished": "2022-08-19", "description": "How Lefschetz thimbles describe Wilson lines in elliptic fibrations, how matter screens their charges, and how center divisors detect mixed anomalies.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2203.10022v3", "encodingFormat": "application/pdf"}, "headline": "Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2203.10022"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.21468/SciPostPhys.13.2.030"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2022", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "SciPost Physics"}, "volumeNumber": "13"}, "issueNumber": "2"}, "name": "Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations", "pagination": "030", "sameAs": ["https://arxiv.org/abs/2203.10022", "https://inspirehep.net/literature/2054744", "https://doi.org/10.21468/SciPostPhys.13.2.030"], "url": "https://www.max-hubner.com/papers/2203.10022/", "version": "arXiv:2203.10022v3"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#line-from-a-circle"><span aria-hidden="true">01</span>A line from a circle</a>
+<a href="#compact-representative"><span aria-hidden="true">02</span>Compact representatives</a>
+<a href="#disconnected-fibers"><span aria-hidden="true">03</span>Disconnected fibers</a>
+<a href="#bifundamental-screening"><span aria-hidden="true">04</span>Bifundamental matter</a>
+<a href="#box-graphs"><span aria-hidden="true">05</span>Box graphs</a>
+<a href="#torsional-sections"><span aria-hidden="true">06</span>Torsional sections</a>
+<a href="#mixed-couplings"><span aria-hidden="true">07</span>Mixed couplings</a>
+<a href="#hopf-link"><span aria-hidden="true">08</span>The Hopf link</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/geometry/index.html#group-2203.10022">Geometric engineering and anomalies</a></nav>
+<article>
+<header>
+<h1>Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</h1>
+<p class="authors">Max Hübner, David R. Morrison, Sakura Schäfer-Nameki, Yi-Nan Wang</p>
+<p class="journal"><cite>SciPost Physics</cite> <strong>13</strong> (2), 030 (2022)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2203.10022">arXiv:2203.10022</a>
+<a href="https://arxiv.org/pdf/2203.10022v3">PDF · v3</a>
+<a href="https://inspirehep.net/literature/2054744">INSPIRE</a>
+<a href="https://doi.org/10.21468/SciPostPhys.13.2.030">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A Wilson line that carries a center charge in a generic elliptic fiber can be screened by matter at a collision of fibers. Max Hübner, David R. Morrison, Sakura Schäfer-Nameki and Yi-Nan Wang give a geometric test for this screening in local M-theory and F-theory models. They represent charged lines by Lefschetz thimbles and test the corresponding symmetry generators by intersecting rational divisors with compact curves. For two compact gauge components of types Iₘ and Iₙ with bifundamental matter, the surviving fibral charge group has order gcd(m,n). When both components extend to infinity, the same integer can instead measure torsion in degree two on the boundary. Triple intersections of the divisors also detect mixed anomalies in five-dimensional circle reductions.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#line-from-a-circle">How does a collapsing circle give a charged line operator?</a></li><li><a href="#compact-representative">Why can a noncompact thimble be represented by compact curves?</a></li><li><a href="#disconnected-fibers">What changes when the discriminant has disconnected components?</a></li><li><a href="#bifundamental-screening">Which center charges survive bifundamental matter?</a></li><li><a href="#box-graphs">Can one test screening without resolving every Coulomb branch phase?</a></li><li><a href="#torsional-sections">Does Mordell–Weil torsion determine the global gauge group of a local model?</a></li><li><a href="#mixed-couplings">How can a mixed anomaly survive when both cubic self-couplings vanish?</a></li><li><a href="#hopf-link">Why does the same greatest common divisor occur for two flavor components?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2203.10022v3">arXiv:2203.10022v3</a> · <time datetime="2022-07-18">18 July 2022</time></p>
+<p>We realize higher-form symmetries in F-theory compactifications on non-compact elliptically fibered Calabi-Yau manifolds. Central to this endeavour is the topology of the boundary of the non-compact elliptic fibration, as well as the explicit construction of relative 2-cycles in terms of Lefschetz thimbles. We apply the analysis to a variety of elliptic fibrations, including geometries where the discriminant of the elliptic fibration intersects the boundary. We provide a concrete realization of the 1-form symmetry group by constructing the associated charged line operator from the elliptic fibration. As an application we compute the symmetry topological field theories in the case of elliptic three-folds, which correspond to mixed anomalies in 5d and 6d theories.</p>
+</section>
+<section aria-labelledby="line-from-a-circle">
+<h2 id="line-from-a-circle"><a href="#line-from-a-circle"><span class="num" aria-hidden="true">01</span>How does a collapsing circle give a charged line operator?</a></h2>
+<p>Choose a smooth elliptic fiber near infinity and a circle in it which shrinks over the discriminant. Transport the circle along a path towards that degeneration. At one end the circle closes off. At the other it remains a one-cycle on the boundary of the total space. The surface it sweeps out is a Lefschetz thimble. An M2-brane wrapping this surface has one direction left in spacetime, giving a line defect. In the F-theory description a circle of class \((p,q)\) gives a \((p,q)\)-string ending on a seven-brane.</p>
+
+<p>We work with a resolved elliptic Calabi–Yau space \(X\) with section over a noncompact base \(B\). A particle from an M2-brane on a compact curve can form a junction between two probe lines. Following <a href="https://arxiv.org/abs/2005.12296">Morrison, Schäfer-Nameki and Willett</a> and <a href="https://arxiv.org/abs/2005.12831">Albertini, Del Zotto, García Etxebarria and Hosseini</a>, we take the finite line charges to be</p>
+
+<p>\[
+\mathfrak h_{(2)}=\operatorname{Tor}
+\frac{H_2(X,\partial X)}{\operatorname{im} H_2(X)} .
+\]</p>
+
+<p>By exactness these are precisely the torsion classes in \(H_1(\partial X)\) which become trivial in \(X\). An electric polarization selects the corresponding mutually local lines. The one-form symmetry acts on them through characters of their charge group.</p>
+
+<p>This description allows a probe to have several prongs. Project the surface to a graph in the base and label each edge by the circle transported over it. At a junction the incoming classes in \(H_1(E)\) sum to the outgoing classes, where \(E\) denotes the smooth fiber. When a combination of asymptotic charges cancels, the corresponding paths can join to form a compact cycle. Such a junction explains geometrically why the list of thimbles can be redundant.</p>
+
+<p>The section lifts relative cycles from the base. This separates base charges from the fibral charges generated by transporting circles. A Kodaira thimble can end at a generic point of a discriminant component. The construction also allows for Tate thimbles confined to higher codimension. In the codimension-two examples we analyze, the extra curves impose relations among Kodaira thimbles and no independent Tate generator is needed.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=7">§§2.1–2.2, eqs. (2.1)–(2.13), pp. 7–13</a> · <a href="https://arxiv.org/pdf/2203.10022v3#page=27">§4.2, eq. (4.7), p. 27</a></p>
+</section>
+<section aria-labelledby="compact-representative">
+<h2 id="compact-representative"><a href="#compact-representative"><span class="num" aria-hidden="true">02</span>Why can a noncompact thimble be represented by compact curves?</a></h2>
+<p>The equivalence concerns intersection numbers. Near a single singular fiber of a local elliptic K3 surface, consider the compact curves \(C_{\alpha_i}\) associated with simple roots. Their intersection matrix is the negative Cartan matrix. A relative cycle pairs integrally with these curves, giving a vector of weights. Inverting the intersection matrix over the rationals produces a combination of compact curves with exactly the same pairings. Adding an integral compact curve changes the representative by a screened charge.</p>
+
+<p>For a fiber of type \(I_n\), write \(C_i=C_{\alpha_i}\) in order along the \(A_{n-1}\) chain. The following representative gives a generator,</p>
+
+<p>\[
+T_{\mathfrak{su}(n)}=\frac1n\sum_{i=1}^{n-1} i C_i .
+\]</p>
+
+<p>Indeed, an interior curve \(C_j\) pairs with this expression as \(((j-1)-2j+(j+1))/n=0\). At the final curve the missing neighbor leaves \(-1\). Consequently \(T^2=-(n-1)/n=1/n\bmod 1\). The coefficient of \(C_1\) also shows that it takes exactly \(n\) copies to obtain an integral combination. The pairing and the order are both visible in one representative.</p>
+
+<p>For other Kodaira types a Smith normal form calculation keeps track of the integral lattice while diagonalizing the Cartan pairing. Type \(D_{2k}\) has two independent order-two generators associated with the two spinor representations. Type \(D_{2k+1}\) has one order-four generator. For \(E_6,E_7,E_8\) the respective orders of the centers are three, two and one. The last case supplies no nontrivial Kodaira thimble. These results concern a single fiber before additional screening relations.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=14">§§3.1–3.1.2, eqs. (3.1)–(3.16) and Fig. 6, pp. 14–18</a></p>
+</section>
+<section aria-labelledby="disconnected-fibers">
+<h2 id="disconnected-fibers"><a href="#disconnected-fibers"><span class="num" aria-hidden="true">03</span>What changes when the discriminant has disconnected components?</a></h2>
+<p>Take a local elliptic K3 with two distinct degeneration points of types \(I_{N_1}\) and \(I_{N_2}\). Suppose the same circle collapses at both. Transporting it along a finite interval between the points gives a compact two-sphere \(\Sigma\). This sphere meets curves in both resolved fibers, so it must enter the intersection problem for a thimble attached to either one. Two separate calculations in the individual root lattices would miss it.</p>
+
+<p>The enlarged matrix has the two negative Cartan blocks, a row and column for \(\Sigma\), and \(\Sigma^2=-2\). The off-diagonal entries joining the blocks to this last column are weights at the two endpoints. Its Smith form gives a single cyclic charge group of order \(N_1+N_2\). For example, two separated \(I_2\) fibers give \(\mathbb Z_4\). No element of \(\mathbb Z_2\oplus\mathbb Z_2\) could generate this group.</p>
+
+<p>There is a field theory interpretation of the extra sphere. Separating the two stacks breaks the gauge algebra \(\mathfrak{su}(N_1+N_2)\) to the two smaller special unitary algebras and an Abelian factor. A membrane on \(\Sigma\) supplies massive bifundamental matter carrying charge under this Abelian factor. Dropping that particle when counting exact line charges would change the screening problem, even though its mass grows with the separation.</p>
+
+<p>One can check the answer entirely at infinity. The boundary is a torus bundle over a circle with monodromy \(T\). The finite group comes from</p>
+
+<p>\[
+\operatorname{Tor}\operatorname{coker}
+\big(T-1:H_1(E)\longrightarrow H_1(E)\big),
+\]</p>
+
+<p>where \(E\) is the smooth elliptic fiber. Each of the two monodromies fixes \(A\) and sends \(B\) to \(B+N_iA\). Their product identifies \((N_1+N_2)A\) with zero. For mutually nonlocal degenerations the order in which the branch cuts are crossed matters. Changing the starting point conjugates the product, leaving the cokernel unchanged.</p>
+
+<p>A useful comparison is the <a href="../../research/class-s/index.html#monodromy">monodromy calculation for irregular punctures</a> in <a href="../2201.00018/index.html">Relative Defects in Relative Theories</a>, §5.3. There the transported classes are two-cycles of an ALE space. The same homology sequence applies in a different degree.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=18">§3.1.3, eqs. (3.17)–(3.27), pp. 18–21</a> · <a href="https://arxiv.org/pdf/2203.10022v3#page=47">§6.1, Table 1 and eqs. (6.1)–(6.3), p. 47</a></p>
+</section>
+<section aria-labelledby="bifundamental-screening">
+<h2 id="bifundamental-screening"><a href="#bifundamental-screening"><span class="num" aria-hidden="true">04</span>Which center charges survive bifundamental matter?</a></h2>
+<p>Now let two compact discriminant components meet transversely in the base of an elliptic threefold. Away from the intersection their split \(I_m,I_n\) fibers give trial center transformations of \(SU(m)\) and \(SU(n)\). Over the intersection a generic fiber curve can split. A membrane on one of the new compact curves gives a particle carrying charge under both centers.</p>
+
+<p>To decide which transformations survive, replace each root curve in the rational expression for a thimble by the Cartan divisor it sweeps out. This gives a trial divisor \(\widehat T\). Its intersection with a line representative, taken modulo one, gives the phase in units of \(2\pi\). For the phase to be independent of screening, \(\widehat T\) must intersect <em>every</em> compact curve integrally. The generic root curves already pass this test. The additional matter curves are decisive.</p>
+
+<p>For the \(I_4,I_2\) collision, the curve \(F_2\) in the first fiber splits as \(C^+_{2,2}+f_1+C^-_{1,3}\), where \(f_1\) is the simple root curve of the second fiber. Equations (4.16)–(4.17) give the following charges.</p>
+
+<table>
+<caption>Intersections of the two matter curves with the trial divisors and the surviving combination.</caption>
+<thead><tr><th scope="col">Curve</th><th scope="col">\(\widehat T_4\)</th><th scope="col">\(\widehat T_2\)</th><th scope="col">\(2\widehat T_4+\widehat T_2\)</th></tr></thead>
+<tbody>
+<tr><th scope="row">\(C^+_{2,2}\)</th><td>\(-1/4\)</td><td>\(1/2\)</td><td>0</td></tr>
+<tr><th scope="row">\(C^-_{1,3}\)</th><td>\(1/4\)</td><td>\(1/2\)</td><td>1</td></tr>
+</tbody>
+</table>
+
+<p>Twice the surviving combination is integral, so the residual symmetry has order two. In general a common phase acting trivially on the bifundamental must be both an \(m\)-th and an \(n\)-th root of unity. With \(d=\gcd(m,n)\) and the conventions of §4.2.1 the generator is</p>
+
+<p>\[
+\widehat T=\frac{m}{d}\widehat T_m+\frac{n}{d}\widehat T_n .
+\]</p>
+
+<p>In the absence of further charged matter this gives \(\mathfrak h_{f,(2)}=\mathbb Z_d\). For coprime \(m,n\) the fibral group is trivial. The calculation leaves the separate contribution from the base unspecified.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=22">§3.3, eqs. (3.30)–(3.33), pp. 22–23</a> · <a href="https://arxiv.org/pdf/2203.10022v3#page=25">§§4.1–4.2.1, Fig. 8 and eqs. (4.1)–(4.22), pp. 25–30</a></p>
+</section>
+<section aria-labelledby="box-graphs">
+<h2 id="box-graphs"><a href="#box-graphs"><span class="num" aria-hidden="true">05</span>Can one test screening without resolving every Coulomb branch phase?</a></h2>
+<p>For the matter representations treated here, a box graph supplies the relevant part of the resolution. The method of <a href="https://arxiv.org/abs/1402.2653">Hayashi, Lawrie, Morrison and Schäfer-Nameki</a> assigns signs to weights in a representation. Geometrically, a sign specifies which orientation gives an effective curve in the chosen phase. The signs must be compatible with the simple roots. Reading the splittings from the graph gives generators of the relative Mori cone, the cone of effective curve classes contracted by the resolution.</p>
+
+<p>In the \(I_4,I_2\) example the graph gives the two matter curves of the table together with \(f_1,F_1,F_3\). Testing these five generators suffices. Under a flop the effective weight can change. Weights of a given irreducible representation differ by roots, and the trial divisor has integral intersection with every root curve. Thus the fractional charge which detects screening is independent of the chosen phase. Reversing the orientation can change the sign of a charge but preserves the integrality test.</p>
+
+<p>For \(SU(6)\) with matter in the third exterior power of the fundamental, a central phase \(z\) acts by \(z^3\). The box graph in (4.44) realizes this constraint through a splitting of \(F_5\), leaving an order-three subgroup. A separate resolution for \(\mathrm{Spin}(10)\) with vector matter yields charge \(-1/2\) under an order-four generator and leaves its order-two subgroup.</p>
+
+<p>The earlier <a href="../2006.01694/index.html">analysis of unequal exceptional conformal matter</a> also uses fiber splittings and box graphs. There the question is which matter can be decoupled along a mass flow. Here a curve matters whenever it changes the equivalence relation on probe lines.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=27">§4.2, flop invariance, p. 27</a> · <a href="https://arxiv.org/pdf/2203.10022v3#page=30">§§4.2.2–4.3.2, eqs. (4.23)–(4.46), pp. 30–35</a></p>
+</section>
+<section aria-labelledby="torsional-sections">
+<h2 id="torsional-sections"><a href="#torsional-sections"><span class="num" aria-hidden="true">06</span>Does Mordell–Weil torsion determine the global gauge group of a local model?</a></h2>
+<p>A finite-order section can identify a center element acting trivially on local matter. In a noncompact geometry there remains a choice of which line defects are genuine. The difference is visible in two tuned examples where the fiber enhances over the intersection of discriminant components without acquiring another compact rational curve.</p>
+
+<p>In the first example an \(I_2\) component meets an \(I_1\) component nontransversely. The fiber becomes type III. Its two rational components now meet at a point with intersection multiplicity two. There is no additional curve carrying a fundamental weight of \(\mathfrak{su}(2)\). The two degenerations have different vanishing cycles, so the thimble of the compact \(I_2\) locus cannot simply slide onto the \(I_1\) component and escape to infinity. The order-two line charge survives.</p>
+
+<p>The order-three model has an \(I_3\) fiber enhancing to type IV at its intersection with \(I_1\). Again there is no new curve supplying fundamental matter. In terms of the exceptional divisors of the respective resolutions, the center divisors are \(S/2\) and \((S+2P)/3\). They agree with the fractional divisors obtained from the torsional sections.</p>
+
+<p>For \(N=2,3\) the local defect data allow \(SU(N)\) and \(SU(N)/\mathbb Z_N\) for different polarizations. A compact completion adds further constraints. In the <a href="../../research/branes/index.html#compact-gluing">compact K3 examples</a> of <a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a>, one asks which rational combinations of exceptional curves are integral in the full K3 lattice. That extra integrality condition uses cycles outside the local patch.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=35">§§4.4.1–4.4.2, eqs. (4.47)–(4.65), pp. 35–38</a></p>
+</section>
+<section aria-labelledby="mixed-couplings">
+<h2 id="mixed-couplings"><a href="#mixed-couplings"><span class="num" aria-hidden="true">07</span>How can a mixed anomaly survive when both cubic self-couplings vanish?</a></h2>
+<p>The two line charges present after circle reduction can have different six-dimensional origins. A fibral thimble probes a one-form symmetry. A base thimble can descend from a six-dimensional surface defect wrapped around the circle. Its five-dimensional two-form background then comes from a three-form background in six dimensions. The distinction survives in the couplings of the symmetry topological field theory.</p>
+
+<p>Consider the non-Higgsable cluster with algebra \(\mathfrak{su}(3)\) on a curve of self-intersection \(-3\). The base boundary is \(S^3/\mathbb Z_3\). Its torsion one-cycle contributes one order-three charge, and the center of the simply connected gauge group contributes another. In the resolution three Hirzebruch surfaces \(D_i\simeq\mathbb F_1\) meet along a common rational curve. The divisor-curve intersection matrix has Smith factors \(1,3,3\). Equation (5.6) chooses</p>
+
+<p>\[
+\widehat T_1=\frac{D_3-D_1}{3},\qquad
+\widehat T_2=\frac{D_3-D_2}{3}.
+\]</p>
+
+<p>Subtracting the corresponding rows of (5.4) gives multiples of three on all four compact curves. Both divisors therefore pass the integrality test. To determine the anomaly data we next need the triple products. In the conventions of (5.7) the paper reports</p>
+
+<p>\[
+\begin{aligned}
+\widehat T_1^3=\widehat T_2^3&amp;=0,\\
+\widehat T_1^2\widehat T_2=\widehat T_1\widehat T_2^2
+&amp;=\frac23\pmod 1 .
+\end{aligned}
+\]</p>
+
+<p>Setting either background to zero discards both fractional products. The \(-4\) cluster provides an even sharper example. Its nonzero mixed product involves three distinct generators, two of order two and one of order four. A six-dimensional anomaly interpretation requires a choice of absolute theory.</p>
+
+<p>The other single-node calculations distinguish two reasons a fibral factor can be absent. On the \(-5\) curve the simply connected group \(F_4\) already has trivial center. On the \(-7\) curve the half-hypermultiplet in the \(\mathbf{56}\) screens the center of \(E_7\). The base contributions of orders five and seven remain. On the \(-8\) curve the same algebra \(\mathfrak e_7\) occurs without this screening and an order-two fibral factor survives alongside the order-eight base factor. In the \(\mathrm{Spin}(10)\) example of §5.2 there are two factors but all the cubic products tested are integral.</p>
+
+<p>In subsequent work on <a href="../2512.17906/index.html">η-invariants and anomalies</a> the A-type representative of (3.7) also enters a seven-dimensional calculation, where a quadratic refinement fixes the phase associated with an individual charge.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=23">§3.4, eqs. (3.34)–(3.38), pp. 23–24</a> · <a href="https://arxiv.org/pdf/2203.10022v3#page=38">§§5–5.1.2, eqs. (5.1)–(5.12), pp. 38–40</a> · <a href="https://arxiv.org/pdf/2203.10022v3#page=41">§§5.1.3–5.2, eqs. (5.13)–(5.45), pp. 41–46</a></p>
+</section>
+<section aria-labelledby="hopf-link">
+<h2 id="hopf-link"><a href="#hopf-link"><span class="num" aria-hidden="true">08</span>Why does the same greatest common divisor occur for two flavor components?</a></h2>
+<p>Put mutually local fibers of types \(I_m\) and \(I_n\) over the two coordinate axes of \(\mathbb C^2\). Both discriminant components now reach the boundary of the base. On the boundary three-sphere their intersections form a Hopf link. The common vanishing circle \(A\) can collapse on either link component. A thimble attached to a noncompact component can be moved to infinity. There is no surviving electric center charge of the kind found for the compact gauge pair.</p>
+
+<p>Instead, choose an interval in the three-sphere joining the two link components. Fibering \(A\) over it gives a closed two-cycle \(\sigma\) in the boundary of the resolved elliptic threefold. Transport the complementary cycle \(B\) around loops linking the first component, one loop for each point of the interval. The shift \(B\mapsto B+mA\) gives a three-chain with boundary \(m\sigma\). Repeating the construction around the second component gives a chain bounding \(n\sigma\).</p>
+
+<p>Bézout’s identity now shows that \(\gcd(m,n)\) copies bound. The Mayer–Vietoris computation in §6.2 fixes the exact order, giving</p>
+
+<p>\[
+\operatorname{Tor}H_2(\partial X_3)=\mathbb Z_{\gcd(m,n)} .
+\]</p>
+
+<p>The degree matters. The boundary of a relative two-cycle supporting a line would be a one-cycle. Here the torsion generator is itself a two-cycle. The <a href="../2203.10102/index.html">cutting and gluing analysis</a> identifies a related diagonal quotient of the non-Abelian flavor group. The <a href="../../research/geometry/index.html#bifundamental">comparison of the three common-center calculations</a> explains how compactness changes the observable. For compactifications to two dimensions, a further problem posed in §7 is how to recover the full category of lines beyond these charge groups.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10022v3#page=48">§§6.2–6.3, Fig. 10 and eqs. (6.4)–(6.13), pp. 48–51</a> · <a href="https://arxiv.org/pdf/2203.10022v3#page=51">§7, pp. 51–52</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2203.10022v3">arXiv:2203.10022v3</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/2005.12296">Higher-Form Symmetries in 5d</a><br>David R. Morrison, Sakura Schäfer-Nameki, Brian Willett · <a href="https://arxiv.org/abs/2005.12296">arXiv:2005.12296</a></li>
+<li><a href="https://arxiv.org/abs/2005.12831">Higher Form Symmetries and M-theory</a><br>Federica Albertini, Michele Del Zotto, Iñaki García Etxebarria, Saghar S. Hosseini · <a href="https://arxiv.org/abs/2005.12831">arXiv:2005.12831</a></li>
+<li><a href="../2201.00018/index.html">Relative Defects in Relative Theories: Trapped Higher-Form Symmetries and Irregular Punctures in Class S</a><br>Lakshya Bhardwaj, Simone Giacomelli, Max Hübner, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2201.00018">arXiv:2201.00018</a></li>
+<li><a href="https://arxiv.org/abs/1402.2653">Box Graphs and Singular Fibers</a><br>Hirotaka Hayashi, Craig Lawrie, David R. Morrison, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/1402.2653">arXiv:1402.2653</a></li>
+<li><a href="../2006.01694/index.html">5d SCFTs from (Eₙ,Eₘ) Conformal Matter</a><br>Max Hübner · <a href="https://arxiv.org/abs/2006.01694">arXiv:2006.01694</a></li>
+<li><a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2307.13027">arXiv:2307.13027</a></li>
+<li><a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2512.17906">arXiv:2512.17906</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Max Hübner, David R. Morrison, Sakura Schäfer-Nameki, Yi-Nan Wang. <cite>Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</cite>. SciPost Physics <strong>13</strong> (2), 030 (2022). <a href="https://doi.org/10.21468/SciPostPhys.13.2.030">10.21468/SciPostPhys.13.2.030</a></p>
+<div class="citebar"><a href="2203.10022.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Hubner:2022kxr,
+    author = &#34;Hubner, Max and Morrison, David R. and Schafer-Nameki, Sakura and Wang, Yi-Nan&#34;,
+    title = &#34;{Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations}&#34;,
+    eprint = &#34;2203.10022&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.21468/SciPostPhys.13.2.030&#34;,
+    journal = &#34;SciPost Phys.&#34;,
+    volume = &#34;13&#34;,
+    number = &#34;2&#34;,
+    pages = &#34;030&#34;,
+    year = &#34;2022&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2054744">INSPIRE</a> · First submitted <time datetime="2022-03-18">18 March 2022</time> · Published online <time datetime="2022-08-19">19 August 2022</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

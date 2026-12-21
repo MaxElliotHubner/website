@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metric Isometries, Holography, and Continuous Symmetry Operators | Max Hübner</title>
+<meta name="description" content="How a Kaluza–Klein flux implements a finite internal rotation, how its asymptotic deficit fixes the tension and which operators can end on the exceptional fiber.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2501.17911/">
+<meta name="citation_title" content="Metric Isometries, Holography, and Continuous Symmetry Operators">
+<meta name="citation_author" content="Mirjam Cvetič">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Chitraang Murdia">
+<meta name="citation_publication_date" content="2025/11/25">
+<meta name="citation_arxiv_id" content="2501.17911">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2501.17911">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/t68l-n5gg">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="112">
+<meta name="citation_issue" content="10">
+<meta name="citation_firstpage" content="106020">
+<meta name="citation_online_date" content="2025/11/25">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2501.17911/#article", "@type": "ScholarlyArticle", "abstract": "In the AdS/CFT correspondence, a topological symmetry operator of the boundary CFT is dual to a dynamical brane in the gravitational bulk. Said differently, this predicts a dynamical brane for every global symmetry of the boundary CFT. We analyze this correspondence for continuous symmetries which arise from a consistent truncation of isometries on the \"internal\" factor $X$ of $\\text{AdS}\\times X$. In the extra-dimensional geometry, these branes are associated with various metric singularities and do not arise from wrapped D-branes. Boosts relate configurations interpreted as topological symmetry operators and heavy defects in the CFT. From the perspective of the AdS factor, with gravity and bulk gauge fields, these are codimension two Gukov-Witten-like vortex configurations which are the gravity duals of 0-form symmetry operators. These effective branes come with an asymptotic tension and size which is also fully fixed by bulk dynamics. We use this higher-dimensional perspective to determine properties of the worldvolume theory for these branes. We also discuss how these considerations generalize to more general QFTs engineered via string theory which need not possess a semi-classical gravity dual.", "author": [{"@type": "Person", "name": "Mirjam Cvetič"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Chitraang Murdia"}], "datePublished": "2025-11-25", "description": "How a Kaluza–Klein flux implements a finite internal rotation, how its asymptotic deficit fixes the tension and which operators can end on the exceptional fiber.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2501.17911v2", "encodingFormat": "application/pdf"}, "headline": "Metric Isometries, Holography, and Continuous Symmetry Operators", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2501.17911"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/t68l-n5gg"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2025", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "112"}, "issueNumber": "10"}, "name": "Metric Isometries, Holography, and Continuous Symmetry Operators", "pagination": "106020", "sameAs": ["https://arxiv.org/abs/2501.17911", "https://inspirehep.net/literature/2874167", "https://doi.org/10.1103/t68l-n5gg"], "url": "https://www.max-hubner.com/papers/2501.17911/", "version": "arXiv:2501.17911v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#rotation-flux"><span aria-hidden="true">01</span>Finite rotations</a>
+<a href="#boosting"><span aria-hidden="true">02</span>Boosting a defect</a>
+<a href="#exceptional-fiber"><span aria-hidden="true">03</span>The exceptional fiber</a>
+<a href="#asymptotic-tension"><span aria-hidden="true">04</span>The conical deficit</a>
+<a href="#spreading"><span aria-hidden="true">05</span>Spreading of the flux</a>
+<a href="#endpoints"><span aria-hidden="true">06</span>Allowed endpoints</a>
+<a href="#condensation"><span aria-hidden="true">07</span>Condensation</a>
+<a href="#linking-test"><span aria-hidden="true">08</span>Limits of linking</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/holography/index.html#group-2501.17911">Symmetries in holography</a></nav>
+<article>
+<header>
+<h1>Metric Isometries, Holography, and Continuous Symmetry Operators</h1>
+<p class="authors">Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Chitraang Murdia</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>112</strong> (10), 106020 (2025)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2501.17911">arXiv:2501.17911</a>
+<a href="https://arxiv.org/pdf/2501.17911v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/2874167">INSPIRE</a>
+<a href="https://doi.org/10.1103/t68l-n5gg">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A rotation of the internal space in a holographic model can be implemented by a brane around which the space comes back rotated. Mirjam Cvetič, Jonathan J. Heckman, Max Hübner and Chitraang Murdia relate such monodromy defects to continuous symmetry operators in the boundary field theory. For supersymmetric rotations of the five-sphere, known supergravity solutions determine an effective tension from the asymptotic conical deficit. The flux spreads in the interior. On a quotient of the sphere by a group of order three, the geometry also determines which wrapped branes can end on the rotation defect. The continuous rotation acts invertibly on charged local operators even though the full defect can absorb discrete symmetry operators.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#rotation-flux">What implements a finite rotation of the internal space?</a></li><li><a href="#boosting">How can a defect that reaches into AdS become a boundary symmetry operator?</a></li><li><a href="#exceptional-fiber">What replaces the internal space at the core of the defect?</a></li><li><a href="#asymptotic-tension">How does the conical deficit determine the tension?</a></li><li><a href="#spreading">How far into the bulk can we follow a thin fluxbrane?</a></li><li><a href="#endpoints">Which operators can terminate on the rotation defect?</a></li><li><a href="#condensation">How can an invertible rotation absorb a discrete symmetry operator?</a></li><li><a href="#linking-test">When is a geometric linking measurement insufficient?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2501.17911v2">arXiv:2501.17911v2</a> · <time datetime="2025-05-30">30 May 2025</time></p>
+<p>In the AdS/CFT correspondence, a topological symmetry operator of the boundary CFT is dual to a dynamical brane in the gravitational bulk. Said differently, this predicts a dynamical brane for every global symmetry of the boundary CFT. We analyze this correspondence for continuous symmetries which arise from a consistent truncation of isometries on the &#34;internal&#34; factor $X$ of $\text{AdS}\times X$. In the extra-dimensional geometry, these branes are associated with various metric singularities and do not arise from wrapped D-branes. Boosts relate configurations interpreted as topological symmetry operators and heavy defects in the CFT. From the perspective of the AdS factor, with gravity and bulk gauge fields, these are codimension two Gukov-Witten-like vortex configurations which are the gravity duals of 0-form symmetry operators. These effective branes come with an asymptotic tension and size which is also fully fixed by bulk dynamics. We use this higher-dimensional perspective to determine properties of the worldvolume theory for these branes. We also discuss how these considerations generalize to more general QFTs engineered via string theory which need not possess a semi-classical gravity dual.</p>
+</section>
+<section aria-labelledby="rotation-flux">
+<h2 id="rotation-flux"><a href="#rotation-flux"><span class="num" aria-hidden="true">01</span>What implements a finite rotation of the internal space?</a></h2>
+<p>A particle moving along a circle of the internal space \(X\) carries Kaluza–Klein momentum. In the noncompact directions of \(\mathrm{AdS}_{D+1}\times X\) this momentum is an electric charge. Reducing the metric tells us which gauge field couples to the particle. To find the object implementing the corresponding global symmetry of the boundary conformal field theory (CFT), we can ask what the particle has to go around to come back with a prescribed phase.</p>
+<p>Choose a circle subgroup generated by \(t\), normalized so that \(g(\alpha)=\exp(2\pi i\alpha t)\) has period one in \(\alpha\). For an integer charge \(n\), a unit linking with the desired object should produce \(\exp(2\pi i n\alpha)\). In the asymptotic, topological description a convenient field strength is</p>
+<p>\[
+ F_2=2\pi\alpha\,\delta^{(2)}(\Sigma_{D-1}) .
+\]</p>
+<p>Here \(\Sigma_{D-1}\) is the brane support in the bulk and \(\delta^{(2)}(\Sigma_{D-1})\) is its Poincaré dual. The integral of \(F_2\) over a transverse disk is \(2\pi\alpha\). The disk has a boundary, so quantization on closed two-cycles does not require this angle to be integral. Its boundary is precisely the loop followed by the charged particle.</p>
+<p>In ten dimensions the same measurement is geometric. Transport the internal space once around the loop. The fiber is identified with itself by \(g(\alpha)\), so a momentum eigenfunction picks up the required phase. In <a href="../2305.09665/index.html">the construction of fluxbranes for continuous symmetries</a>, a field strength provides the coupling measured by a continuous charge. Here we can specify the source directly through the fibration of the metric.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=14">§3, equations (3.1)–(3.5), pp. 13–14</a> · <a href="https://arxiv.org/pdf/2501.17911v2#page=16">§§3.1–3.3, equations (3.7)–(3.11) and figure 3, pp. 15–18</a></p>
+</section>
+<section aria-labelledby="boosting">
+<h2 id="boosting"><a href="#boosting"><span class="num" aria-hidden="true">02</span>How can a defect that reaches into AdS become a boundary symmetry operator?</a></h2>
+<p>A radial brane can end on a heavy defect of the CFT. The brane associated with a symmetry operator should instead lie along the boundary directions in an asymptotic region. The two configurations have the same worldvolume dimension. A useful way of relating them is to move the deepest point of the radial brane out towards the conformal boundary.</p>
+<p>Consider first a probe in Euclidean global AdS for \(D&gt;2\). In embedding coordinates take \(T=L\cosh\rho\) and \(X^p=L\Omega^p\sinh\rho\), with \(L\) the AdS radius and \(\Omega^p\) a direction cosine. Start with a defect lying in \(X^p=0\). After a boost by \(\beta\) in the \((T,X^p)\) plane its embedding obeys</p>
+<p>\[
+ \Omega^p\tanh\rho=\tanh\beta .
+\]</p>
+<p>Since \(|\Omega^p|\leq1\), every point satisfies \(\rho\geq|\beta|\). The bound is uniform along the defect. In Lorentzian signature two boosts yield right-hand sides \(\cos\tau\tanh\beta\) and \(\sin\tau\tanh\beta\) in two transverse directions. Squaring and adding gives the same bound at every global time \(\tau\).</p>
+<p>There is still an endpoint on the boundary. Figure 2 combines pieces with opposite orientations and reconnects them. The fusion product extending back to the boundary can be nontrivial. For a non-Abelian symmetry such an attachment can retain the frame needed to specify a group element, whereas a detached vortex generally specifies only a conjugacy class. This distinction also appears in <a href="../2401.09538/index.html">the reconstruction argument for the bulk dual</a>. The probe embedding establishes the radial bound. Constructing the reconnected solution including its gravitational backreaction remains a separate problem.</p>
+<p>The low-dimensional case clarifies the role of the two boosts. A codimension-two object in Lorentzian \(\mathrm{AdS}_3\) is a worldline. The starting trajectory of §2.3 sits at \(\rho=0\). It has no radial segment ending on the boundary. One can give the particle angular momentum and move the trajectory outwards. In Euclidean \(\mathrm{AdS}_3\), by contrast, the starting curve runs between boundary points and passes through the center. The Euclidean boost can be used directly on that curve.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=8">§§2.1–2.3, equations (2.1)–(2.15) and figure 2, pp. 7–10</a> · <a href="https://arxiv.org/pdf/2501.17911v2#page=26">§3.5.1, p. 25</a></p>
+</section>
+<section aria-labelledby="exceptional-fiber">
+<h2 id="exceptional-fiber"><a href="#exceptional-fiber"><span class="num" aria-hidden="true">03</span>What replaces the internal space at the core of the defect?</a></h2>
+<p>A monodromy determines how to glue the smooth fibers over a punctured disk. To put the center back in, we need a prescription for what happens to the circle along which they rotate. This extra data matters when another brane reaches the center.</p>
+<p>For a five-dimensional internal space \(X_5\), reduce first along the orbits of the chosen circle. The base is \(B_4=X_5/U(1)_g\). In the intermediate description the seven-dimensional support of the fluxbrane is \(\Sigma_3\times B_4\). The lower-dimensional gauge field is the connection for the circle. Lifting the flux back to the geometry suggests an exceptional fiber</p>
+<p>\[
+ X'_5=X_5/U(1)_g
+\]</p>
+<p>at the location of the brane. Points which differ by motion along the orbit are identified there. For a finite-order rotation one could also take a quotient by a finite group and retain a five-dimensional fiber. The monodromy on the punctured disk by itself does not distinguish these completions. We use the circle collapse when testing endpoints below.</p>
+<p>Even for a fixed \(X_5\), different circle actions give different defects. On \(S^5\subset\mathbb C^3\) the common phase rotation is free and the base is \(\mathbb{CP}^2\). A rotation of just one complex coordinate fixes the locus on which that coordinate vanishes. The quotient then has a boundary. Equation (3.14) distinguishes a boundary inherited from \(\Sigma_3\) from one due to \(\partial B_4\). The latter can carry a Kaluza–Klein five-brane source. This gives geometric information about the object that the phase of a transported particle alone cannot provide.</p>
+<p>It also explains a difficulty with fusion. Two separated defects can collapse different circles. Bringing them together composes the monodromies around a large linking loop, but this operation does not determine what happens to both vanishing loci. Equation (3.12) consequently allows further contributions beyond the defect labeled by the product of the group elements.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=17">§§3.2–3.4, equations (3.8)–(3.14) and figures 3–4, pp. 16–21</a></p>
+</section>
+<section aria-labelledby="asymptotic-tension">
+<h2 id="asymptotic-tension"><a href="#asymptotic-tension"><span class="num" aria-hidden="true">04</span>How does the conical deficit determine the tension?</a></h2>
+<p>For \(\mathrm{AdS}_5\times S^5\) we can use the supersymmetric monodromy solutions of <a href="https://arxiv.org/abs/2405.06014">Arav, Gauntlett, Jiao, Roberts and Rosen</a> and <a href="https://arxiv.org/abs/2410.18172">Bomans and Tranchedone</a>. The five-dimensional truncation retains three Abelian gauge fields for the Cartan rotations. The defect fills an \(\mathrm{AdS}_3\) slice. In transverse polar coordinates the gauge potentials have the form \(A^{(I)}=a^{(I)}_0(r)d\varphi\). Their limiting values \(\mu^{(I)}\) specify the angles \(\alpha^{(I)}=g\mu^{(I)}\) with gauge coupling \(g=2/L\).</p>
+<p>Choose a boundary Weyl frame in which the defect lies along a plane. If \(\varphi\) has period \(2\pi\), the circumference at distance \(\rho\) is \(2\pi n\rho\). The missing angle is then \(\chi=2\pi(1-n)\). On the main branch connected to \(n=1\), supersymmetry relates this deficit to the three monodromies. For \(\kappa=+1\),</p>
+<p>\[
+ \sum_{I=1}^3\alpha^{(I)}=1-n,\qquad
+ T_*=\frac{\chi}{8\pi G_5}
+ =\frac{1}{4G_5}\sum_{I=1}^3\alpha^{(I)} .
+\]</p>
+<p>For three equal small positive angles \(\epsilon\), the deficit is \(6\pi\epsilon\) and the effective tension is \(3\epsilon/(4G_5)\). Its units are inverse length cubed, as required for the three-dimensional support. This calculation uses the asymptotic field profiles and a fixed branch for each angle.</p>
+<p>In <a href="../2503.16427/index.html">the subsequent finite-temperature analysis</a> the same sum of angles multiplies the black hole entropy in the first variation of a supersymmetric index. The <a href="../../research/holography/index.html#thermal">thermal calculation</a> explains why a tension measured in a transverse plane can enter a boundary observable through the horizon area.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=23">§3.5.1, equations (3.15)–(3.24) and note 24, pp. 22–25</a></p>
+</section>
+<section aria-labelledby="spreading">
+<h2 id="spreading"><a href="#spreading"><span class="num" aria-hidden="true">05</span>How far into the bulk can we follow a thin fluxbrane?</a></h2>
+<p>A delta form is enough to compute the holonomy close to the conformal boundary. It makes a stronger prediction if used everywhere. Two loops of different radii linking the same thin source once would always detect exactly the same flux. The five-dimensional solution gives a direct test of that prediction.</p>
+<p>Keep the angular period fixed and compare two circles at transverse radii \(r_1\) and \(r_2\). For the Abelian ansatz in equation (3.19), Stokes’ theorem on the intervening annulus gives</p>
+<p>\[
+ \int_{\rm annulus} F^{(I)}
+ =2\pi\big[a^{(I)}_0(r_2)-a^{(I)}_0(r_1)\big].
+\]</p>
+<p>When both profiles can be replaced by their asymptotic constants the difference vanishes. A nonzero difference detects flux away from the core even though the annulus never intersects the nominal brane. This is the role of the subleading terms in (3.20). In the interior the width of the flux distribution can become comparable to \(L\). The asymptotic tension does not specify that distribution.</p>
+<p>There can still be a localized source in the higher-dimensional lift. In solutions with a Kaluza–Klein five-brane at the boundary of the orbit space, the codimension-four singularity can persist while the Abelian flux spreads. These two notions of localization must be checked separately. For a general internal space one may know the topology of the fibration and its asymptotic holonomy without knowing the interpolating supergravity fields. The latter would be needed to compute the interaction of two finite-radius defects before reconnecting them.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=24">§3.5, equations (3.19)–(3.21) and discussion after (3.24), pp. 23–25</a></p>
+</section>
+<section aria-labelledby="endpoints">
+<h2 id="endpoints"><a href="#endpoints"><span class="num" aria-hidden="true">06</span>Which operators can terminate on the rotation defect?</a></h2>
+<p>Consider a brane wrapping an internal cycle and approaching the exceptional fiber along a path. Away from the core it sweeps out a family of cycles. At the endpoint we need a cap for this family. Let \(X\) denote a generic fiber and \(X'\) the exceptional one. The map in (4.3) is</p>
+<p>\[
+ \pi_n:H_n(X;\mathbb Z)\longrightarrow H_n(X';\mathbb Z).
+\]</p>
+<p>For a class in its kernel the limiting cycle bounds an \((n+1)\)-chain in \(X'\). This is the geometric ingredient needed to close the brane. One must first establish that the wrapping represents an allowed operator in the decoupled theory. Fluxes, screening and boundary conditions can all change that spectrum. The ordinary homology calculation is a test within the examples of the paper.</p>
+<p>There is a second way to approach the same question. Treat the worldvolume theory of the rotation defect as a QFT in its own right. An object ending on it is a heavy defect of this theory. In <a href="../2209.03343/index.html">the magnetic brane construction</a>, a linking measurement identifies which symmetry acts on a given defect. Here we also want the coupling induced on the object that permits the endpoint.</p>
+<p>Denote the bulk action of the defect’s own symmetry theory by \(S_{\rm blk}\). For a \(p\)-form field \(\Phi_p\) coupling to an allowed heavy defect, the proposed lower-degree term pairs a worldvolume potential \(\phi_{p-1}\) with the response to that field,</p>
+<p>\[
+ \int \phi_{p-1}\wedge
+ \left.\frac{\delta S_{\rm blk}}{\delta\Phi_p}\right|_{\partial}.
+\]</p>
+<p>One adds the primary charge coupling separately. The distinction between the symmetry theory of the defect and that of the surrounding CFT is essential here. The same brane can be a heavy probe of the former and a symmetry operator of the latter.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=27">§4, equations (4.1)–(4.3), figure 5 and notes 25–26, pp. 26–28</a></p>
+</section>
+<section aria-labelledby="condensation">
+<h2 id="condensation"><a href="#condensation"><span class="num" aria-hidden="true">07</span>How can an invertible rotation absorb a discrete symmetry operator?</a></h2>
+<p>Take D3-branes probing \(\mathbb C^3/\mathbb Z_3\) with weights \((1,1,1)\). The link is a circle bundle over \(\mathbb{CP}^2\). The torsion in both \(H_1\) and \(H_3\) is \(\mathbb Z_3\). A representative of the first generator is the circle fiber. For the second take the circle bundle restricted to a projective line in the base. Both representatives involve the same rotating circle.</p>
+<p>In the exceptional fiber \(\mathbb{CP}^2\) there is no odd homology. Both classes therefore map to zero. A D3 wrapping the circle leaves three external dimensions, while one wrapping the three-cycle leaves a line. In four dimensions these are the supports of a zero-form and a two-form symmetry operator, respectively. The choice of topological boundary condition selects which of the dual operators is present. The discrete charges also appear in <a href="https://arxiv.org/abs/hep-th/9811048">the analysis of AdS orbifolds by Gukov, Rangamani and Witten</a>.</p>
+<p>The same circle enters a flux integral. Integrating the Ramond–Ramond four-form along it gives a three-form potential \(C_3\). Integrating its field strength over \(\mathbb{CP}^2\) in units of \(2\pi\) gives the five-form flux \(N\) on the link. Thus the coefficient multiplying the worldvolume field strength in (4.11) is generally nonzero.</p>
+<p>For generic nonzero angle the resulting operator takes the form</p>
+<p>\[
+ T_\alpha=U_\alpha C,\qquad
+ C\mathcal N=C,\qquad C^2=C .
+\]</p>
+<p>Here \(\mathcal N\) is the discrete operator selected by the polarization. The path integral defining \(C\) supplies a boundary condition on which \(\mathcal N\) can terminate. Charged local fields see the ordinary invertible rotation \(U_\alpha\). Bringing an extended operator to the wall instead probes the condensation factor. The <a href="../../research/branes/index.html#fusion">distinction between action and fusion</a> is therefore visible using two different measurements of the same wall.</p>
+<p>For comparison, repeat the reduction before dividing by \(\mathbb Z_3\). On \(S^5\) the two torsion cycles used above are absent. In the description of §4.1 the open-string fields on the D3 stack do not activate the coupling through the Ramond–Ramond four-form. For the symmetry acting on that sector one retains the term \(\alpha\int_{\Sigma_3}A_3\) in (4.10). The contrast isolates the role of the wrapped D3 sector of the quotient. A nonzero background five-form flux alone would not have established the absorption relation.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=31">§§4.1–4.2, equations (4.8)–(4.16), pp. 30–32</a></p>
+</section>
+<section aria-labelledby="linking-test">
+<h2 id="linking-test"><a href="#linking-test"><span class="num" aria-hidden="true">08</span>When is a geometric linking measurement insufficient?</a></h2>
+<p>Two examples illustrate which further information is required. First consider the non-holographic construction in §5. Compactifying the six-dimensional theory of type \(A_1\) on a square torus realizes the order-four modular transformation at coupling \(\tau=i\). The exceptional torus fiber is \(T^2/\mathbb Z_4\), whose underlying topological space is a sphere. Both torus one-cycles disappear in ordinary first homology.</p>
+<p>Fiber either cycle along a ray normal to the twist and take the product with the order-two one-cycle of \(S^3/\mathbb Z_2\). A D3 wrapped on this three-dimensional family gives a surface ending along a line on the duality defect. For the \(SU(2)\) boundary condition used in the paper the B-cycle gives the nontrivial Gukov–Witten operator. The A-cycle construction is trivialized. The endpoint agrees with the half-space gauging picture discussed in <a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a>. Collapse was possible for both cycles, but only one construction survived the boundary condition.</p>
+<p>Appendix A gives a different warning. A heavy brane and a giant graviton can form a linked pair in the bulk. Angular momentum stabilizes the giant graviton, so observing the configuration alone would give a plausible candidate for a symmetry. One must also identify the massless vector. In the <a href="https://arxiv.org/abs/1003.5374">consistent truncation studied by Liu, Szepietowski and Zhao</a>, the vector fields mix. The massive combination is dual to a spin-one operator of dimension \(\Delta&gt;D-1\), above the dimension of a conserved current. This provides a spectral check independent of the topology of the proposed probe.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2501.17911v2#page=34">§5, equations (5.1)–(5.2) and figure 6, pp. 33–35</a> · <a href="https://arxiv.org/pdf/2501.17911v2#page=37">Appendix A, pp. 36–38</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2501.17911v2">arXiv:2501.17911v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2305.09665/index.html">Fluxbranes, Generalized Symmetries, and Verlinde&#39;s Metastable Monopole</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2305.09665">arXiv:2305.09665</a></li>
+<li><a href="../2401.09538/index.html">On the Holographic Dual of a Topological Symmetry Operator</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2401.09538">arXiv:2401.09538</a></li>
+<li><a href="https://arxiv.org/abs/2405.06014">Superconformal Monodromy Defects in $\mathcal{N}$=4 SYM and LS theory</a><br>Igal Arav, Jerome P. Gauntlett, Yusheng Jiao, Matthew M. Roberts, Christopher Rosen · <a href="https://arxiv.org/abs/2405.06014">arXiv:2405.06014</a></li>
+<li><a href="https://arxiv.org/abs/2410.18172">Holographic Generalised Gukov-Witten Defects</a><br>Pieter Bomans, Lorenzo Tranchedone · <a href="https://arxiv.org/abs/2410.18172">arXiv:2410.18172</a></li>
+<li><a href="../2503.16427/index.html">On the Holographic Dual of a Symmetry Operator at Finite Temperature</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2503.16427">arXiv:2503.16427</a></li>
+<li><a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2209.03343">arXiv:2209.03343</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/9811048">Dibaryons, Branes, And Strings In AdS Orbifold Models</a><br>Sergei Gukov, Mukund Rangamani, Edward Witten · <a href="https://arxiv.org/abs/hep-th/9811048">arXiv:hep-th/9811048</a></li>
+<li><a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Xingyang Yu, Hao Y. Zhang · <a href="https://arxiv.org/abs/2212.09743">arXiv:2212.09743</a></li>
+<li><a href="https://arxiv.org/abs/1003.5374">Consistent massive truncations of IIB supergravity on Sasaki-Einstein manifolds</a><br>James T. Liu, Phillip Szepietowski, Zhichen Zhao · <a href="https://arxiv.org/abs/1003.5374">arXiv:1003.5374</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Chitraang Murdia. <cite>Metric Isometries, Holography, and Continuous Symmetry Operators</cite>. Physical Review D <strong>112</strong> (10), 106020 (2025). <a href="https://doi.org/10.1103/t68l-n5gg">10.1103/t68l-n5gg</a></p>
+<div class="citebar"><a href="2501.17911.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Cvetic:2025kdn,
+    author = {Cveti{\v{c}}, Mirjam and Heckman, Jonathan J. and H{\&#34;u}bner, Max and Murdia, Chitraang},
+    title = &#34;{Metric isometries, holography, and continuous symmetry operators}&#34;,
+    eprint = &#34;2501.17911&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1103/t68l-n5gg&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;112&#34;,
+    number = &#34;10&#34;,
+    pages = &#34;106020&#34;,
+    year = &#34;2025&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2874167">INSPIRE</a> · First submitted <time datetime="2025-01-29">29 January 2025</time> · Published online <time datetime="2025-11-25">25 November 2025</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluxbranes, Generalized Symmetries, and Verlinde&#39;s Metastable Monopole | Max Hübner</title>
+<meta name="description" content="How a fluxbrane measures Verlinde’s monopole, why a D5 bubble crossing creates a flux two-brane and how magnetic screening signals electric confinement.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2305.09665/">
+<meta name="citation_title" content="Fluxbranes, Generalized Symmetries, and Verlinde&#39;s Metastable Monopole">
+<meta name="citation_author" content="Mirjam Cvetič">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Ethan Torres">
+<meta name="citation_publication_date" content="2024/02/08">
+<meta name="citation_arxiv_id" content="2305.09665">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2305.09665">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/PhysRevD.109.046007">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="109">
+<meta name="citation_issue" content="4">
+<meta name="citation_firstpage" content="046007">
+<meta name="citation_online_date" content="2024/02/08">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2305.09665/#article", "@type": "ScholarlyArticle", "abstract": "The stringy realization of generalized symmetry operators involves wrapping \"branes at infinity\". We argue that in the case of continuous (as opposed to discrete) symmetries, the appropriate objects are fluxbranes. We use this perspective to revisit the phase structure of Verlinde\u0027s monopole, a proposed particle which is BPS when gravity is decoupled, but is non-BPS and metastable when gravity is switched on. Geometrically, this monopole is obtained from branes wrapped on locally stable but globally trivial cycles of a compactification geometry. The fluxbrane picture allows us to characterize electric (resp. magnetic) confinement (resp. screening) in the 4D theory as a result of monopole decay. In the presence of the fluxbrane, this decay also creates lower-dimensional fluxbranes, which in the field theory is interpreted as the creation of an additional topological field theory sector.", "author": [{"@type": "Person", "name": "Mirjam Cvetič"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Ethan Torres"}], "datePublished": "2024-02-08", "description": "How a fluxbrane measures Verlinde’s monopole, why a D5 bubble crossing creates a flux two-brane and how magnetic screening signals electric confinement.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2305.09665v1", "encodingFormat": "application/pdf"}, "headline": "Fluxbranes, Generalized Symmetries, and Verlinde\u0027s Metastable Monopole", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2305.09665"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/PhysRevD.109.046007"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2024", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "109"}, "issueNumber": "4"}, "name": "Fluxbranes, Generalized Symmetries, and Verlinde\u0027s Metastable Monopole", "pagination": "046007", "sameAs": ["https://arxiv.org/abs/2305.09665", "https://inspirehep.net/literature/2660284", "https://doi.org/10.1103/PhysRevD.109.046007"], "url": "https://www.max-hubner.com/papers/2305.09665/", "version": "arXiv:2305.09665v1"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#free-charges"><span aria-hidden="true">01</span>Free charges</a>
+<a href="#fluxbrane-action"><span aria-hidden="true">02</span>The fluxbrane action</a>
+<a href="#rational-parameters"><span aria-hidden="true">03</span>Rational labels</a>
+<a href="#monopole-geometry"><span aria-hidden="true">04</span>The monopole</a>
+<a href="#surface-projector"><span aria-hidden="true">05</span>The surface projector</a>
+<a href="#bubble-crossing"><span aria-hidden="true">06</span>Crossing the bubble</a>
+<a href="#unwinding"><span aria-hidden="true">07</span>Unwinding</a>
+<a href="#other-embeddings"><span aria-hidden="true">08</span>Other embeddings</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/branes/index.html#group-2305.09665">Symmetry operators from branes</a></nav>
+<article>
+<header>
+<h1>Fluxbranes, Generalized Symmetries, and Verlinde&#39;s Metastable Monopole</h1>
+<p class="authors">Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>109</strong> (4), 046007 (2024)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2305.09665">arXiv:2305.09665</a>
+<a href="https://arxiv.org/pdf/2305.09665v1">PDF · v1</a>
+<a href="https://inspirehep.net/literature/2660284">INSPIRE</a>
+<a href="https://doi.org/10.1103/PhysRevD.109.046007">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A sphere enclosing a magnetic monopole measures its charge. What happens to this measurement when the monopole core expands past the sphere? Mirjam Cvetič, Jonathan J. Heckman, Max Hübner and Ethan Torres study this question for Verlinde’s metastable monopole. We propose that a fluxbrane wrapped at infinity implements the continuous magnetic one-form symmetry in the local string construction. Its worldvolume theory contributes a projector to the familiar flux measurement. In a compact embedding where the supporting two-cycle can unwind, a D5-brane bubble crosses the measuring surface. The change of linking creates a fundamental flux two-brane stretched between them. The surface can then contract inside the bubble, a signature of magnetic screening and electric confinement.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#free-charges">How can a brane measure a freely generated charge?</a></li><li><a href="#fluxbrane-action">Which terms complete the magnetic flux integral?</a></li><li><a href="#rational-parameters">Can every continuous label be realized with finitely many branes?</a></li><li><a href="#monopole-geometry">How does an intersection on a surface measure a four-dimensional monopole?</a></li><li><a href="#surface-projector">Why does a projector accompany the magnetic phase?</a></li><li><a href="#bubble-crossing">What is created when a D5 bubble crosses the measuring surface?</a></li><li><a href="#unwinding">When can the monopole unwind, and how is confinement detected?</a></li><li><a href="#other-embeddings">Other embeddings and open questions</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2305.09665v1">arXiv:2305.09665v1</a> · <time datetime="2023-05-16">16 May 2023</time></p>
+<p>The stringy realization of generalized symmetry operators involves wrapping &#34;branes at infinity&#34;. We argue that in the case of continuous (as opposed to discrete) symmetries, the appropriate objects are fluxbranes. We use this perspective to revisit the phase structure of Verlinde&#39;s monopole, a proposed particle which is BPS when gravity is decoupled, but is non-BPS and metastable when gravity is switched on. Geometrically, this monopole is obtained from branes wrapped on locally stable but globally trivial cycles of a compactification geometry. The fluxbrane picture allows us to characterize electric (resp. magnetic) confinement (resp. screening) in the 4D theory as a result of monopole decay. In the presence of the fluxbrane, this decay also creates lower-dimensional fluxbranes, which in the field theory is interpreted as the creation of an additional topological field theory sector.</p>
+</section>
+<section aria-labelledby="free-charges">
+<h2 id="free-charges"><a href="#free-charges"><span class="num" aria-hidden="true">01</span>How can a brane measure a freely generated charge?</a></h2>
+<p>A single copy of \(\mathbb Z\) in the lattice of unscreened charges already requires a family of symmetry operators. A character sends an integer \(Q\) to \(e^{2\pi i\eta Q}\), with \(\eta\) defined modulo one. In a string construction we would like to identify both the object that carries this continuously variable label and the integer that enters its action.</p>
+<p>Consider type II string theory on a noncompact internal space \(X\). A \(q\)-brane extends out to the boundary at infinity on a relative cycle \(\Gamma_{\ell+1}\). Its boundary defines an \(\ell\)-cycle in \(\partial X\). In <a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a> we used torsion linking on this boundary to measure finite charges. The magnetic dual \(p\)-brane, with \(p+q=6\), wrapped a \(k\)-cycle there. The dimensions obeyed \(k+\ell=\dim\partial X-1\). The linking pairing took values in \(\mathbb Q/\mathbb Z\).</p>
+<p>The use of the boundary has a useful consequence for screening. A dynamical brane wrapping a compact cycle can bind to the probe and change its representative in relative homology. Such a shift leaves the boundary unchanged. An intersection evaluated entirely at infinity therefore gives the same answer for all these representatives. In using ordinary homology we restrict attention to backgrounds where the relevant brane charges admit this description.</p>
+<p>For the free part of homology we can use an integral intersection number. This requires a cycle \(\gamma_{k+1}\) of one dimension higher. Indeed,</p>
+<p>\[
+k+1+\ell=\dim\partial X,\qquad
+Q=\gamma_{k+1}\cdot\partial\Gamma_{\ell+1}\in\mathbb Z.
+\]</p>
+<p>Keep the external symmetry operator on the same spacetime support \(M_{p+1-k}\). Its higher-dimensional worldvolume now has dimension \(p+2\), precisely the degree of the magnetic field strength. We propose to wrap a flux \((p+1)\)-brane on this product. For a single spacetime linking its leading coupling produces the character above. Multiple linkings multiply \(Q\) by the spacetime linking number. Internal intersection and external linking have distinct roles in this measurement.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=3">§2, equations (2.1)–(2.9), pp. 2–4</a></p>
+</section>
+<section aria-labelledby="fluxbrane-action">
+<h2 id="fluxbrane-action"><a href="#fluxbrane-action"><span class="num" aria-hidden="true">02</span>Which terms complete the magnetic flux integral?</a></h2>
+<p>A brane carrying gauge flux can itself carry lower-dimensional brane charges. This is the mechanism discussed by <a href="https://arxiv.org/abs/hep-th/9512077">Douglas in Branes within Branes</a>. A symmetry operator that measures the charges of bound states must account for this possibility. The term linear in the magnetic field strength gives only the first term of the proposed action.</p>
+<p>Let \(L_{\mathrm{WZ}}^{(p+1)}\) be the Wess–Zumino Lagrangian of the corresponding D\(p\)-brane. Its leading term is the Ramond–Ramond potential \(C_{p+1}\). The other terms involve lower-degree potentials and the gauge field on the brane. In the ten-dimensional source coupling, integration by parts moves a derivative onto this Lagrangian. We interpret the result locally as the curvature \(F_{\mathrm{WZ}}^{(p+2)}=dL_{\mathrm{WZ}}^{(p+1)}\). Localizing the dual flux on the proposed worldvolume then gives the insertion</p>
+<p>\[
+U_\eta(M)=\exp\!\left(2\pi i\eta
+\int_{M\times\gamma_{k+1}} F_{\mathrm{WZ}}^{(p+2)}\right).
+\]</p>
+<p>This argument motivates a completion with its own worldvolume gauge field. Integrating over that field can change fusion even if the basic magnetic charge has an ordinary additive law. The monopole below gives an example where a projection survives the reduction.</p>
+<p>There is also a way to see the degree shift directly in differential cohomology. The holonomy of a gauge potential can be evaluated on a closed cycle even when the potential has no single global representative. Its curvature can be integrated on a cycle of one dimension higher. For torsion charges, replacing holonomy by curvature would lose information about flat fields. Here the free periods of the curvature are precisely what we want to measure.</p>
+<p>Only the topological couplings are used here. A fluxbrane at finite distance can be unstable and can break supersymmetry. In the local limit the wrapped volume becomes formally infinite, suppressing decay processes, and the localized field theory is infinitely far from the fluxbrane. These are the reasons for isolating the topological sector in this limit. The calculation does not determine a general dynamical action for a fluxbrane.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=5">§2, equations (2.9)–(2.14), pp. 4–6</a></p>
+</section>
+<section aria-labelledby="rational-parameters">
+<h2 id="rational-parameters"><a href="#rational-parameters"><span class="num" aria-hidden="true">03</span>Can every continuous label be realized with finitely many branes?</a></h2>
+<p>Appendix A gives a construction for rational values of \(\eta\) modulo one. It also indicates why an arbitrary real value requires care. The leading character of an integer charge makes sense for every real \(\eta\). A realization of all the terms of the Wess–Zumino curvature must meet additional quantization conditions.</p>
+<p>Begin with a D\((p+2)\)-brane and its antibrane on the same worldvolume. The desired fluxbrane support \(Y_{p+2}\) has codimension one inside this pair. A singular Abelian connection \(A=\eta\,\delta_{Y_{p+2}}\) implements the prescribed jump, with the delta one-form oriented in the normal direction. This construction fixes the leading monodromy. It also generates other terms whose coefficients need adjustment.</p>
+<p>To adjust them we embed this pair inside coincident higher-dimensional pairs. On the next stack the same locus has codimension three. A localized Chern–Simons three-form can therefore contribute there. We impose a vanishing trace on the connection to avoid sourcing another unwanted fluxbrane. For a stack of rank \(N_1\) the coefficient in the construction takes the form</p>
+<p>\[
+\mathrm{CS}_3(A)=\eta_1\delta_{Y_{p+2}},\qquad \eta_1=\frac{m}{N_1},\quad m\in\mathbb Z.
+\]</p>
+<p>The denominator now has a microscopic origin. Successive stacks of higher dimension allow the remaining coefficients to be adjusted as required. For an irrational label, gauge invariance of the completed insertion may require extending its action to a bounding manifold. The rational construction leaves open whether every such label admits an intrinsic realization. The local flux measurement can be studied without settling that question.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=17">Appendix A, equations (A.1)–(A.8), pp. 16–18</a></p>
+</section>
+<section aria-labelledby="monopole-geometry">
+<h2 id="monopole-geometry"><a href="#monopole-geometry"><span class="num" aria-hidden="true">04</span>How does an intersection on a surface measure a four-dimensional monopole?</a></h2>
+<p>Consider the local model of <a href="https://arxiv.org/abs/hep-th/0611069">Herman Verlinde</a>. D3-branes probe a singularity whose resolution is the canonical line bundle of a Fano surface \(S\). A D5 wrapping a curve \(\alpha\) fills spacetime. Its coupling \(F_{\mathrm{hyp}}\wedge C_4\) identifies magnetic flux through a surrounding sphere with D3 charge. A D3 wrapped on \(\alpha\) gives a string in four dimensions. At its endpoint a D3 extends over a three-chain \(\Gamma\) running out to infinity. This gives a heavy monopole line.</p>
+<p>Two symmetries enter this description. The electric \(U(1)\), called hypercharge in the model, is a gauge symmetry with light electric degrees of freedom. The monopole is charged under a magnetic one-form symmetry in the local theory. Its charge is \(Q=\int_{S^2}F_{\mathrm{hyp}}\) in the normalization of equation (3.1). The sphere implementing the latter symmetry surrounds a worldline, so its support has codimension two in four dimensions.</p>
+<p>To surround the line, wrap a flux four-brane on \(\Sigma_2\times\Lambda_3\). The sphere \(\Sigma_2\) links the line in spacetime. We need an internal three-cycle \(\Lambda_3\) meeting the asymptotic two-cycle \(\alpha_\infty\) once. The boundary of the local model is a circle bundle over \(S\) with Chern class \(F_S=c_1(K_S)\). The Gysin sequence, using the vanishing odd cohomology of the Fano surface, gives</p>
+<p>\[
+H^2(\partial X)=H^2(S)/\langle F_S\rangle,\qquad
+H^3(\partial X)=F_S^\perp.
+\]</p>
+<p>By Poincaré duality the first group describes three-cycles. A representative is the circle bundle over a curve \(\beta\). The second describes two-cycles, so the curve class of \(\alpha\) must pair trivially with \(F_S\). The integer \(\beta\cdot\alpha\) is then independent of the choice of \(\beta\) modulo the canonical class.</p>
+<p>For example, take \(S=\mathbb P^1\times\mathbb P^1\). The rulings \(\sigma_1,\sigma_2\) have square zero and intersect once. With \(F_S=-2(\sigma_1+\sigma_2)\), the difference \(\alpha=\sigma_1-\sigma_2\) is orthogonal to \(F_S\). Choosing \(\beta=\sigma_2\) gives \(\beta\cdot\alpha=1\). A single spacetime linking thus detects one unit of magnetic charge. In the quadric embedding into \(\mathbb P^3\) mentioned in footnote 11, both rulings become lines in the same homology class. This illustrates how the difference can vanish after embedding.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=7">§§3–3.2, Figure 1, footnote 11 and equations (3.1)–(3.14), pp. 6–11</a></p>
+</section>
+<section aria-labelledby="surface-projector">
+<h2 id="surface-projector"><a href="#surface-projector"><span class="num" aria-hidden="true">05</span>Why does a projector accompany the magnetic phase?</a></h2>
+<p>The flux four-brane carries a \(U(1)\) connection \(A_1\). Write \(F_2\) for its curvature and \(\mathcal F_2=F_2-B_2\) for the gauge invariant combination. The odd-degree \(F_i\) below are Ramond–Ramond field strengths. With the gravitational term omitted as in equation (3.4), the five-form entering the action is</p>
+<p>\[
+F_5+F_3\cup\mathcal F_2+
+\tfrac12 F_1\cup\mathcal F_2\cup\mathcal F_2.
+\]</p>
+<p>Both free and torsion classes can occur on this same boundary. If the curve lattice has rank \(r\) and the canonical class has divisibility \(g\), then the two-cycle group has rank \(r-1\) and the three-cycle group has an additional torsion summand \(\mathbb Z_g\). For the two rulings above, \(g=2\). An integral intersection with a torsion summand must vanish, since multiplying it by the torsion order gives zero in the integers. This explains why the continuous charge measurement selects the free part even on a boundary with torsion.</p>
+<p>Replace integration over \(\Lambda_3\) by integration over the whole boundary against the Poincaré dual \(u_{2,\Lambda}\). Choose generators \(u_{3,n}\) for the free three-classes and put \(\lambda_n=\int_{\partial X}u_{2,\Lambda}\cup u_{3,n}\). These are the curve intersections just computed. The terms of internal degree three in \(F_5\) and \(F_3\) leave, respectively, two-forms \(G^{(5)}_{2,n}\) and scalars \(G^{(3)}_{0,n}\) on the external support. The reduction gives the exponent</p>
+<p>\[
+2\pi i\eta\sum_n\lambda_n\int_{\Sigma_2}
+\left(G^{(5)}_{2,n}+G^{(3)}_{0,n}(F_2-B_2)\right).
+\]</p>
+<p>We can now read off which terms depend on the integration variable \(A_1\). Those independent of it give an invertible background phase. The term containing \(F_2\) requires a sum over gauge fluxes on the surface. Each flux sector contributes a character of the scalar background. Averaging the characters projects onto the sectors that survive this sum. In the normalization of the paper,</p>
+<p>\[
+U_\eta=U_\eta^{\mathrm{inv}}U_\eta^{\mathrm{cond}},\qquad
+(U_\eta^{\mathrm{cond}})^2=U_\eta^{\mathrm{cond}}.
+\]</p>
+<p>This is a condensation operator, an instance of <a href="https://arxiv.org/abs/2204.02407">higher gauging as described by Roumpedakis, Seifnashri and Shao</a>. Measuring only the phase on a monopole in a trivial background would miss the kernel of this projection.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=12">§3.2, equations (3.15)–(3.20), pp. 11–12</a></p>
+</section>
+<section aria-labelledby="bubble-crossing">
+<h2 id="bubble-crossing"><a href="#bubble-crossing"><span class="num" aria-hidden="true">06</span>What is created when a D5 bubble crosses the measuring surface?</a></h2>
+<p>Resolve the monopole core so that we can distinguish its interior from its exterior. In a spatial slice the core occupies a ball. Its wall is a D5-brane wrapping the internal three-chain. Place the measuring sphere just outside this wall and let the wall expand. At the crossing, the D5 and the flux four-brane share a spatial two-sphere.</p>
+<p>The linking calculation is simplest after suppressing this common angular dependence. The remaining directions are time, the radial coordinate of the spatial ball and the six internal coordinates. In these eight dimensions the D5 occupies time times \(\Gamma\), while the flux four-brane occupies \(\Lambda_3\) at a specified time and radius. Their dimensions add to seven. The Ramond–Ramond three-form sourced by the D5 measures their linking through its period on the three-cycle of the fluxbrane.</p>
+<p>That period changes by a unit in a transverse crossing with unit intersection. The dual gauge field on the fluxbrane and the bulk potential \(C_2\) enter in a globally defined difference. Applying Stokes’ theorem to this difference converts the change in the bulk period into a source for the worldvolume gauge field. This is the fluxbrane analogue of <a href="https://arxiv.org/abs/hep-th/9611230">Hanany–Witten brane creation</a>.</p>
+<p>The source is the endpoint of a fundamental flux two-brane. Restoring the sphere, the new object spans \(\Sigma_2\times I\), where the radial interval \(I\) runs from one brane to the other. In the orientation of equation (3.23) its action is</p>
+<p>\[
+S_{\mathrm{created}}=-2\pi i\eta\int_{\Sigma_2\times I}H_3.
+\]</p>
+<p>The new coupling involves the Neveu–Schwarz flux. The Ramond–Ramond period determined when this additional topological sector had to appear.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=13">§3.3, equations (3.21)–(3.23), pp. 12–13, and Figure 3, p. 15</a></p>
+</section>
+<section aria-labelledby="unwinding">
+<h2 id="unwinding"><a href="#unwinding"><span class="num" aria-hidden="true">07</span>When can the monopole unwind, and how is confinement detected?</a></h2>
+<p>Embed the local geometry in a compact Calabi–Yau threefold \(Y\). The decisive question is what happens to \(\alpha\) under inclusion. If it remains nontrivial, the wrapped flux tube can be stable. In the example of interest the cycle is locally stable and satisfies</p>
+<p>\[
+0\ne[\alpha]\in H_2(S),\qquad \partial\Gamma_Y=\alpha
+\]</p>
+<p>for a three-chain in the compact space. This condition also removes a source of a Stückelberg mass for the four-dimensional gauge field. Integrals of closed bulk forms on the bounding cycle vanish, eliminating the corresponding coupling to bulk Ramond–Ramond fields.</p>
+<p>The local and compact limits thus assign different status to the same monopole. In the noncompact limit its three-chain reaches infinity and the worldline is an external probe of formally infinite mass. At finite compact volume that chain has a finite cost. The configuration can be treated as a particle for observations on timescales short compared with its lifetime.</p>
+<p>The D5 can unwind along \(\Gamma_Y\). Charge conservation requires attention to background flux. With the convention of footnote 18 one needs \(\int_{\Gamma_Y}H_3=1\) for the final D3 charge to vanish. An increase in the area of the two-cycle along the decay path can separate its local minimum from its eventual collapse. Verlinde’s bubble nucleation estimate depends exponentially on the wall tension and the vacuum energy difference. The topology permits the decay, while the compactification controls its lifetime and can introduce competing channels.</p>
+<p>Follow a sphere of fixed radius adiabatically. At early times it encloses the core and measures magnetic charge. Once the bubble has expanded beyond the sphere, the operator can shrink inside the new phase. The crossing leaves the flux two-brane just described. The loss of the magnetic measurement in the interior is interpreted as screening by a monopole condensate and confinement of electric degrees of freedom. This argument compares the two phases without computing the real-time wall trajectory.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=14">§3.4, Figures 2–3 and footnotes 18–20, pp. 13–15</a></p>
+</section>
+<section aria-labelledby="other-embeddings">
+<h2 id="other-embeddings"><a href="#other-embeddings"><span class="num" aria-hidden="true">08</span>Other embeddings and open questions</a></h2>
+<p>Suppose the first multiple of the local cycle that bounds in the compact space is \(n\alpha\), with \(n&gt;1\). A character insensitive to a change of charge by \(n\) units obeys \(n\eta=0\) modulo one. This leaves a candidate \(\mathbb Z_n\) subgroup of the magnetic one-form symmetry. Section 4 suggests partial confinement in such an embedding. An explicit compact geometry and a check of the available decay channels would be needed to establish that phase. The fate of the configuration during infall into a black hole is another question left open.</p>
+<p>The <a href="../../research/branes/index.html#free-charges">free-cycle intersection prescription</a> has uses independent of the monopole. In <a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a> (§6.3), the common boundary of two elliptic threefold patches carries free classes from the elliptic fiber and the restricted zero section. Flux four-branes wrapped on them implement continuous symmetry operators of different dimensions. One can then follow both classes as the patches are glued.</p>
+<p>A different source of continuous charges appears in <a href="../2501.17911/index.html">Metric Isometries, Holography, and Continuous Symmetry Operators</a> (§3). There a Kaluza–Klein gauge field measures momentum around a circle. Its flux lifts to a fibration in which transport rotates the internal space. The <a href="../../research/holography/index.html#rotations">isometry construction</a> explains how the continuously variable parameter can enter through a metric monodromy. In the monopole problem it enters through the Wess–Zumino curvature of a wrapped brane.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2305.09665v1#page=16">§4, scope of the proposal and possible extensions, pp. 15–16</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2305.09665v1">arXiv:2305.09665v1</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2209.03343/index.html">The Branes Behind Generalized Symmetry Operators</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Hao Y. Zhang · <a href="https://arxiv.org/abs/2209.03343">arXiv:2209.03343</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/9512077">Branes within Branes</a><br>Michael R. Douglas · <a href="https://arxiv.org/abs/hep-th/9512077">arXiv:hep-th/9512077</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0611069">On Metastable Branes and a New Type of Magnetic Monopole</a><br>Herman Verlinde · <a href="https://arxiv.org/abs/hep-th/0611069">arXiv:hep-th/0611069</a></li>
+<li><a href="https://arxiv.org/abs/2204.02407">Higher Gauging and Non-invertible Condensation Defects</a><br>Konstantinos Roumpedakis, Sahand Seifnashri, Shu-Heng Shao · <a href="https://arxiv.org/abs/2204.02407">arXiv:2204.02407</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/9611230">Type IIB Superstrings, BPS Monopoles, And Three-Dimensional Gauge Dynamics</a><br>Amihay Hanany, Edward Witten · <a href="https://arxiv.org/abs/hep-th/9611230">arXiv:hep-th/9611230</a></li>
+<li><a href="../2307.13027/index.html">Generalized Symmetries, Gravity, and the Swampland</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2307.13027">arXiv:2307.13027</a></li>
+<li><a href="../2501.17911/index.html">Metric Isometries, Holography, and Continuous Symmetry Operators</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2501.17911">arXiv:2501.17911</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres. <cite>Fluxbranes, Generalized Symmetries, and Verlinde&#39;s Metastable Monopole</cite>. Physical Review D <strong>109</strong> (4), 046007 (2024). <a href="https://doi.org/10.1103/PhysRevD.109.046007">10.1103/PhysRevD.109.046007</a></p>
+<div class="citebar"><a href="2305.09665.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Cvetic:2023plv,
+    author = {Cveti{\v{c}}, Mirjam and Heckman, Jonathan J. and H{\&#34;u}bner, Max and Torres, Ethan},
+    title = &#34;{Fluxbranes, generalized symmetries, and Verlinde{\textquoteright}s metastable monopole}&#34;,
+    eprint = &#34;2305.09665&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    doi = &#34;10.1103/PhysRevD.109.046007&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;109&#34;,
+    number = &#34;4&#34;,
+    pages = &#34;046007&#34;,
+    year = &#34;2024&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2660284">INSPIRE</a> · First submitted <time datetime="2023-05-16">16 May 2023</time> · Published online <time datetime="2024-02-08">8 February 2024</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

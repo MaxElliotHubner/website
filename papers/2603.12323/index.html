@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On the SymTFTs of Finite Non-Abelian Symmetries | Max Hübner</title>
+<meta name="description" content="How a three-dimensional SymTFT retains the order of finite symmetry operations, with explicit dyon fusion in S₃ and a quaternion commutator on attached surfaces.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2603.12323/">
+<meta name="citation_title" content="On the SymTFTs of Finite Non-Abelian Symmetries">
+<meta name="citation_author" content="Oren Bergman">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Daniele Migliorati">
+<meta name="citation_author" content="Xingyang Yu">
+<meta name="citation_author" content="Hao Y. Zhang">
+<meta name="citation_publication_date" content="2026/03/12">
+<meta name="citation_arxiv_id" content="2603.12323">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2603.12323">
+<meta name="citation_language" content="en">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2603.12323/#article", "@type": "ScholarlyArticle", "abstract": "The $(D+1)$-dimensional symmetry topological field theory (SymTFT$_{D+1}$) of a $D$-dimensional absolute quantum field theory (QFT$_D$) provides a topological characterization of symmetry data. In this framework, the SymTFT comes equipped with a physical boundary specifying a relative QFT, and a topological boundary which specifies the global form of symmetries. In general, there need not be a unique bulk theory which encodes this information but it is often helpful to have a more manifest presentation of symmetries in terms of bulk degrees of freedom. For the case of a finite non-Abelian symmetry group $G$, the bulk SymTFT may be described by a Dijkgraaf-Witten TFT with gauge group $G$. This makes manifest the ``electric\u0027\u0027 presentation of the symmetry data but can obscure some of the magnetic data as well as non-Abelian structure present in the absolute QFT$_D$ such as symmetry operators which cannot fully detach from the topological boundary. We address these issues for 3D SymTFTs by constructing discrete BF-like theory Lagrangians for finite groups which admit a presentation as an extension by a finite Abelian group and a finite (possibly non-Abelian) group. This enables us to give a streamlined approach to reconstructing the fusion rules of the accompanying Drinfeld center, but also allows us to construct surface-attaching non-genuine line operators associated directly with non-Abelian group elements rather than just their conjugacy classes. We also sketch how our treatment generalizes to higher-dimensional SymTFTs.", "author": [{"@type": "Person", "name": "Oren Bergman"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Daniele Migliorati"}, {"@type": "Person", "name": "Xingyang Yu"}, {"@type": "Person", "name": "Hao Y. Zhang"}], "datePublished": "2026-03-12", "description": "How a three-dimensional SymTFT retains the order of finite symmetry operations, with explicit dyon fusion in S₃ and a quaternion commutator on attached surfaces.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2603.12323v2", "encodingFormat": "application/pdf"}, "headline": "On the SymTFTs of Finite Non-Abelian Symmetries", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2603.12323"}], "inLanguage": "en", "name": "On the SymTFTs of Finite Non-Abelian Symmetries", "sameAs": ["https://arxiv.org/abs/2603.12323", "https://inspirehep.net/literature/3129127"], "url": "https://www.max-hubner.com/papers/2603.12323/", "version": "arXiv:2603.12323v2"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#boundary-order"><span aria-hidden="true">01</span>Boundary order</a>
+<a href="#bundle-lifts"><span aria-hidden="true">02</span>Lifting flat bundles</a>
+<a href="#finite-fourier-sum"><span aria-hidden="true">03</span>Magnetic variables</a>
+<a href="#three-cycle-dyon"><span aria-hidden="true">04</span>Three-cycle dyons</a>
+<a href="#quaternion-sheets"><span aria-hidden="true">05</span>Quaternion multiplication</a>
+<a href="#continuum-constraint"><span aria-hidden="true">06</span>Differential forms</a>
+<a href="#surface-composition"><span aria-hidden="true">07</span>Composing surfaces</a>
+<a href="#orbifold-extension"><span aria-hidden="true">08</span>Orbifold symmetry</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/symtft/index.html#group-2603.12323">Symmetry theories and interfaces</a></nav>
+<article>
+<header>
+<h1>On the SymTFTs of Finite Non-Abelian Symmetries</h1>
+<p class="authors">Oren Bergman, Jonathan J. Heckman, Max Hübner, Daniele Migliorati, Xingyang Yu, Hao Y. Zhang</p>
+<p class="journal">Preprint · 12 March 2026</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2603.12323">arXiv:2603.12323</a>
+<a href="https://arxiv.org/pdf/2603.12323v2">PDF · v2</a>
+<a href="https://inspirehep.net/literature/3129127">INSPIRE</a>
+<a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">In two dimensions the order of two symmetry lines can matter. In three dimensions one can braid two genuine bulk lines past one another. Oren Bergman, Jonathan J. Heckman, Max Hübner, Daniele Migliorati, Xingyang Yu and Hao Y. Zhang show how a three-dimensional symmetry topological field theory retains the order of multiplication by keeping the surfaces attached to certain lines. For the quaternion group, interchanging two such configurations inserts a central Wilson line. The calculation uses a discrete action that makes magnetic variables explicit for a finite Abelian normal subgroup. The authors also compute dyon fusion for the permutation group S₃, test a differential form description and recover a finite Heisenberg group from a type IIB coupling.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#boundary-order">Where does the order of two symmetry operations go in the bulk?</a></li><li><a href="#bundle-lifts">How does a group extension change the flatness equation?</a></li><li><a href="#finite-fourier-sum">How can one introduce a magnetic variable for a non-Abelian gauge theory?</a></li><li><a href="#three-cycle-dyon">Which channels occur when a three-cycle dyon fuses with itself?</a></li><li><a href="#quaternion-sheets">How does exchanging two attached lines produce a central Wilson line?</a></li><li><a href="#continuum-constraint">When does a differential form action reproduce the finite group?</a></li><li><a href="#surface-composition">How is conjugation recorded when two surfaces are composed?</a></li><li><a href="#orbifold-extension">How does a five-dimensional coupling recover the orbifold symmetry?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2603.12323v2">arXiv:2603.12323v2</a> · <time datetime="2026-04-20">20 April 2026</time></p>
+<p>The $(D+1)$-dimensional symmetry topological field theory (SymTFT$_{D+1}$) of a $D$-dimensional absolute quantum field theory (QFT$_D$) provides a topological characterization of symmetry data. In this framework, the SymTFT comes equipped with a physical boundary specifying a relative QFT, and a topological boundary which specifies the global form of symmetries. In general, there need not be a unique bulk theory which encodes this information but it is often helpful to have a more manifest presentation of symmetries in terms of bulk degrees of freedom. For the case of a finite non-Abelian symmetry group $G$, the bulk SymTFT may be described by a Dijkgraaf-Witten TFT with gauge group $G$. This makes manifest the ``electric&#39;&#39; presentation of the symmetry data but can obscure some of the magnetic data as well as non-Abelian structure present in the absolute QFT$_D$ such as symmetry operators which cannot fully detach from the topological boundary. We address these issues for 3D SymTFTs by constructing discrete BF-like theory Lagrangians for finite groups which admit a presentation as an extension by a finite Abelian group and a finite (possibly non-Abelian) group. This enables us to give a streamlined approach to reconstructing the fusion rules of the accompanying Drinfeld center, but also allows us to construct surface-attaching non-genuine line operators associated directly with non-Abelian group elements rather than just their conjugacy classes. We also sketch how our treatment generalizes to higher-dimensional SymTFTs.</p>
+</section>
+<section aria-labelledby="boundary-order">
+<h2 id="boundary-order"><a href="#boundary-order"><span class="num" aria-hidden="true">01</span>Where does the order of two symmetry operations go in the bulk?</a></h2>
+<p>Act on a two-dimensional theory first by a three-cycle \(r\) and then by a transposition \(s\) in \(S_3\). Reversing the operations changes the result since \(sr=r^{-1}s\). One can see the order by drawing the symmetry lines on a strip. Moving one line past the other requires specifying what happens at their intersection.</p>
+<p>In a symmetry topological field theory (SymTFT) we introduce an additional direction. The physical boundary supports the relative quantum field theory. The topological boundary specifies how its symmetry is realized. Bringing the boundaries together gives an absolute theory. In the three-dimensional interior two genuine lines \(X,Y\) can be exchanged by a braiding isomorphism \(X\otimes Y\simeq Y\otimes X\). This makes their fusion ring commutative. The braiding itself can still contain nontrivial information.</p>
+<p>The distinction is already visible in a finite gauge theory. A holonomy based at a point changes by conjugation under a gauge transformation there. A vortex specified by the holonomy of a small linking circle therefore carries a conjugacy class as its magnetic label. The three transpositions of \(S_3\) have the same class. The discussion of <a href="https://arxiv.org/abs/2006.10052">topological operators in discrete gauge theories by Rudelius and Shao</a> provides a useful setting for this distinction.</p>
+<p>Now choose a Dirichlet boundary condition fixing the background. Across a symmetry line that condition jumps by a specific \(g\in G\). Fold the boundary near the jump as in figure 5. The displaced line \(O_g\) bounds a surface \(B_g\) running back to a junction \(J_g\) on the boundary. An exchange that looks unobstructed for two lines can take one through the surface of the other. The resulting configuration retains the order. The earlier <a href="../2401.09538/index.html">holographic analysis of a non-Abelian symmetry operator</a> raised the related question of how a boundary dressing can retain a particular group element.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=5">§1, figures 1–3, pp. 3–5</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=11">§2.1, equations (2.5)–(2.9), p. 9</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=22">§3.1.2, figure 5, pp. 20–21</a></p>
+</section>
+<section aria-labelledby="bundle-lifts">
+<h2 id="bundle-lifts"><a href="#bundle-lifts"><span class="num" aria-hidden="true">02</span>How does a group extension change the flatness equation?</a></h2>
+<p>In Dijkgraaf–Witten theory we sum over flat finite-group bundles. On an ordered triangle of a triangulated three-manifold \(X\) this means \(g_{ij}g_{jk}=g_{ik}\). A three-cocycle \(\omega\) can supply an additional weight for each tetrahedron. We first take this weight to be trivial. The non-Abelian multiplication of the edge variables remains essential even then.</p>
+<p>Suppose \(G\) fits into an extension \(1\to M\to G\to A\to1\), where \(M\) is finite Abelian and \(A\) can be non-Abelian. Choose a representative \(s(a)\) of each quotient element, with \(s(1)=1\). Write \(g=m s(a)\) and use additive notation for \(M\). Conjugation by \(s(a)\) defines \(\alpha_a\) on \(M\). The discrepancy between \(s(a)s(b)\) and \(s(ab)\) defines \(\beta(a,b)\in M\). Multiplication is</p>
+<p>\[
+(m,a)(m',b)
+=\big(m+\alpha_a(m')+\beta(a,b),ab\big).
+\]</p>
+<p>Associativity makes \(\beta\) a two-cocycle with the indicated action on the coefficients. Changing the section changes it by a twisted coboundary. This cocycle describes the group itself and is present independently of a Dijkgraaf–Witten twist.</p>
+<p>On a triangle the quotient obeys \(a_{ij}a_{jk}=a_{ik}\). The remaining equation is</p>
+<p>\[
+\begin{aligned}
+(\delta_\alpha m)_{ijk}
+ &amp;=m_{ij}+\alpha_{a_{ij}}(m_{jk})-m_{ik},\\
+\delta_\alpha m+a^*\beta &amp;=0 .
+\end{aligned}
+\]</p>
+<p>Thus a flat quotient connection lifts only when the pulled-back class vanishes in twisted cohomology. If a lift exists, subtracting two solutions gives an ordinary cocycle with these local coefficients. Two familiar cases separate the mechanisms. For a semidirect product choose a homomorphic section so that \(\beta=0\). For a central extension the action is trivial, yet \(m\) may have a nonzero coboundary fixed by \(a\).</p>
+<p>For a concrete lift take \(G=\mathbb Z_4\), \(M=\{0,2\}\) and \(A=\mathbb Z_2\). Choose \(s(1)=1\) in additive notation. On a triangle with \(a_{ij}=a_{jk}=1\) the long edge has \(a_{ik}=0\). The two short lifts sum to two. Their mismatch with \(s(0)=0\) is the nonzero kernel element, so \(\beta(1,1)=1\) in binary coordinates. Even when the short edges have vanishing kernel coordinates, flatness forces the long one to have kernel coordinate one. This is the cyclic extension used to change variables for the symmetries of a square.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=16">§§3–3.1, equations (3.1)–(3.12), pp. 14–16</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=61">Appendix A, equations (A.1)–(A.14), pp. 59–61</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=39">§3.4, equations (3.94)–(3.98), pp. 37–38</a></p>
+</section>
+<section aria-labelledby="finite-fourier-sum">
+<h2 id="finite-fourier-sum"><a href="#finite-fourier-sum"><span class="num" aria-hidden="true">03</span>How can one introduce a magnetic variable for a non-Abelian gauge theory?</a></h2>
+<p>A Wilson loop has a direct expression in the flat-bundle sum. Evaluate a character of \(G\) on the ordered holonomy. A magnetic insertion is usually specified by removing its support and prescribing the holonomy around it. The extension lets us write a class of magnetic insertions directly in terms of a second field.</p>
+<p>For a finite Abelian group, character orthogonality turns a constraint into a sum. For example, with \(x\in\mathbb Z_n\),</p>
+<p>\[
+\frac1n\sum_{j=0}^{n-1}e^{2\pi i jx/n}
+=\begin{cases}1&amp;x=0,\\0&amp;x\ne0.\end{cases}
+\]</p>
+<p>Apply this identity to the curvature constraint for \(m\). The multiplier \(\widehat m\) takes values in the character group of \(M\), with the dual transport law. In three dimensions it is again a one-cochain. Suppressing overall normalization, the resulting discrete BF weight pairs a multiplier with the twisted curvature,</p>
+<p>\[
+\exp\!\left(2\pi i\int_X
+\langle\widehat m,\delta_\alpha m+a^*\beta\rangle_M\right).
+\]</p>
+<p>Summing over the multiplier gives back flatness. Summing over \(m\) instead imposes the adjoint cocycle equation on \(\widehat m\), leaving the coupling to \(\beta\). The quotient connection is generally kept flat throughout. Allowing arbitrary quotient cochains would require addressing the failure of the twisted curvature to transform covariantly off shell.</p>
+<p>To construct a vortex, transport the dual labels to a common base point before adding them. Sum the resulting phases over a quotient orbit and project onto trivial quotient holonomy along the loop in the constructions of §3.1.1. The orbit sum removes the dependence on the frame. Inserting the vortex shifts the curvature constraint by a source supported on its line. A linking Wilson loop then evaluates a character on that flux. Vortices that require nontrivial quotient flux still need separate input in this presentation.</p>
+<p>Once a pure vortex is available, how much more is needed to obtain the dyons? Fix its flux representative \(g\). Fusing with a Wilson line restricts the electric representation to \(C_G(g)\). Given any desired irreducible representation of this centralizer, induce it to \(G\) and choose an irreducible summand. Frobenius reciprocity guarantees that the restriction of this summand contains the desired representation. Hence the Wilson lines together with the pure vortices generate every dyon as a fusion channel in the untwisted theory.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=14">§2.2, equations (2.22)–(2.24), pp. 12–13</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=18">§§3.1–3.1.1, equations (3.14)–(3.36), pp. 16–20</a></p>
+</section>
+<section aria-labelledby="three-cycle-dyon">
+<h2 id="three-cycle-dyon"><a href="#three-cycle-dyon"><span class="num" aria-hidden="true">04</span>Which channels occur when a three-cycle dyon fuses with itself?</a></h2>
+<p>For \(S_3=\mathbb Z_3\rtimes\mathbb Z_2\) the quotient acts by inversion. In the untwisted theory a simple genuine line carries a flux class \([g]\) and an irreducible representation of the centralizer \(C_G(g)\). Fixing a representative of the flux leaves precisely this group of gauge transformations acting on its electric label. The quantum dimension is the size of the class times the dimension of that representation.</p>
+<table>
+<thead><tr><th>Flux</th><th>Centralizer</th><th>Simple lines</th><th>Dimensions</th></tr></thead>
+<tbody>
+<tr><td>Identity</td><td>\(S_3\)</td><td>3</td><td>1, 1, 2</td></tr>
+<tr><td>Three-cycle</td><td>\(\mathbb Z_3\)</td><td>3</td><td>2, 2, 2</td></tr>
+<tr><td>Transposition</td><td>\(\mathbb Z_2\)</td><td>2</td><td>3, 3</td></tr>
+</tbody>
+</table>
+<p>The squared dimensions sum to \(36=|S_3|^2\). The cochain expressions in table 2 give the first six lines directly. The last two have transposition flux, visible in the quotient. One specifies the pure vortex by a defect boundary condition and obtains its partner by fusing with the electric sign representation. The remaining fusion coefficients can be found from linking data via the Verlinde formula.</p>
+<p>For a direct calculation take \(\omega=e^{2\pi i/3}\), now denoting a character value. Let \(P\) project onto trivial quotient holonomy. Write \(z\) for the product of the unit electric and magnetic phases of the kernel on this sector. Then \(z^3=1\). Inversion exchanges \(z\) and \(z^{-1}\), giving the dyon \(D_\omega=P(z+z^{-1})\). Its square is</p>
+<p>\[
+D_\omega^2=P(z^2+2+z^{-2})=D_\omega+2P.
+\]</p>
+<p>The sign Wilson line is \(+1\) on the trivial quotient sector and \(-1\) on the other. Thus \(2P=\mathbf1+\mathrm{sgn}\), giving the decomposition</p>
+<p>\[
+D_\omega^{\otimes2}\simeq\mathbf1\oplus\mathrm{sgn}\oplus D_\omega .
+\]</p>
+<p>The dimensions add to four. For comparison, two pure transposition vortices fuse to the vacuum, the two-dimensional electric representation and all three lines of three-cycle flux. The total dimension is \(1+2+3\cdot2=9\), as required. The fluxes have a simple explanation. Two equal transpositions multiply to the identity, and two different transpositions multiply to a three-cycle. Resolving their electric labels is the additional information in (3.57).</p>
+<p>Inversion pairs nonzero labels in the same way for odd dihedral groups. For even order of the rotation subgroup its element of order two is fixed, requiring a separate treatment of stabilizers.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=26">§§3.2.1–3.2.2, tables 1–2 and equations (3.50)–(3.65), pp. 24–28</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=65">Appendix C, fusion tables, pp. 63–65</a></p>
+</section>
+<section aria-labelledby="quaternion-sheets">
+<h2 id="quaternion-sheets"><a href="#quaternion-sheets"><span class="num" aria-hidden="true">05</span>How does exchanging two attached lines produce a central Wilson line?</a></h2>
+<p>The quaternion group \(Q_8\) is a central extension of \(\mathbb Z_2^2\) by \(\mathbb Z_2\). Write \(a,b\) for the two quotient fields and \(m\) for the central field. In the presentation of (3.76) all three have dual multipliers. The interaction contains \(\widehat m\cup a\cup b\) together with terms involving half the coboundaries of lifted cochains. A useful check on the extension is to set one quotient field to zero. The cubic term then drops out, but one half-coboundary remains. The subgroup lying above either binary factor is cyclic of order four. A lift of its generator has nontrivial square, just as in the triangle example. The mixed term is needed to see the order of the two different lifts. The role of cubic interactions in Abelian gauge field presentations was studied by <a href="https://arxiv.org/abs/1608.05393">He, Zheng and von Keyserlingk</a>.</p>
+<p>The group has two singleton conjugacy classes with centralizer \(Q_8\) and three classes with cyclic centralizer of order four. Hence there are \(2\cdot5+3\cdot4=22\) simple genuine bulk lines. To see the eight group elements individually, consider instead the operators of (3.84). One is</p>
+<p>\[
+U_{\widehat a}(S)=
+\exp\!\left(\pi i\int_{\partial S}\widehat a\right)
+\exp\!\left(\pi i\int_S
+  \big(\widehat m\cup b+\tfrac12\delta\widehat m\big)\right).
+\]</p>
+<p>Exchange \(a,b\) for the second operator. The surface term accompanies the line because its dual field is not closed on its own. On squaring, terms with integral coefficients give trivial phases. The half-coboundary leaves the boundary Wilson line \(W_{\widehat m}=\exp(\pi i\int_{\partial S}\widehat m)\).</p>
+<p>The order dependence comes from a different term. In figure 6 a line containing \(\widehat a\) passes through a sheet containing \(\widehat m\cup a\). Since \(a\) and \(\widehat a\) are canonically conjugate, moving the factors past one another leaves an insertion of \(\widehat m\) along the line. In the prescribed geometry,</p>
+<p>\[
+\begin{aligned}
+U_{\widehat a}^2=U_{\widehat b}^2 &amp;=W_{\widehat m},\\
+U_{\widehat a}U_{\widehat b}&amp;=U_{\widehat b}U_{\widehat a}W_{\widehat m}.
+\end{aligned}
+\]</p>
+<p>The central line squares to one. The relations give \(xy=yx\,x^2\) and \((xy)^2=x^2=y^2\). In the square symmetry group \(D_4\), Appendix E finds a related exchange factor but both chosen reflections square to the identity. The squares distinguish the two extensions.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=33">§3.3.1, equations (3.74)–(3.93), figure 6 and tables 3–4, pp. 31–37</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=71">Appendix E, equations (E.1)–(E.8), pp. 69–70</a></p>
+</section>
+<section aria-labelledby="continuum-constraint">
+<h2 id="continuum-constraint"><a href="#continuum-constraint"><span class="num" aria-hidden="true">06</span>When does a differential form action reproduce the finite group?</a></h2>
+<p>The square symmetry group has two useful presentations. The rotation subgroup gives \(D_4=\mathbb Z_4\rtimes\mathbb Z_2\). Quotienting instead by the central half-turn gives an extension of \(\mathbb Z_2^2\) by \(\mathbb Z_2\). To pass between them, decompose the order-four field as \(m=2m_F+s(m_B)\), with \(m_F,m_B\) valued in \(\mathbb Z_2\), and do the same for its dual. A lift of the nonzero class can be one or three. Changing lifts shifts the remaining binary fields. One presentation obtained this way has a cubic term \(a\cup b\cup c\) alongside three BF pairs.</p>
+<p>For a general cyclic semidirect product \(\mathbb Z_n\rtimes\mathbb Z_k\) we also examine an action with four differential form fields. Covariantizing a derivative introduces a coupling \(q\). Canonical quantization gives the conjugation rule</p>
+<p>\[
+\widehat V^{\,r}\widehat U^{\,s}\widehat V^{-r}
+=\widehat U^{\,s(1+r q/k)} .
+\]</p>
+<p>Set \(u=q/k\). The exponent requires integral \(u\). Conjugating twice by \(\widehat V\) multiplies the exponent by \((1+u)^2\), while conjugating once by its square gives \(1+2u\). Agreement requires \(u^2=0\bmod n\). Invertibility requires \(\gcd(n,1+u)=1\), and the quotient generator’s \(k\)-th power requires \(ku=q=0\bmod n\).</p>
+<p>The operator test is needed even after varying the action. In (4.18) gauge transformations of the covariantized equations contain extra terms proportional to other field equations. To use these expressions in an insertion we impose constraints on the relevant cycles of its supporting surface. The projected operators of (4.20)–(4.21) then transform covariantly. For the charged kernel operators one further restricts gauge transformations on their support by a Dirichlet condition. This is the continuum counterpart of keeping track of the surface used in folding the boundary.</p>
+<p>For inversion take \(u=-2\). The square test passes for \(n=4\) and fails for \(n=3\). Thus the action (4.34) works for \(D_4\), while this ansatz misses \(S_3\). The discrete formulation described both. These checks constrain the proposed field content and its conjugation law. Introducing more fields through successive extensions can change which differential form descriptions are available.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=39">§3.4, equations (3.94)–(3.106), pp. 37–39</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=43">§4, equation (4.10) and notes 22–23, pp. 41–42</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=46">§§4.1–4.2, equations (4.18)–(4.34), pp. 44–48</a></p>
+</section>
+<section aria-labelledby="surface-composition">
+<h2 id="surface-composition"><a href="#surface-composition"><span class="num" aria-hidden="true">07</span>How is conjugation recorded when two surfaces are composed?</a></h2>
+<p>For the untwisted theory write \(\mathcal C=\mathrm{Vec}_G\), the category of \(G\)-graded vector spaces. A line free to move through the bulk carries coherent rules for passing other lines. Such objects form the Drinfeld center \(Z(\mathcal C)\). A topological boundary condition specifies which combinations of these lines condense. Appendix D lists examples of the corresponding Lagrangian algebras, following the framework of <a href="https://arxiv.org/abs/1603.04650">Davydov and Simmons</a>. Already for \(S_3\) the canonical electric and magnetic choices give different boundary categories, \(\mathrm{Vec}_{S_3}\) and \(\mathrm{Rep}(S_3)\).</p>
+<p>To include surfaces, one has to record actions from both sides. A surface is described by a bimodule category, a line between two surfaces by a bimodule functor and a junction by a natural transformation. The trivial surface is the regular bimodule. Its bimodule endofunctors recover the center. For a functor out of the regular bimodule, the image of the unit must be equipped with compatibility data for the two actions.</p>
+<p>In §5.2 we propose a description with the right action twisted by conjugation. For a simple label \(m_k\) on \(\mathcal M_g\) take</p>
+<p>\[
+x\triangleright m_k\triangleleft y=m_{xkgyg^{-1}}.
+\]</p>
+<p>The relative tensor product identifies a right action on the first factor with a left action on the second. Moving a label through both twists applies \(\operatorname{Ad}_g\circ\operatorname{Ad}_h=\operatorname{Ad}_{gh}\), giving</p>
+<p>\[
+\mathcal M_g\boxtimes_{\mathrm{Vec}_G}\mathcal M_h\simeq\mathcal M_{gh}.
+\]</p>
+<p>The proposal keeps the distinguished attachment along with the specified actions. In particular, multiplying \(g\) by a central element leaves its conjugation action unchanged. The surface equivalence class alone cannot distinguish every group element. The <a href="../2505.23887/index.html">earlier discussion of Wigner functions</a> gives another example where a symmetry operator can remain attached after crossing a wall. The calculation here specifies an ordered composition for the <a href="../../research/symtft/index.html#noncommuting">surface and line configurations</a>.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=15">§2.2, equations (2.25)–(2.26), p. 13</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=52">§§5.1–5.2, figure 7, tables 5–6 and note 26, pp. 50–53</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=69">Appendix D, table 12, p. 67</a></p>
+</section>
+<section aria-labelledby="orbifold-extension">
+<h2 id="orbifold-extension"><a href="#orbifold-extension"><span class="num" aria-hidden="true">08</span>How does a five-dimensional coupling recover the orbifold symmetry?</a></h2>
+<p>In a bulk of dimension \(d\) the multiplier for a two-cochain constraint has degree \(d-2\). Section 6 extends the construction when the Dijkgraaf–Witten cocycle is pulled back from the quotient. In four dimensions the dual field is a two-cochain. Its transport together with the quotient connection gives a two-group description with trivial Postnikov class and potentially nontrivial action. The surface holonomy used in (6.6) requires a trivial quotient bundle on that surface. The operator enforces this by projecting on the holonomies of fundamental group generators.</p>
+<p>A five-dimensional example comes from D3-branes probing \(\mathbb C^3/\mathbb Z_3\). The link \(S^5/\mathbb Z_3\) has order-three torsion in cohomological degrees two and four. The type IIB coupling involving \(C_4,H_3,F_3\) yields the cubic term studied in <a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a>. In the cyclic torsion sector of Appendix F we assume a SymTFT spacetime without torsion. Including the conjugate BF pairs, the relevant interaction and the constraint from varying \(e_3\) are</p>
+<p>\[
+S_{\mathrm{cubic}}=\frac{2\pi i}{3}\int e_3\cup b_1\cup c_1,\qquad
+\delta e_1=b_1\cup c_1\pmod3 .
+\]</p>
+<p>The two quotient generators lift to elements whose commutator generates the central \(\mathbb Z_3\). This recovers the finite Heisenberg group \(\Delta_{27}\) of <a href="https://arxiv.org/abs/hep-th/9811048">Gukov, Rangamani and Witten</a>. As they explain after (2.5), when the brane number is coprime to three this central generator also lies in the connected symmetry group, modulo gauge transformations.</p>
+<p>The coupling supplies a central extension. A geometric origin for a nontrivial action on the kernel, such as inversion in \(S_3\), remains an open direction. Reduction in the presence of <a href="../../research/holography/index.html#rotations">isometries of the internal geometry</a> offers a setting in which to investigate it.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2603.12323v2#page=56">§§6–7, equations (6.1)–(6.8) and outlook, pp. 54–58</a> · <a href="https://arxiv.org/pdf/2603.12323v2#page=73">Appendix F, equations (F.2)–(F.12) and note 30, pp. 71–73</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2603.12323v2">arXiv:2603.12323v2</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/2006.10052">Topological Operators and Completeness of Spectrum in Discrete Gauge Theories</a><br>Tom Rudelius, Shu-Heng Shao · <a href="https://arxiv.org/abs/2006.10052">arXiv:2006.10052</a></li>
+<li><a href="../2401.09538/index.html">On the Holographic Dual of a Topological Symmetry Operator</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2401.09538">arXiv:2401.09538</a></li>
+<li><a href="https://arxiv.org/abs/1608.05393">Field Theories for Gauged Symmetry Protected Topological Phases: Abelian Gauge Theories with non-Abelian Quasiparticles</a><br>Huan He, Yunqin Zheng, Curt von Keyserlingk · <a href="https://arxiv.org/abs/1608.05393">arXiv:1608.05393</a></li>
+<li><a href="https://arxiv.org/abs/1603.04650">On Lagrangian algebras in group-theoretical braided fusion categories</a><br>Alexei Davydov, Darren Simmons · <a href="https://arxiv.org/abs/1603.04650">arXiv:1603.04650</a></li>
+<li><a href="../2505.23887/index.html">Symmetry Theories, Wigner&#39;s Function, Compactification, and Holography</a><br>Jonathan J. Heckman, Max Hübner, Chitraang Murdia · <a href="https://arxiv.org/abs/2505.23887">arXiv:2505.23887</a></li>
+<li><a href="../2212.09743/index.html">Top Down Approach to Topological Duality Defects</a><br>Jonathan J. Heckman, Max Hübner, Ethan Torres, Xingyang Yu, Hao Y. Zhang · <a href="https://arxiv.org/abs/2212.09743">arXiv:2212.09743</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/9811048">Dibaryons, Branes, And Strings In AdS Orbifold Models</a><br>Sergei Gukov, Mukund Rangamani, Edward Witten · <a href="https://arxiv.org/abs/hep-th/9811048">arXiv:hep-th/9811048</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Oren Bergman, Jonathan J. Heckman, Max Hübner, Daniele Migliorati, Xingyang Yu, Hao Y. Zhang. <cite>On the SymTFTs of Finite Non-Abelian Symmetries</cite>. <a href="https://arxiv.org/abs/2603.12323">arXiv:2603.12323</a> (2026).</p>
+<div class="citebar"><a href="2603.12323.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Bergman:2026lnz,
+    author = {Bergman, Oren and Heckman, Jonathan J. and H{\&#34;u}bner, Max and Migliorati, Daniele and Yu, Xingyang and Zhang, Hao Y.},
+    title = &#34;{On the SymTFTs of Finite Non-Abelian Symmetries}&#34;,
+    eprint = &#34;2603.12323&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    month = &#34;3&#34;,
+    year = &#34;2026&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/3129127">INSPIRE</a> · First submitted <time datetime="2026-03-12">12 March 2026</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

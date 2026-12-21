@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cornering Relative Symmetry Theories | Max Hübner</title>
+<meta name="description" content="A seven-dimensional symmetry theory distinguishes intrinsic lines of a five-dimensional orbifold theory from flavor defects and reveals an extended anomaly pairing.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2408.12600/">
+<meta name="citation_title" content="Cornering Relative Symmetry Theories">
+<meta name="citation_author" content="Mirjam Cvetič">
+<meta name="citation_author" content="Ron Donagi">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Ethan Torres">
+<meta name="citation_publication_date" content="2025/04/21">
+<meta name="citation_arxiv_id" content="2408.12600">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2408.12600">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/PhysRevD.111.085026">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="111">
+<meta name="citation_issue" content="8">
+<meta name="citation_firstpage" content="085026">
+<meta name="citation_online_date" content="2025/04/21">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2408.12600/#article", "@type": "ScholarlyArticle", "abstract": "The symmetry data of a $d$-dimensional quantum field theory (QFT) can often be captured in terms of a higher-dimensional symmetry topological field theory (SymTFT). In top down (i.e., stringy) realizations of this structure, the QFT in question is localized in a higher-dimensional bulk. In many cases of interest, however, the associated $(d+1)$-dimensional bulk is not fully gapped and one must instead consider a filtration of theories to reach a gapped bulk in $D = d+m$ dimensions. Overall, this leads us to a nested structure of relative symmetry theories which descend to coupled edge modes, with the original QFT degrees of freedom localized at a corner of this $D$-dimensional bulk system. We present a bottom up characterization of this structure and also show how it naturally arises in a number of string-based constructions of QFTs with both finite and continuous symmetries.", "author": [{"@type": "Person", "name": "Mirjam Cvetič"}, {"@type": "Person", "name": "Ron Donagi"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Ethan Torres"}], "datePublished": "2025-04-21", "description": "A seven-dimensional symmetry theory distinguishes intrinsic lines of a five-dimensional orbifold theory from flavor defects and reveals an extended anomaly pairing.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2408.12600v1", "encodingFormat": "application/pdf"}, "headline": "Cornering Relative Symmetry Theories", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2408.12600"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/PhysRevD.111.085026"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2025", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "111"}, "issueNumber": "8"}, "name": "Cornering Relative Symmetry Theories", "pagination": "085026", "sameAs": ["https://arxiv.org/abs/2408.12600", "https://inspirehep.net/literature/2820701", "https://doi.org/10.1103/PhysRevD.111.085026"], "url": "https://www.max-hubner.com/papers/2408.12600/", "version": "arXiv:2408.12600v1"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#gapless-symmetry-theory"><span aria-hidden="true">01</span>Gapless modes</a>
+<a href="#second-interval"><span aria-hidden="true">02</span>The second interval</a>
+<a href="#orbifold-geometry"><span aria-hidden="true">03</span>Orbifold geometry</a>
+<a href="#intrinsic-lines"><span aria-hidden="true">04</span>Intrinsic lines</a>
+<a href="#boundary-maps"><span aria-hidden="true">05</span>Boundary maps</a>
+<a href="#flavor-extension"><span aria-hidden="true">06</span>Flavor and 2-groups</a>
+<a href="#extended-triple-product"><span aria-hidden="true">07</span>The triple product</a>
+<a href="#chiral-inflow"><span aria-hidden="true">08</span>Chiral inflow</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/symtft/index.html#group-2408.12600">Symmetry theories and interfaces</a></nav>
+<article>
+<header>
+<h1>Cornering Relative Symmetry Theories</h1>
+<p class="authors">Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner, Ethan Torres</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>111</strong> (8), 085026 (2025)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2408.12600">arXiv:2408.12600</a>
+<a href="https://arxiv.org/pdf/2408.12600v1">PDF · v1</a>
+<a href="https://inspirehep.net/literature/2820701">INSPIRE</a>
+<a href="https://doi.org/10.1103/PhysRevD.111.085026">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A five-dimensional theory with a one-form symmetry of order n can have an anomaly pairing whose third entry takes values in a group of order 2n. Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner and Ethan Torres derive this pairing for a family of M-theory orbifolds. The extra backgrounds keep track of a continuous flavor sector extending away from the singular point. The authors place the five-dimensional theory at a corner of a seven-dimensional topological theory, with flavor dynamics on an adjacent six-dimensional edge. This construction distinguishes defects confined to the corner from those that can move into the flavor sector. In a separate model it accounts for gauge anomaly inflow to a four-dimensional chiral fermion along two different edges.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#gapless-symmetry-theory">Why can a symmetry theory have gapless modes?</a></li><li><a href="#second-interval">How does a second interval turn a boundary into a corner?</a></li><li><a href="#orbifold-geometry">Where are the two directions in the orbifold geometry?</a></li><li><a href="#intrinsic-lines">Why does excision seem to double the number of line charges?</a></li><li><a href="#boundary-maps">Which symmetry backgrounds remain independent of the bulk?</a></li><li><a href="#flavor-extension">When does the flavor symmetry mix with the one-form symmetry?</a></li><li><a href="#extended-triple-product">What can an extended anomaly pairing detect?</a></li><li><a href="#chiral-inflow">How does anomaly inflow reach a four-dimensional fermion?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2408.12600v1">arXiv:2408.12600v1</a> · <time datetime="2024-08-22">22 August 2024</time></p>
+<p>The symmetry data of a $d$-dimensional quantum field theory (QFT) can often be captured in terms of a higher-dimensional symmetry topological field theory (SymTFT). In top down (i.e., stringy) realizations of this structure, the QFT in question is localized in a higher-dimensional bulk. In many cases of interest, however, the associated $(d+1)$-dimensional bulk is not fully gapped and one must instead consider a filtration of theories to reach a gapped bulk in $D = d+m$ dimensions. Overall, this leads us to a nested structure of relative symmetry theories which descend to coupled edge modes, with the original QFT degrees of freedom localized at a corner of this $D$-dimensional bulk system. We present a bottom up characterization of this structure and also show how it naturally arises in a number of string-based constructions of QFTs with both finite and continuous symmetries.</p>
+</section>
+<section aria-labelledby="gapless-symmetry-theory">
+<h2 id="gapless-symmetry-theory"><a href="#gapless-symmetry-theory"><span class="num" aria-hidden="true">01</span>Why can a symmetry theory have gapless modes?</a></h2>
+<p>A finite symmetry often admits a description on an interval. One end carries a relative field theory \(T_d\), which prepares a state. The other end carries a boundary condition \(B_d\) specifying its global form. When the intervening symmetry topological field theory (SymTFT) is gapped and topological, the overlap \(\langle B_d\mid T_d\rangle\) is independent of the length of the interval. Varying the length is a particularly useful way of comparing descriptions of the same partition function.</p>
+<p>Now suppose a continuous flavor symmetry comes from a stack of branes that extends along the interval. At finite coupling a gauge field propagates on the stack. Its action can contain</p>
+<p>\[
+-\frac{1}{4g(r)^2}\operatorname{Tr}F\wedge *F ,
+\]</p>
+<p>where \(r\) is the interval coordinate. The kinetic term depends on a metric and the effective coupling can vary along the interval. For example, on reducing a gauge theory on circles of varying circumference, integrating the kinetic term around each circle multiplies its coefficient by the local circumference. This occurs in the five-dimensional example below.</p>
+<p>We keep a regulated theory \(S_{d+1}(g)\) while studying its symmetries. The desired limiting description is denoted by</p>
+<p>\[
+S_{d+1}=\lim_{g\to0}S_{d+1}(g).
+\]</p>
+<p>Taking a weak coupling limit can leave free fields, and a choice of boundary conditions can itself retain metric dependence. In lower dimensions a gauge theory can also become strongly coupled in the infrared. It is therefore useful to determine which topological data of the regulated system survive before taking the limit. The question concerns the symmetry of a field theory which already has boundaries.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=10">§2.1, equations (2.1)–(2.5) and note 7, pp. 9–11</a></p>
+</section>
+<section aria-labelledby="second-interval">
+<h2 id="second-interval"><a href="#second-interval"><span class="num" aria-hidden="true">02</span>How does a second interval turn a boundary into a corner?</a></h2>
+<p>First take a region of \(S_{d+1}(g)\) far from either end. Treat it as a quantum field theory in its own right. We can then present this theory by two boundaries \(B_{d+1}\) and \(T_{d+1}\) of a symmetry theory \(S_{d+2}\). In the examples the former boundary carries the gapped sector. The latter supports gapless fields of the flavor theory. This division of the degrees of freedom can depend on the presentation.</p>
+<p>Restoring the original ends requires a little more care. Equation (2.6) opens the second interval only in the interior of the first one. At each end of the opened region three theories meet, namely the original regulated system and the two new boundaries. These are junctions of the kind introduced in <a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a>. A junction could itself carry fields. In the examples considered here these junctions are trivial, so one can shrink the short remaining segments of the first interval and identify the original end theories with the corners.</p>
+<p>Locally near \(T_d\) the geometry now has two transverse half-lines. Along one edge the flavor degrees of freedom enrich the Neumann boundary condition of the bulk. Along the other, the relative symmetry theory \(B_{d+1}\) has fields constrained by that same bulk. The original theory \(T_d\) is a boundary of both edges. A defect that ends there may have reached the corner along either edge.</p>
+<p>This is the reason for distinguishing a <a href="../../research/symtft/index.html#corner">relative symmetry theory</a> from an autonomous topological theory in \(d+1\) dimensions. One can ask which operators of the edge have an intrinsic meaning and which require an extension into \(S_{d+2}\). The answer depends on boundary conditions in two directions.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=8">Figure 1, p. 7</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=13">§§2.1–2.3, equations (2.6)–(2.15) and figures 2–4, pp. 12–20</a></p>
+</section>
+<section aria-labelledby="orbifold-geometry">
+<h2 id="orbifold-geometry"><a href="#orbifold-geometry"><span class="num" aria-hidden="true">03</span>Where are the two directions in the orbifold geometry?</a></h2>
+<p>Consider M-theory on \(X=\mathbb C^3/\mathbb Z_{2n}\), \(n\geq2\). For a primitive root \(\omega=\exp(2\pi i/(2n))\), the action is generated by</p>
+<p>\[
+(z_1,z_2,z_3)\longmapsto
+(\omega z_1,\omega z_2,\omega^{2n-2}z_3).
+\]</p>
+<p>The \(n\)-th power of the generator reverses the first two coordinates and fixes the third. A generic point of the third axis consequently has transverse geometry \(\mathbb C^2/\mathbb Z_2\). The origin has the full stabilizer. The five-dimensional superconformal field theory is localized at this enhancement of the singularity. Along the axis the \(A_1\) singularity supports seven-dimensional super Yang–Mills theory with algebra \(\mathfrak{su}(2)\).</p>
+<p>The two interval coordinates of a neighborhood of the singular locus may be taken to be</p>
+<p>\[
+r=|z_3|^2,\qquad x_\perp=|z_1|^2+|z_2|^2.
+\]</p>
+<p>One measures distance along the flavor locus, the other transverse to it. Reducing the seven-dimensional gauge theory on the angular circle of \(\mathbb C/\mathbb Z_n\) leaves a six-dimensional theory on the half-line times five-dimensional spacetime. The normal geometry has monodromy around this circle. Section 4.1 relates the associated background to a Ramond–Ramond holonomy in the type IIA description.</p>
+<p>This geometry also explains what happens to the angular directions. Over a point with both coordinates positive one finds a lens space fibered over the angular circle. At \(r=0\) the circle collapses. The entire orbifold group now acts on the two remaining complex coordinates, giving a lens space of order \(2n\) in place of the generic transverse lens space of order two. This exceptional fiber is a deformation retract of the excised link.</p>
+<p>To identify the two topological reductions take the link \(P=S^5/\mathbb Z_{2n}\). Excise an open tube around the singular circle \(K\), leaving \(Y\), denoted by \(\partial X^\circ\) in the paper. Its boundary \(W=\partial Y\) is a bundle over \(K\) with fiber \(S^3/\mathbb Z_2\). Reducing on this closed four-manifold yields the seven-dimensional bulk. Reducing on the five-manifold \(Y\) gives the six-dimensional relative edge. Their dimensions follow directly by subtracting the respective internal dimensions from eleven.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=35">§3.1, equations (3.19)–(3.22) and figures 11–12, pp. 34–36</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=48">§3.3, equation (3.57), p. 47</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=62">§4.1, equations (4.4)–(4.7), pp. 61–62</a></p>
+</section>
+<section aria-labelledby="intrinsic-lines">
+<h2 id="intrinsic-lines"><a href="#intrinsic-lines"><span class="num" aria-hidden="true">04</span>Why does excision seem to double the number of line charges?</a></h2>
+<p>An M2-brane wrapped on the cone over a one-cycle gives a line in five dimensions. The singular link has \(H_1(P)=\mathbb Z_n\), in accord with the <a href="https://arxiv.org/abs/2201.08372">orbifold defect group analysis of Del Zotto, Heckman, Meynet, Moscrop and Zhang</a>. But the smooth complement gives \(H_1(Y)=\mathbb Z_{2n}\). To identify the extra lines, ask which of these cycles can move onto the flavor brane.</p>
+<p>With the generators of §3.2 the inclusion of the tube boundary induces</p>
+<p>\[
+D_1:\mathbb Z\oplus\mathbb Z_2\longrightarrow\mathbb Z_{2n},
+\qquad (f,t)\longmapsto f+nt .
+\]</p>
+<p>The free generator follows the base circle. Its image alone generates the target, so taking the cokernel of this entire map would discard every line. The brane construction also requires a cycle that bounds in the appropriate transverse geometry. The torsion fiber supplies such a cycle. The base circle survives on the flavor locus and cannot be filled in the same way. The subgroup of lines which can move off the corner this way is therefore generated by \(n\).</p>
+<p>In the electric polarization the intrinsic charges are \(\mathbb Z_{2n}/\langle n\rangle\). A line of charge one repeated \(n\) times is neutral at the corner but can still be a flavor line. This gives a physical account of the <a href="../../research/geometry/index.html#excision">change in first homology on restoring the singular circle</a>.</p>
+<p>There is a complementary effect for higher-dimensional defects. A cycle of \(W\) which bounds a chain in \(Y\) allows a brane to terminate on that chain. Its boundary can appear as a genuine corner defect even though it bounds a larger object from the perspective of the flavor theory. The mixed surface sector in equation (3.35) has order two.</p>
+<p>One can see the order directly from the relative sequence in degree three. A generator of \(H_3(Y,W)=\mathbb Z_{2n}\) has boundary the nonzero class of \(H_2(W)=\mathbb Z_2\). Two copies have zero boundary and come from a closed cycle in \(Y\). The odd classes therefore distinguish a possible termination of a flavor defect, while the even classes can be represented without that boundary.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=38">§3.2, equations (3.24)–(3.35) and figures 13–14, pp. 37–40</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=57">§3.4.2, equations (3.77)–(3.82), pp. 56–58</a></p>
+</section>
+<section aria-labelledby="boundary-maps">
+<h2 id="boundary-maps"><a href="#boundary-maps"><span class="num" aria-hidden="true">05</span>Which symmetry backgrounds remain independent of the bulk?</a></h2>
+<p>To reduce a field strength on \(Y\) we use both absolute and relative cohomology. A relative class comes with a trivialization at the boundary. Forgetting the trivialization can give an absolute class already present in the expansion. Counting independent fields in both groups would then count the same mode twice.</p>
+<p>The long exact sequence of the pair supplies the necessary identifications. A portion of it reads</p>
+<p>\[
+H^{k-1}(W)\xrightarrow{\delta}H^k(Y,W)
+\xrightarrow{j}H^k(Y)\xrightarrow{i^*}H^k(W).
+\]</p>
+<p>The restriction \(i^*\) equates tangential components of fields of the same degree. The connecting homomorphism \(\delta\) increases the internal degree by one. At fixed total degree the coefficient in spacetime consequently loses one index. Contracting the bulk field with the normal vector before restriction implements precisely this boundary condition. The remaining intrinsic fields are associated with</p>
+<p>\[
+\operatorname{im}j=\ker i^*
+\simeq H^k(Y,W)/\operatorname{im}\delta .
+\]</p>
+<p>In degree two the absolute group is cyclic of order \(2n\) and restriction to the flavor group of order two is reduction modulo two. Hence the independent two-form backgrounds for the one-form symmetry correspond to the even elements of the extended group. This realizes \(\mathbb Z_n\) as a subgroup.</p>
+<p>The Dirac pairing provides a check of the distinction between subgroup and quotient. The extended pairing of electric lines and magnetic surfaces is \(-ab/(2n)\) modulo one. Replacing the electric label \(a\) by \(a+n\) changes the answer by \(-b/2\). It descends to the quotient precisely for even \(b=2c\), where the result is \(-ac/n\). A polarization selects a maximal mutually local collection of defects, subject to the terminations already permitted on the adjacent edge. The calculation identifies the pairing on which to make this choice.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=43">§3.3.1, equations (3.37)–(3.49), pp. 42–44</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=55">§3.4.2, equations (3.69)–(3.79), pp. 54–56</a></p>
+</section>
+<section aria-labelledby="flavor-extension">
+<h2 id="flavor-extension"><a href="#flavor-extension"><span class="num" aria-hidden="true">06</span>When does the flavor symmetry mix with the one-form symmetry?</a></h2>
+<p>In the example at hand the simply connected cover of the non-Abelian flavor group is \(SU(2)\). The flavor group acting on local operators is \(SO(3)\), setting aside possible mixing with R-symmetry and the tangent bundle. The center of the cover has order two. It is the quotient in the exact sequence of backgrounds, written here in additive finite-group conventions.</p>
+<p>\[
+0\longrightarrow\mathbb Z_n\xrightarrow{\times2}\mathbb Z_{2n}
+\xrightarrow{\bmod\,2}\mathbb Z_2\longrightarrow0 .
+\]</p>
+<p>A splitting would send the nonzero element of \(\mathbb Z_2\) to an element of order two that is odd. There is only one possible lift of order two, namely \(n\). For \(n=3\) it works. For \(n=4\) the only element of order two in \(\mathbb Z_8\) is four, and this maps to zero. The sequence splits exactly for odd \(n\), even though all these geometries have the same generic transverse singularity.</p>
+<p>The physical role of the extension becomes apparent on turning on a flavor bundle. The obstruction to lifting an \(SO(3)\) bundle to \(SU(2)\) is its second Stiefel–Whitney class \(w_2\). The connecting homomorphism for the displayed sequence gives the degree-three class \(\beta(w_2)\) with coefficients in \(\mathbb Z_n\). In the even family this is the Postnikov class relating the flavor and one-form backgrounds.</p>
+<p>The <a href="https://arxiv.org/abs/2105.08724">five-dimensional analysis of Apruzzi, Bhardwaj, Oh and Schäfer-Nameki</a> relates the global form of the flavor group to this type of mixing. In our earlier <a href="../2203.10102/index.html">cutting and gluing analysis of orbifolds</a> the extension followed from the topology of the excised link. Here its maps become boundary conditions between fields in adjacent dimensions. More generally, symmetry operators can still split into constituents on crossing a boundary even when the Postnikov class vanishes.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=22">§2.4, symmetry fractionalization, pp. 21–23</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=67">§4.1.2, equations (4.20)–(4.27) and note 21, pp. 66–67</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=72">§4.1.4, figure 19 and note 22, p. 71</a></p>
+</section>
+<section aria-labelledby="extended-triple-product">
+<h2 id="extended-triple-product"><a href="#extended-triple-product"><span class="num" aria-hidden="true">07</span>What can an extended anomaly pairing detect?</a></h2>
+<p>The M-theory Chern–Simons coupling contains a product of three fields. In the reduction the first two internal degree-two classes can be chosen relative to the boundary of \(Y\). Their cup product lies in degree four and can pair by torsion linking with an absolute class of degree two. After taking the quotients in the first two slots, the third slot still admits the whole extended group.</p>
+<p>For the cyclic family, the cup product on two intrinsic generators gives \(2n-2=-2\bmod 2n\) in \(H^4(P)\). Pairing this with the extended generator gives the following trilinear function in the conventions of Appendix A.</p>
+<p>\[
+T:\mathbb Z_n\times\mathbb Z_n\times\mathbb Z_{2n}
+\longrightarrow\mathbb Q/\mathbb Z,\qquad
+T(r,s,t)=\frac{rst}{n}\pmod 1 .
+\]</p>
+<p>Restricting the third argument to the intrinsic symmetry sends \(1\) to \(2\). For \(n=4\) the two values are \(1/4\) and \(1/2\). For \(n=2\) the extended value is still \(1/2\), while the intrinsic value vanishes. Thus even a vanishing intrinsic triple product can coexist with a nontrivial pairing involving a flavor background.</p>
+<p>There is a further distinction between this calculation and an exponentiated action. Multiplication by six on \(\mathbb Q/\mathbb Z\) has a kernel, so the Chern–Simons factor of one sixth cannot be applied unambiguously to a residue class. Section 4.1.4 uses additional information about the pure self-anomaly and its embedding to discuss a coefficient in this family. The later paper <a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a> returns to the extended product in equations (5.31)–(5.34) and studies spectral prescriptions for refining anomaly data on singular links. The trilinear function alone does not select a refinement.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=70">§§4.1.3–4.1.4, equations (4.37)–(4.41), pp. 69–72</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=92">Appendix A.2.2, equations (A.42)–(A.47), p. 91</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=97">Appendix A.3.2, equations (A.66)–(A.68), p. 96</a></p>
+</section>
+<section aria-labelledby="chiral-inflow">
+<h2 id="chiral-inflow"><a href="#chiral-inflow"><span class="num" aria-hidden="true">08</span>How does anomaly inflow reach a four-dimensional fermion?</a></h2>
+<p>Consider the cone over weighted projective space with weights \((N,N,1,1)\). Assuming the conjectured metric of \(G_2\) holonomy, this model of the type studied by <a href="https://arxiv.org/abs/hep-th/0109152">Acharya and Witten</a> supports a chiral multiplet in the fundamental of \(\mathfrak{su}(N)\) at the tip. We can follow <a href="https://arxiv.org/abs/hep-th/0108165">Witten’s anomaly inflow argument</a> through the successive boundaries.</p>
+<p>The six-dimensional bulk has a term proportional to \(\int C_3\cup H_2\cup H_1\). On the relative five-dimensional edge, \(H_2\) restricts to \(F_2\) and the normal component of \(H_1\) gives \(G_0\). Under \(C_3\mapsto C_3+d\Lambda_2\) the bulk variation is a boundary term. The induced variation of the restricted potential \(C'_3\) in the edge coupling to \(F_2 G_0\) cancels it.</p>
+<p>The flavor edge has a separate geometric origin. In type IIA a single D6-brane meets a stack of \(N\) D6-branes. A sphere in the stack linking the intersection carries one unit of Ramond–Ramond two-form flux. Integrating a worldvolume coupling over this sphere produces a level-one five-dimensional Chern–Simons term. In particular the center symmetry one might assign to the simple gauge algebra in isolation is broken. This agrees with the absence of torsion on the closed five-dimensional boundary of the excised weighted projective space.</p>
+<p>Now vary the Abelian connection \(A_1\) on the edges. The relative edge has a term proportional to \(\int A_1 F_2 F_2\). The flavor edge has the coupling</p>
+<p>\[
+\int A_1\wedge\frac{\operatorname{tr}(f_2\wedge f_2)}{8\pi^2},
+\]</p>
+<p>where \(f_2\) is the non-Abelian curvature. The two variations reduce by Stokes’ theorem to the cubic Abelian and mixed \(\mathfrak{su}(N)^2\mathfrak u(1)\) gauge anomalies at their common boundary. This accounts for two contributions to the fermion anomaly through consecutive steps of inflow.</p>
+<p>The flavor edge in this calculation has a gauge theory description. The earlier <a href="../2304.03300/index.html">study of junctions on \(G_2\) orbifolds</a> also gives examples with <a href="../../research/g2/index.html#junction">strongly interacting theories meeting at a point</a>. Identifying the relative symmetry theories of such systems remains open. More generally, termination of the successive interval construction in a fully gapped bulk is a proposal whose required number of steps can depend on the system.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2408.12600v1#page=73">§4.2, equations (4.42)–(4.55) and figure 20, pp. 72–77</a> · <a href="https://arxiv.org/pdf/2408.12600v1#page=78">§5, pp. 77–78</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2408.12600v1">arXiv:2408.12600v1</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2310.12980/index.html">SymTrees and Multi-Sector QFTs</a><br>Florent Baume, Jonathan J. Heckman, Max Hübner, Ethan Torres, Andrew P. Turner, Xingyang Yu · <a href="https://arxiv.org/abs/2310.12980">arXiv:2310.12980</a></li>
+<li><a href="https://arxiv.org/abs/2201.08372">Higher Symmetries of 5d Orbifold SCFTs</a><br>Michele Del Zotto, Jonathan J. Heckman, Shani Nadir Meynet, Robert Moscrop, Hao Y. Zhang · <a href="https://arxiv.org/abs/2201.08372">arXiv:2201.08372</a></li>
+<li><a href="https://arxiv.org/abs/2105.08724">The Global Form of Flavor Symmetries and 2-Group Symmetries in 5d SCFTs</a><br>Fabio Apruzzi, Lakshya Bhardwaj, Jihwan Oh, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2105.08724">arXiv:2105.08724</a></li>
+<li><a href="../2203.10102/index.html">0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</a><br>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a></li>
+<li><a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2512.17906">arXiv:2512.17906</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0109152">Chiral Fermions from Manifolds of $G_2$ Holonomy</a><br>Bobby Acharya, Edward Witten · <a href="https://arxiv.org/abs/hep-th/0109152">arXiv:hep-th/0109152</a></li>
+<li><a href="https://arxiv.org/abs/hep-th/0108165">Anomaly Cancellation On Manifolds Of \(G_2\) Holonomy</a><br>Edward Witten · <a href="https://arxiv.org/abs/hep-th/0108165">arXiv:hep-th/0108165</a></li>
+<li><a href="../2304.03300/index.html">Junctions, Edge Modes, and G₂-Holonomy Orbifolds</a><br>Bobby Samir Acharya, Michele Del Zotto, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2304.03300">arXiv:2304.03300</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner, Ethan Torres. <cite>Cornering Relative Symmetry Theories</cite>. Physical Review D <strong>111</strong> (8), 085026 (2025). <a href="https://doi.org/10.1103/PhysRevD.111.085026">10.1103/PhysRevD.111.085026</a></p>
+<div class="citebar"><a href="2408.12600.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Cvetic:2024dzu,
+    author = {Cveti{\v{c}}, Mirjam and Donagi, Ron and Heckman, Jonathan J. and H{\&#34;u}bner, Max and Torres, Ethan},
+    title = &#34;{Cornering relative symmetry theories}&#34;,
+    eprint = &#34;2408.12600&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    reportNumber = &#34;UPR-1331-TH, CERN-TH-2024-139&#34;,
+    doi = &#34;10.1103/PhysRevD.111.085026&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;111&#34;,
+    number = &#34;8&#34;,
+    pages = &#34;085026&#34;,
+    year = &#34;2025&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2820701">INSPIRE</a> · First submitted <time datetime="2024-08-22">22 August 2024</time> · Published online <time datetime="2025-04-21">21 April 2025</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

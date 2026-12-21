@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds | Max Hübner</title>
+<meta name="description" content="How the topology of a singular M-theory link determines a flavor quotient and when the SO(3) flavor and cyclic one-form symmetries form a nontrivial 2-group.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2203.10102/">
+<meta name="citation_title" content="0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds">
+<meta name="citation_author" content="Mirjam Cvetič">
+<meta name="citation_author" content="Jonathan J. Heckman">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Ethan Torres">
+<meta name="citation_publication_date" content="2022/11/10">
+<meta name="citation_arxiv_id" content="2203.10102">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2203.10102">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.1103/PhysRevD.106.106003">
+<meta name="citation_journal_title" content="Physical Review D">
+<meta name="citation_volume" content="106">
+<meta name="citation_issue" content="10">
+<meta name="citation_firstpage" content="106003">
+<meta name="citation_online_date" content="2022/11/10">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2203.10102/#article", "@type": "ScholarlyArticle", "abstract": "Orbifold singularities of M-theory constitute the building blocks of a broad class of supersymmetric quantum field theories (SQFTs). In this paper we show how the local data of these geometries determines global data on the resulting higher symmetries of these systems. In particular, via a process of cutting and gluing, we show how local orbifold singularities encode the 0-form, 1-form and 2-group symmetries of the resulting SQFTs. Geometrically, this is obtained from the possible singularities which extend to the boundary of the non-compact geometry. The resulting category of boundary conditions then captures these symmetries, and is equivalently specified by the orbifold homology of the boundary geometry. We illustrate these general points in the context of a number of examples, including 5D superconformal field theories engineered via orbifold singularities, 5D gauge theories engineered via singular elliptically fibered Calabi-Yau threefolds, as well as 4D SQCD-like theories engineered via M-theory on non-compact $G_2$ spaces.", "author": [{"@type": "Person", "name": "Mirjam Cvetič"}, {"@type": "Person", "name": "Jonathan J. Heckman"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Ethan Torres"}], "datePublished": "2022-11-10", "description": "How the topology of a singular M-theory link determines a flavor quotient and when the SO(3) flavor and cyclic one-form symmetries form a nontrivial 2-group.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2203.10102v4", "encodingFormat": "application/pdf"}, "headline": "0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2203.10102"}, {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.1103/PhysRevD.106.106003"}], "inLanguage": "en", "isPartOf": {"@type": "PublicationIssue", "datePublished": "2022", "isPartOf": {"@type": "PublicationVolume", "isPartOf": {"@type": "Periodical", "name": "Physical Review D"}, "volumeNumber": "106"}, "issueNumber": "10"}, "name": "0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds", "pagination": "106003", "sameAs": ["https://arxiv.org/abs/2203.10102", "https://inspirehep.net/literature/2055761", "https://doi.org/10.1103/PhysRevD.106.106003"], "url": "https://www.max-hubner.com/papers/2203.10102/", "version": "arXiv:2203.10102v4"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#line-endpoints"><span aria-hidden="true">01</span>Line endpoints</a>
+<a href="#filling-the-link"><span aria-hidden="true">02</span>Filling the link</a>
+<a href="#lifting-backgrounds"><span aria-hidden="true">03</span>Lifting backgrounds</a>
+<a href="#ordinary-and-orbifold"><span aria-hidden="true">04</span>Orbifold homology</a>
+<a href="#one-flavor-circle"><span aria-hidden="true">05</span>The A₁ circle</a>
+<a href="#three-flavor-circles"><span aria-hidden="true">06</span>The T₃ theory</a>
+<a href="#intersecting-flavor-stacks"><span aria-hidden="true">07</span>Intersecting stacks</a>
+<a href="#circle-lifts"><span aria-hidden="true">08</span>Proposed G₂ lifts</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/geometry/index.html#group-2203.10102">Geometric engineering and anomalies</a></nav>
+<article>
+<header>
+<h1>0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</h1>
+<p class="authors">Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres</p>
+<p class="journal"><cite>Physical Review D</cite> <strong>106</strong> (10), 106003 (2022)</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2203.10102">arXiv:2203.10102</a>
+<a href="https://arxiv.org/pdf/2203.10102v4">PDF · v4</a>
+<a href="https://inspirehep.net/literature/2055761">INSPIRE</a>
+<a href="https://doi.org/10.1103/PhysRevD.106.106003">DOI</a><a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">A line operator may end only if its endpoint carries flavor charge. How can we detect this restriction in an M-theory compactification? Mirjam Cvetič, Jonathan J. Heckman, Max Hübner and Ethan Torres propose comparing the first homology of the link at infinity with and without its singular strata. The cycles lost upon restoring these strata determine a central quotient of the localized flavor group. The way these cycles sit inside the group of line charges can tie the flavor and one-form symmetries into a 2-group. For a family of cyclic threefold quotients with a single A₁ circle and flavor group SO(3), this happens precisely when the order of the electric one-form symmetry is even. The paper also tests the construction on elliptic threefolds and proposed G₂ lifts of intersecting D6-branes.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#line-endpoints">How can a line endpoint change the global form of a flavor symmetry?</a></li><li><a href="#filling-the-link">What information is lost on filling a singular circle?</a></li><li><a href="#lifting-backgrounds">What obstructs choosing flavor and one-form backgrounds independently?</a></li><li><a href="#ordinary-and-orbifold">Why do ordinary and orbifold homology give different line charges?</a></li><li><a href="#one-flavor-circle">When does a single A₁ circle lead to a nontrivial 2-group?</a></li><li><a href="#three-flavor-circles">Can the link detect the exceptional flavor symmetry of the T₃ theory?</a></li><li><a href="#intersecting-flavor-stacks">What changes when both intersecting seven-brane stacks supply flavor symmetries?</a></li><li><a href="#circle-lifts">What can we learn about a proposed G₂ lift without knowing its metric?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2203.10102v4">arXiv:2203.10102v4</a> · <time datetime="2023-06-09">9 June 2023</time></p>
+<p>Orbifold singularities of M-theory constitute the building blocks of a broad class of supersymmetric quantum field theories (SQFTs). In this paper we show how the local data of these geometries determines global data on the resulting higher symmetries of these systems. In particular, via a process of cutting and gluing, we show how local orbifold singularities encode the 0-form, 1-form and 2-group symmetries of the resulting SQFTs. Geometrically, this is obtained from the possible singularities which extend to the boundary of the non-compact geometry. The resulting category of boundary conditions then captures these symmetries, and is equivalently specified by the orbifold homology of the boundary geometry. We illustrate these general points in the context of a number of examples, including 5D superconformal field theories engineered via orbifold singularities, 5D gauge theories engineered via singular elliptically fibered Calabi-Yau threefolds, as well as 4D SQCD-like theories engineered via M-theory on non-compact $G_2$ spaces.</p>
+</section>
+<section aria-labelledby="line-endpoints">
+<h2 id="line-endpoints"><a href="#line-endpoints"><span class="num" aria-hidden="true">01</span>How can a line endpoint change the global form of a flavor symmetry?</a></h2>
+<p>Suppose every genuine local operator has integer isospin. A doublet can still occur at the end of a line. To insert it we have to specify the attached line, and the doublet need only furnish a projective representation of the flavor group \(SO(3)\). Including this endpoint among the genuine local operators would lead us to infer a flavor group \(SU(2)\).</p>
+
+<p>In general, let \(\widetilde G\) be a covering flavor group under which the endpoints transform linearly. Write \(C\subset Z(\widetilde G)\) for the central subgroup acting trivially on all genuine local operators. The faithful flavor group is \(G=\widetilde G/C\). To recover \(C\), first identify lines which can be joined by an operator neutral under \(C\). Then allow arbitrary local junctions. A line which becomes equivalent to the trivial line only in the second step carries information about the flavor representation of its endpoint. This distinction underlies the analysis of line operators by <a href="https://arxiv.org/abs/2108.05369">Lee, Ohmori and Tachikawa</a>.</p>
+
+<p>In M-theory on a noncompact space \(X\) with boundary \(Y\), an M2-brane on a relative two-cycle engineers a line. A compact two-cycle gives a particle which can screen it. We choose an electric polarization, retaining mutually local M2 lines. After screening, their finite charges are</p>
+
+<p>\[
+\mathcal A^\vee=\operatorname{Tor}\frac{H_2(X,Y)}{\operatorname{im}H_2(X)}
+\simeq\operatorname{Tor}\ker\!\left[H_1(Y)\longrightarrow H_1(X)\right].
+\]</p>
+
+<p>The superscript \(\vee\) denotes the group of characters into \(U(1)\). Thus \(\mathcal A\) is the electric one-form symmetry. For a cone every boundary cycle contracts in the bulk. It remains to determine which cycles can bound a surface on the boundary itself and which flavor loci such a surface must meet.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=8">§2.1, eqs. (2.1)–(2.10), pp. 7–10</a></p>
+</section>
+<section aria-labelledby="filling-the-link">
+<h2 id="filling-the-link"><a href="#filling-the-link"><span class="num" aria-hidden="true">02</span>What information is lost on filling a singular circle?</a></h2>
+<p>Consider a noncompact family of transverse \(\mathbb C^2/\Gamma_i\) singularities with \(\Gamma_i\subset SU(2)\). The seven-dimensional gauge fields supported there supply an ADE flavor algebra to the theory at the tip. On the link of a threefold cone the family meets the boundary in a circle \(K_i\). A small transverse link of the circle is \(S^3/\Gamma_i\). Its first homology is the abelianization of \(\Gamma_i\), giving the charges under the center of the simply connected ADE group.</p>
+
+<p>Remove the union \(K\) of the flavor loci and write \(Y^\circ=Y\setminus K\). For disjoint loci with the torsion-free first homology assumed in the paper, the tubular neighborhoods \(T(K)\) contribute no torsion in degree one. The Mayer–Vietoris sequence for \(Y^\circ\) and \(T(K)\) lets us follow two maps on torsion,</p>
+
+<p>\[
+\operatorname{Tor}H_1(Y^\circ\cap T(K))
+\xrightarrow{\iota_1}\operatorname{Tor}H_1(Y^\circ)
+\xrightarrow{j_1}\operatorname{Tor}H_1(Y).
+\]</p>
+
+<p>The first map takes a local linking cycle into the full complement. Relations among these cycles, encoded by \(\ker\iota_1\), give the characters of the surviving flavor center \(Z(G)\). The image consists precisely of classes lost when we put the singularities back. A representative of a nonzero class in this image bounds in \(Y\), but every bounding two-chain meets \(K\). An M2-brane using this chain to terminate a line must couple to the localized sector. A flavor singlet endpoint would have allowed the line to end already in the complement.</p>
+
+<p>We therefore propose to identify \(\operatorname{im}\iota_1=\ker j_1\) with \(C^\vee\). In the examples where the boundary torsion contracts in the bulk, the resulting sequence of electric charges reads</p>
+
+<p>\[
+0\longrightarrow C^\vee\longrightarrow\operatorname{Tor}H_1(Y^\circ)
+\longrightarrow\operatorname{Tor}H_1(Y)\longrightarrow0.
+\]</p>
+
+<p>This <a href="../../research/geometry/index.html#excision">excision argument</a> concerns the localized non-Abelian symmetry. We leave aside isometries, additional Abelian and discrete factors, mixing with R-symmetry and possible accidental enhancements.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=12">§2.2, eqs. (2.13)–(2.28) and Fig. 2, pp. 11–15</a></p>
+</section>
+<section aria-labelledby="lifting-backgrounds">
+<h2 id="lifting-backgrounds"><a href="#lifting-backgrounds"><span class="num" aria-hidden="true">03</span>What obstructs choosing flavor and one-form backgrounds independently?</a></h2>
+<p>Two extensions enter this question. The first is fixed by the global form of the flavor symmetry. The second follows by taking characters of the line charges, which reverses the arrows. With \(\widetilde{\mathcal A}=(\operatorname{Tor}H_1(Y^\circ))^\vee\) they are</p>
+
+<p>\[
+1\longrightarrow C\longrightarrow\widetilde G\longrightarrow G\longrightarrow1,
+\qquad
+0\longrightarrow\mathcal A\longrightarrow\widetilde{\mathcal A}
+\longrightarrow C\longrightarrow0.
+\]</p>
+
+<p>Try to lift the transition functions of a flavor bundle to \(\widetilde G\). Their products on triple overlaps can differ from the identity by elements of \(C\). These elements define a degree-two cocycle. Its class is the pullback of the universal lifting obstruction \(w_2\in H^2(BG,C)\). In the example of an \(SO(3)\) bundle this is the second Stiefel–Whitney class.</p>
+
+<p>Now choose a lift of that cocycle to a two-cochain with values in \(\widetilde{\mathcal A}\). Its coboundary projects to zero in \(C\) and so takes values in \(\mathcal A\). Changing the lift adds an \(\mathcal A\)-valued coboundary. This defines the Bockstein of the second extension and gives the Postnikov class</p>
+
+<p>\[
+\mathcal P=\beta(w_2)\in H^3(BG,\mathcal A).
+\]</p>
+
+<p>For a flavor background classified by \(f\), the two-form background \(B\) for the one-form symmetry must trivialize the resulting three-cocycle. In a choice of sign convention its constraint reads \(\delta B=f^*\mathcal P\) at the level of representatives. The connected flavor group acts trivially on the finite coefficients here. A splitting of the second extension supplies a cocycle lift automatically. In the absence of a splitting we can test the obstruction by asking whether \(w_2\) itself lifts in cohomology.</p>
+
+<p>This constraint specifies which background fields one may couple to the theory. Computing an anomaly for those fields is a further question, as explained by <a href="https://arxiv.org/abs/1803.09336">Benini, Córdova and Hsin</a>. For the field-theoretic construction in five-dimensional SCFTs see <a href="https://arxiv.org/abs/2105.08724">Apruzzi, Bhardwaj, Oh and Schäfer-Nameki</a>.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=11">§2.1, eqs. (2.7)–(2.12), pp. 10–11</a> · <a href="https://arxiv.org/pdf/2203.10102v4#page=16">§2.2, eqs. (2.26)–(2.28), p. 15</a></p>
+</section>
+<section aria-labelledby="ordinary-and-orbifold">
+<h2 id="ordinary-and-orbifold"><a href="#ordinary-and-orbifold"><span class="num" aria-hidden="true">04</span>Why do ordinary and orbifold homology give different line charges?</a></h2>
+<p>Take \(Y=S^5/\Gamma\) for a finite subgroup of \(SU(3)\). A loop in the smooth part lifts to a path on the sphere from a point to one of its translates. The complement of the fixed circles upstairs is simply connected, since a spanning disk can be moved off a locus of real codimension four. Recording the translate at the endpoint therefore identifies the fundamental group of \(Y^\circ\) with \(\Gamma\). Abelianization yields</p>
+
+<p>\[
+H_1(Y^\circ)=H_1^{\mathrm{orb}}(Y)=\Gamma_{\mathrm{ab}}.
+\]</p>
+
+<p>The second description retains stabilizers by taking the homology of \(E\Gamma\times_\Gamma S^5\). For the underlying topological space, a loop associated with a stabilizer can contract through the corresponding fixed point. Let \(H\) be the normal subgroup generated by all elements fixing some point of the sphere. A product of such elements need not itself have a fixed point. Armstrong’s theorem, applied to this problem by <a href="https://arxiv.org/abs/2201.08372">Del Zotto, Heckman, Meynet, Moscrop and Zhang</a>, gives</p>
+
+<p>\[
+H_1(Y)=(\Gamma/H)_{\mathrm{ab}}.
+\]</p>
+
+<p>For a cyclic group of order six acting with weights \((1,2,3)\), the last two axes have stabilizers of orders two and three. Together these generate the entire group. The localized flavor group is \(SU(2)/\mathbb Z_2\times SU(3)/\mathbb Z_3\) and there is no electric one-form symmetry. For order twelve and weights \((1,2,9)\), the same stabilizers generate only the even powers of the generator. The flavor quotient is unchanged and a one-form symmetry of order two survives. The order-two element of the original cyclic group lies in the kernel, so the extension does not split.</p>
+
+<p>Dualizing gives a useful test on twists. A character defines an ordinary flat line bundle on the quotient precisely when it is trivial on all stabilizers. The larger set of orbifold twists enters our later study of <a href="../2512.17906/index.html">η-invariants on singular links</a>.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=17">§§2.3–3, eqs. (2.31)–(3.7), pp. 16–19</a> · <a href="https://arxiv.org/pdf/2203.10102v4#page=26">§3.1.3, eqs. (3.28)–(3.36), pp. 25–26</a></p>
+</section>
+<section aria-labelledby="one-flavor-circle">
+<h2 id="one-flavor-circle"><a href="#one-flavor-circle"><span class="num" aria-hidden="true">05</span>When does a single A₁ circle lead to a nontrivial 2-group?</a></h2>
+<p>Let a generator of \(\mathbb Z_{2n}\), with \(n\geq2\), act on three complex coordinates with weights \((1,1,2n-2)\). The element of order two fixes the third axis and acts by a sign on the first two coordinates. This gives a transverse \(A_1\) singularity. Away from the axis we can continuously shrink the third coordinate to zero and normalize the first two to unit length. The resulting quotient is the lens space \(S^3/\mathbb Z_{2n}\).</p>
+
+<p>The small loop linking the flavor circle goes to the unique order-two element of the lens space homology. Restoring the circle gives the sequence of charges</p>
+
+<p>\[
+0\longrightarrow\mathbb Z_2\xrightarrow{1\mapsto n}
+\mathbb Z_{2n}\xrightarrow{\bmod\, n}\mathbb Z_n\longrightarrow0.
+\]</p>
+
+<p>The local center maps injectively, hence \(C=\mathbb Z_2\) and \(G=SO(3)\). For odd \(n\) the class \(1+n\) has order \(n\) and projects to the generator. For even \(n\) both lifts of the generator have order \(2n\). At \(n=2\), for instance, fusing two copies of a generator gives the line which can end on a flavor doublet.</p>
+
+<p>We can check the Postnikov class directly. The dual sequence projects \(\mathbb Z_{2n}\) to \(\mathbb Z_2\) by reduction modulo two. Since \(BSO(3)\) is simply connected with second homology \(\mathbb Z_2\), the universal coefficient theorem gives</p>
+
+<p>\[
+H^2(BSO(3),\mathbb Z_{2n})\simeq
+\operatorname{Hom}(\mathbb Z_2,\mathbb Z_{2n}).
+\]</p>
+
+<p>A nonzero homomorphism sends the generator to \(n\). This reduces to the generator modulo two exactly for odd \(n\). For even \(n\), the universal \(w_2\) has no lift and exactness forces its Bockstein to be nonzero.</p>
+
+<p>In <a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a> the same cyclic example appears as a restriction on background fields where two theories meet. The <a href="../../research/symtft/index.html#corner">description at the corner</a> uses the dual sequence, with the one-form symmetry embedded in the middle group.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=24">§3.1.2, eqs. (3.15)–(3.24) and the order-2n family, pp. 23–24</a></p>
+</section>
+<section aria-labelledby="three-flavor-circles">
+<h2 id="three-flavor-circles"><a href="#three-flavor-circles"><span class="num" aria-hidden="true">06</span>Can the link detect the exceptional flavor symmetry of the T₃ theory?</a></h2>
+<p>The link determines a global form for the manifest subgroup. To see the limitation, consider the action giving the five-dimensional \(T_N\) theory,</p>
+
+<p>\[
+(z_1,z_2,z_3)\longmapsto
+(\omega z_1,\eta z_2,(\omega\eta)^{-1}z_3),
+\qquad \omega^N=\eta^N=1.
+\]</p>
+
+<p>Each coordinate circle supports an \(A_{N-1}\) singularity. The first two stabilizers already generate \(\mathbb Z_N\times\mathbb Z_N\), so the electric one-form symmetry is trivial. The three local center charges map onto the two generators of the complement. Up to choices of orientation the three images are \((1,0)\), \((0,1)\) and \((-1,1)\). Their single independent relation has a unit coefficient on each circle.</p>
+
+<p>After choosing signs so that the relation is diagonal, the subgroup acting trivially on this character consists of triples of center phases whose product is one. Thus the predicted localized group is</p>
+
+<p>\[
+G_{\mathrm{geom}}=\frac{SU(N)^3}{\mathbb Z_N\times\mathbb Z_N}.
+\]</p>
+
+<p>For example, the tensor product of the three fundamental representations descends to this quotient, whereas a single fundamental of one factor does not. This checks the embedding of the quotient group, a piece of information one would miss by counting its order alone.</p>
+
+<p>The result agrees with <a href="https://arxiv.org/abs/2105.08730">Bhardwaj’s analysis of global forms in class S</a> for the four-dimensional theory obtained on a circle. For \(N=3\) the manifest quotient embeds in \(E_6/\mathbb Z_3\), as required by the enhanced symmetry. Deriving the additional conserved currents would require input beyond the topology of the three flavor circles.</p>
+
+<p>The vanishing of the one-form symmetry depends on the action. Take instead \(\mathbb Z_9\times\mathbb Z_3\) with weights \((1,1,7)/9\) and \((0,1,2)/3\). All three stabilizers still have order three. They generate the subgroup of order nine killed by multiplication by three. The quotient has order three, and every lift of its generator has order nine. This gives a non-split extension even though the same three local flavor algebras occur as for \(T_3\).</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=29">§3.1.5, eqs. (3.48)–(3.66), pp. 28–31</a> · <a href="https://arxiv.org/pdf/2203.10102v4#page=68">Appendix B, eqs. (B.15)–(B.19), pp. 67–68</a></p>
+</section>
+<section aria-labelledby="intersecting-flavor-stacks">
+<h2 id="intersecting-flavor-stacks"><a href="#intersecting-flavor-stacks"><span class="num" aria-hidden="true">07</span>What changes when both intersecting seven-brane stacks supply flavor symmetries?</a></h2>
+<p>Take an elliptically fibered Calabi–Yau threefold with section over \(\mathbb C^2\), with split fibers of types \(I_n\) and \(I_m\) along the two axes. In F-theory both stacks of seven-branes extend to infinity. On reducing the six-dimensional theory on a circle we can study the link in M-theory. The axes intersect the base three-sphere in a Hopf link. Removing the two circles leaves a space homotopy equivalent to a two-torus, with one meridian around each stack.</p>
+
+<p>Choose a basis \(a,b\) of fiber one-cycles so that \(a\) vanishes along both stacks. Transport around the two meridians fixes \(a\) and takes \(b\) to \(b+na\) and \(b+ma\), respectively. A cycle and its transported image are homologous in the total space. Thus the same generator \(a\) obeys both \(na=0\) and \(ma=0\). Its order is \(d=\gcd(n,m)\). The class of \(b\) and the two meridians supply free summands.</p>
+
+<p>Each local torsion generator maps onto this common cyclic group. Filling the two tubes removes the entire torsion subgroup, so \(\mathcal A=0\) and \(C^\vee=\mathbb Z_d\). The non-Abelian flavor group is</p>
+
+<p>\[
+G_{\mathrm{nonab}}=\frac{SU(n)\times SU(m)}{\mathbb Z_d}.
+\]</p>
+
+<p>Indeed, the bifundamental in \((\mathbf n,\overline{\mathbf m})\) is invariant under equal center phases. If both components are compact and support gauge fields, the same subgroup acts on unscreened Wilson lines. The <a href="../2203.10022/index.html">calculation with elliptic thimbles</a> explains why compactness changes the interpretation of the common divisor.</p>
+
+<p>For conformal matter between identical ADE factors we likewise obtain a diagonal quotient by the common center. On the partial tensor branch with a chain of \(p-1\) curves of self-intersection \(-2\), the base link is \(S^3/\mathbb Z_p\). Its torsion gives a one-form symmetry of order \(p\). The section lifts the base cycles independently of the fiber, so this extra symmetry does not participate in the flavor extension.</p>
+
+<p>A non-split fiber can change the calculation even when its elliptic monodromy is familiar. For a curve of self-intersection \(-4\) supporting \(\mathfrak{so}(8+2m)\), the flavor fiber is non-split of type \(I_{4m}\). Transport along the flavor locus identifies the surviving fiber cycle with its negative. The resulting order-two relation enters the gluing calculation, which gives \(Sp(2m)/\mathbb Z_2\) for the localized flavor symmetry.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=37">§4.2, eqs. (4.19)–(4.23), pp. 36–37</a> · <a href="https://arxiv.org/pdf/2203.10102v4#page=39">§§4.3.1–4.3.2, eqs. (4.25)–(4.53), pp. 38–42</a> · <a href="https://arxiv.org/pdf/2203.10102v4#page=43">§4.3.3, eqs. (4.54), (4.62), (4.69), pp. 42–44</a></p>
+</section>
+<section aria-labelledby="circle-lifts">
+<h2 id="circle-lifts"><a href="#circle-lifts"><span class="num" aria-hidden="true">08</span>What can we learn about a proposed G₂ lift without knowing its metric?</a></h2>
+<p>Start in type IIA on \(T^*S^3\) with \(N_c\) color D6-branes wrapping the compact three-sphere. Let \(N_f\) flavor D6-branes meet this stack along a circle and reach the boundary along a torus. This engineers vector-like matter in a four-dimensional SQCD-like system. Away from the branes the M-theory lift is a circle bundle. The brane numbers fix its Euler class, so the topology of the proposed lift is accessible even though the existence of a metric of \(G_2\) holonomy remains conjectural.</p>
+
+<p>Removing the flavor torus from \(S^3\times S^2\) leaves two independent two-cycles, a sphere linking the torus and the original sphere of the boundary. In this basis the Gysin map from degree zero to degree two is</p>
+
+<p>\[
+\mathbb Z\longrightarrow\mathbb Z^2,\qquad
+k\longmapsto(kN_f,kN_c).
+\]</p>
+
+<p>Write \(g=\gcd(N_f,N_c)\). Dividing the image generator by \(g\) gives a primitive lattice vector, so the cokernel is \(\mathbb Z\oplus\mathbb Z_g\). The torsion in second cohomology gives the order-\(g\) first homology of the lifted complement. The circle fiber generates this torsion and can already be represented in the lens space linking the flavor stack. Restoring that stack kills the generator. Hence fundamental matter screens the electric one-form symmetry, while the non-Abelian flavor group is \(SU(N_f)/\mathbb Z_g\). A flavor center phase of order dividing \(g\) can be compensated by a color transformation.</p>
+
+<p>Changing the matter representation changes the screening test. For \(\operatorname{Spin}(2N_c)\) with vector matter a spinor Wilson line remains charged. The resulting order-two one-form symmetry participates in a nontrivial 2-group for odd \(N_c\). We also study chiral intersections at opposite poles of the color sphere. Gluing two Acharya–Witten cones reconstructs the topology of that second arrangement.</p>
+
+<p>In <a href="../2304.03300/index.html">Junctions, Edge Modes, and G₂-Holonomy Orbifolds</a> we use the boundary maps to determine <a href="../../research/g2/index.html#endpoints">which combinations of radial lines can end at a junction</a>. A related open question is how the allowed endpoints change along a Higgs branch flow when only some of the flavor branes decouple.</p>
+
+<p class="source"><a href="https://arxiv.org/pdf/2203.10102v4#page=50">§5.2.1, eqs. (5.12)–(5.24), pp. 49–50</a> · <a href="https://arxiv.org/pdf/2203.10102v4#page=52">§§5.2.2–6, pp. 51–58</a> · <a href="https://arxiv.org/pdf/2203.10102v4#page=60">Appendix A, pp. 59–64</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2203.10102v4">arXiv:2203.10102v4</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="https://arxiv.org/abs/2108.05369">Matching higher symmetries across Intriligator-Seiberg duality</a><br>Yasunori Lee, Kantaro Ohmori, Yuji Tachikawa · <a href="https://arxiv.org/abs/2108.05369">arXiv:2108.05369</a></li>
+<li><a href="https://arxiv.org/abs/1803.09336">On 2-Group Global Symmetries and Their Anomalies</a><br>Francesco Benini, Clay Córdova, Po-Shen Hsin · <a href="https://arxiv.org/abs/1803.09336">arXiv:1803.09336</a></li>
+<li><a href="https://arxiv.org/abs/2105.08724">The Global Form of Flavor Symmetries and 2-Group Symmetries in 5d SCFTs</a><br>Fabio Apruzzi, Lakshya Bhardwaj, Jihwan Oh, Sakura Schäfer-Nameki · <a href="https://arxiv.org/abs/2105.08724">arXiv:2105.08724</a></li>
+<li><a href="https://arxiv.org/abs/2201.08372">Higher Symmetries of 5d Orbifold SCFTs</a><br>Michele Del Zotto, Jonathan J. Heckman, Shani Nadir Meynet, Robert Moscrop, Hao Y. Zhang · <a href="https://arxiv.org/abs/2201.08372">arXiv:2201.08372</a></li>
+<li><a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2512.17906">arXiv:2512.17906</a></li>
+<li><a href="../2408.12600/index.html">Cornering Relative Symmetry Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2408.12600">arXiv:2408.12600</a></li>
+<li><a href="https://arxiv.org/abs/2105.08730">Global Form of Flavor Symmetry Groups in 4d N=2 Theories of Class S</a><br>Lakshya Bhardwaj · <a href="https://arxiv.org/abs/2105.08730">arXiv:2105.08730</a></li>
+<li><a href="../2203.10022/index.html">Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations</a><br>Max Hübner, David R. Morrison, Sakura Schäfer-Nameki, Yi-Nan Wang · <a href="https://arxiv.org/abs/2203.10022">arXiv:2203.10022</a></li>
+<li><a href="../2304.03300/index.html">Junctions, Edge Modes, and G₂-Holonomy Orbifolds</a><br>Bobby Samir Acharya, Michele Del Zotto, Jonathan J. Heckman, Max Hübner, Ethan Torres · <a href="https://arxiv.org/abs/2304.03300">arXiv:2304.03300</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Mirjam Cvetič, Jonathan J. Heckman, Max Hübner, Ethan Torres. <cite>0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds</cite>. Physical Review D <strong>106</strong> (10), 106003 (2022). <a href="https://doi.org/10.1103/PhysRevD.106.106003">10.1103/PhysRevD.106.106003</a></p>
+<div class="citebar"><a href="2203.10102.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX from INSPIRE"><code id="bib">@article{Cvetic:2022imb,
+    author = {Cveti{\v{c}}, Mirjam and Heckman, Jonathan J. and H{\&#34;u}bner, Max and Torres, Ethan},
+    title = &#34;{0-form, 1-form, and 2-group symmetries via cutting and gluing of orbifolds}&#34;,
+    eprint = &#34;2203.10102&#34;,
+    archivePrefix = &#34;arXiv&#34;,
+    primaryClass = &#34;hep-th&#34;,
+    reportNumber = &#34;UPR-1317-T, CERN-TH-2022-053&#34;,
+    doi = &#34;10.1103/PhysRevD.106.106003&#34;,
+    journal = &#34;Phys. Rev. D&#34;,
+    volume = &#34;106&#34;,
+    number = &#34;10&#34;,
+    pages = &#34;106003&#34;,
+    year = &#34;2022&#34;
+}</code></pre>
+<p class="by">BibTeX from <a href="https://inspirehep.net/literature/2055761">INSPIRE</a> · First submitted <time datetime="2022-03-18">18 March 2022</time> · Published online <time datetime="2022-11-10">10 November 2022</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>
