@@ -1,0 +1,3386 @@
+[
+  {
+    "id": "q-2611-25012-1",
+    "question": "When does a geometric interpolation carry its own fields?",
+    "answer": "First test which relative classes remain nonzero as absolute classes. Their free or torsion character guides the reduction. A local limit must still establish which modes survive.",
+    "level": "broad",
+    "primary": "2611.25012",
+    "secondary": [
+      "2310.12980"
+    ],
+    "alternatives": [
+      "Which degrees of freedom can live at a bordism interface?"
+    ],
+    "results": [
+      "r-2611-25012-1"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The image of relative cohomology in absolute cohomology distinguishes pure matching, finite topological degrees of freedom and possible gapless modes on a bordism interface.",
+    "source": "§3, (3.3)–(3.10), pp. 22–25",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2611-25012-1"
+  },
+  {
+    "id": "q-2611-25012-2",
+    "question": "Why are the relative and absolute cohomologies not independent bases?",
+    "answer": "A relative class may also represent a nonzero absolute class. The map forgetting the boundary condition identifies the overlap that would be counted twice.",
+    "level": "technical",
+    "primary": "2611.25012",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2611-25012-1"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The image of relative cohomology in absolute cohomology distinguishes pure matching, finite topological degrees of freedom and possible gapless modes on a bordism interface.",
+    "source": "§3, (3.3)–(3.10), pp. 22–25",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2611-25012-2"
+  },
+  {
+    "id": "q-2611-25012-3",
+    "question": "Does every topological cut define a separate physical interface?",
+    "answer": "Separating it requires a limit that isolates the local sector. A decomposition of the manifold alone supplies no such scale hierarchy.",
+    "level": "intermediate",
+    "primary": "2611.25012",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2611-25012-1"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The image of relative cohomology in absolute cohomology distinguishes pure matching, finite topological degrees of freedom and possible gapless modes on a bordism interface.",
+    "source": "§3, (3.3)–(3.10), pp. 22–25",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2611-25012-3"
+  },
+  {
+    "id": "q-2611-25012-4",
+    "question": "How can bulk operators test a modified physical boundary?",
+    "answer": "In the frozen reduction the boundary equation makes the pullback of B₄ exact. There is no analogous equation for C₂, so their surface operators have different endpoint rules.",
+    "level": "intermediate",
+    "primary": "2611.25012",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2611-25012-2"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The frozen example has a modified physical boundary. Bulk B₄ surfaces can terminate while C₂ surfaces cannot. Cutting around the gauge sector separates a topological interface.",
+    "source": "§§5.1–5.2, (5.29), p. 37 and Table 3",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2611-25012-4"
+  },
+  {
+    "id": "q-2611-25012-5",
+    "question": "How can the order-two center of SU(2) coexist with an order-four one-form symmetry?",
+    "answer": "The simply connected group with algebra su(2) has center of order two. In the compactified frozen example a topological sector extends this to order four.",
+    "level": "broad",
+    "primary": "2611.25012",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2611-25012-3"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The mixed term couples the two sectors into an order-four symmetry. Its order-two kernel acts trivially in the electric polarization, while the dual magnetic symmetry acts faithfully.",
+    "source": "§5.3, (5.63)–(5.68), Appendix A",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2611-25012-5"
+  },
+  {
+    "id": "q-2611-25012-6",
+    "question": "Which term detects mixing in the split presentation?",
+    "answer": "In the normalization of equation (5.63) the term E₂ dB₄ / 4 inside the integral couples the gauge and topological sectors.",
+    "level": "technical",
+    "primary": "2611.25012",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2611-25012-3"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The mixed term couples the two sectors into an order-four symmetry. Its order-two kernel acts trivially in the electric polarization, while the dual magnetic symmetry acts faithfully.",
+    "source": "§5.3, (5.63)–(5.68), Appendix A",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2611-25012-6"
+  },
+  {
+    "id": "q-2611-25012-7",
+    "question": "What happens to the trivially acting subgroup after full electric gauging?",
+    "answer": "The magnetic polarization has an order-four three-form symmetry. Its coupling to the gauge sector removes the trivial action that characterized the electric kernel.",
+    "level": "intermediate",
+    "primary": "2611.25012",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2611-25012-3"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The mixed term couples the two sectors into an order-four symmetry. Its order-two kernel acts trivially in the electric polarization, while the dual magnetic symmetry acts faithfully.",
+    "source": "§5.3, (5.63)–(5.68), Appendix A",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2611-25012-7"
+  },
+  {
+    "id": "q-2603-12323-1",
+    "question": "How can a three-dimensional bulk encode noncommuting symmetry operations on its boundary?",
+    "answer": "Freely movable bulk lines have a commutative fusion ring. Ordered multiplication can be detected by keeping track of the surfaces ending on lines. In the quaternion example an exchange inserts a central Wilson line.",
+    "level": "broad",
+    "primary": "2603.12323",
+    "secondary": [
+      "2401.09538"
+    ],
+    "alternatives": [
+      "How is the order of finite group multiplication retained by a SymTFT?"
+    ],
+    "results": [
+      "r-2603-12323-3"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "In the quaternion example two surface-attached operators square to the same central Wilson line. Their order of composition differs by precisely that line.",
+    "source": "§3.3.1, pp. 34–36, (3.84)–(3.93), Fig. 6, Table 4",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-1"
+  },
+  {
+    "id": "q-2603-12323-2",
+    "question": "How does a group extension modify the flatness equation of a finite gauge theory?",
+    "answer": "A section produces a quotient action α and factor set β. Flatness of the total connection requires the α-twisted coboundary of the kernel field to cancel the pullback of β.",
+    "level": "technical",
+    "primary": "2603.12323",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2603-12323-1"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "For a flat quotient connection a, the action of A and an extension cocycle β modify M-valued flatness. A dual cochain imposes the shifted constraint and makes magnetic variables explicit.",
+    "source": "§3.1, pp. 15–17, (3.9)–(3.19), App. A.2",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-2"
+  },
+  {
+    "id": "q-2603-12323-3",
+    "question": "Can one isolate a magnetic field even if the finite gauge group is non-Abelian?",
+    "answer": "For an Abelian normal subgroup, a finite Fourier multiplier imposes the kernel equation. It gives a magnetic variable while the quotient connection can stay flat throughout the calculation.",
+    "level": "intermediate",
+    "primary": "2603.12323",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2603-12323-1"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "For a flat quotient connection a, the action of A and an extension cocycle β modify M-valued flatness. A dual cochain imposes the shifted constraint and makes magnetic variables explicit.",
+    "source": "§3.1, pp. 15–17, (3.9)–(3.19), App. A.2",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-3"
+  },
+  {
+    "id": "q-2603-12323-4",
+    "question": "Why are there eight particle types in the untwisted quantum double of S₃?",
+    "answer": "The identity class has three irreducible representations of its centralizer, the three-cycle class has three and the transposition class two. The last two require additional input in the semidirect product action.",
+    "level": "intermediate",
+    "primary": "2603.12323",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2603-12323-2"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "For S₃ the construction realizes six simple lines directly. The two transposition-flux lines need extra input in this presentation. An order-three flux dyon squares to three summands, including itself.",
+    "source": "§3.2.1, pp. 24–27, Table 2, (3.50)–(3.58), App. C",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-4"
+  },
+  {
+    "id": "q-2603-12323-5",
+    "question": "Which channels appear in the self-fusion of a three-cycle dyon of S₃?",
+    "answer": "For a nontrivial character of the cyclic centralizer, the product contains the vacuum, the electric sign representation and the original dyon. Their dimensions add to four.",
+    "level": "technical",
+    "primary": "2603.12323",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2603-12323-2"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "For S₃ the construction realizes six simple lines directly. The two transposition-flux lines need extra input in this presentation. An order-three flux dyon squares to three summands, including itself.",
+    "source": "§3.2.1, pp. 24–27, Table 2, (3.50)–(3.58), App. C",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-5"
+  },
+  {
+    "id": "q-2603-12323-6",
+    "question": "Can every discrete gauge action be replaced by an action for ordinary differential forms?",
+    "answer": "The proposed continuum ansatz fails for some groups. The cyclic semidirect product test admits the order-eight dihedral example but excludes S₃. Discrete cochains still describe both.",
+    "level": "broad",
+    "primary": "2603.12323",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2603-12323-4"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "The proposed continuous BF description of a cyclic semidirect product requires conjugation exponents to compose consistently. This constrains the square of the shift modulo the kernel order.",
+    "source": "§§4.1–4.2, pp. 46–48, (4.25)–(4.34)",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-6"
+  },
+  {
+    "id": "q-2603-12323-7",
+    "question": "How does conjugation enter the composition of surfaces in the proposed defect dictionary?",
+    "answer": "The right action on a bimodule is twisted by conjugation. Composing two such actions in the relative tensor product gives conjugation by the ordered product, retaining the chosen attachment data.",
+    "level": "technical",
+    "primary": "2603.12323",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2603-12323-5"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "Twisting one bimodule action by conjugation gives a presentation of ordered composition for surface labels and their distinguished attached operators.",
+    "source": "§5.2, pp. 51–53, (5.6)–(5.11), Table 6, footnote 26",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-7"
+  },
+  {
+    "id": "q-2512-17906-1",
+    "question": "What does a quadratic refinement add to the linking form in seven-dimensional Yang–Mills theory?",
+    "answer": "The mixed center and instanton response uses a self-linking phase. For the A-type link its value on the unit charge is −(N−1)/(2N) modulo one. A spin choice matters when a naive division by two is ambiguous.",
+    "level": "intermediate",
+    "primary": "2512.17906",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2512-17906-1"
+    ],
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "reason": "For a unit charge in the A-type seven-dimensional example the difference of twisted and untwisted reduced invariants yields the mixed center and instanton coefficient. As a function of charge it refines the linking pairing.",
+    "source": "§4.1, (4.20)–(4.27), pp. 19–20",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2512-17906-1"
+  },
+  {
+    "id": "q-2512-17906-2",
+    "question": "Can one compute anomalies of a five-dimensional orbifold theory without blowing up the singularity?",
+    "answer": "For isolated Calabi–Yau quotients evaluate reduced twisted Dirac η-invariants on the five-dimensional link. With a fixed generator, two twists separate the pure one-form and mixed gravitational terms up to a common ambiguity.",
+    "level": "broad",
+    "primary": "2512.17906",
+    "secondary": [
+      "2408.12600"
+    ],
+    "alternatives": [
+      "How can the link replace a crepant resolution in computing a 5D anomaly?"
+    ],
+    "results": [
+      "r-2512-17906-2"
+    ],
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "reason": "For a smooth link the twisted Dirac invariant gives the sum of cubic and gravitational anomaly coefficients in a chosen generator. The index fixes the pair up to an opposite shift by a sixth.",
+    "source": "§5.1, (5.2)–(5.9), pp. 24–26, (5.19), p. 29 and Appendix A.1, (A.15)–(A.20), pp. 50–51",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2512-17906-2"
+  },
+  {
+    "id": "q-2512-17906-3",
+    "question": "Why evaluate a spectral invariant at both Q and 2Q?",
+    "answer": "The cubic contribution scales by eight while the linear contribution scales by two. Subtracting twice the first reduced invariant from the second determines six times the cubic coefficient modulo one.",
+    "level": "technical",
+    "primary": "2512.17906",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2512-17906-2"
+    ],
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "reason": "For a smooth link the twisted Dirac invariant gives the sum of cubic and gravitational anomaly coefficients in a chosen generator. The index fixes the pair up to an opposite shift by a sixth.",
+    "source": "§5.1, (5.2)–(5.9), pp. 24–26, (5.19), p. 29 and Appendix A.1, (A.15)–(A.20), pp. 50–51",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2512-17906-3"
+  },
+  {
+    "id": "q-2512-17906-4",
+    "question": "Does a vanishing sum of the two anomaly coefficients imply an anomaly-free theory?",
+    "answer": "No. For the order-five quotient with weights (1,1,3) the sum can vanish for some generators and be nonzero for others. Equation (5.5) shows why the charge dependence matters.",
+    "level": "technical",
+    "primary": "2512.17906",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2512-17906-2"
+    ],
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "reason": "For a smooth link the twisted Dirac invariant gives the sum of cubic and gravitational anomaly coefficients in a chosen generator. The index fixes the pair up to an opposite shift by a sixth.",
+    "source": "§5.1, (5.2)–(5.9), pp. 24–26, (5.19), p. 29 and Appendix A.1, (A.15)–(A.20), pp. 50–51",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2512-17906-4"
+  },
+  {
+    "id": "q-2512-17906-5",
+    "question": "Which twists compute the intrinsic one-form response on a singular quotient link?",
+    "answer": "Take characters trivial on the subgroup generated by the stabilizers. In the cyclic family of order 2n with weights (1,1,2n−2), these have even charge.",
+    "level": "intermediate",
+    "primary": "2512.17906",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2512-17906-3"
+    ],
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "reason": "With fixed circles, ordinary bundles correspond to characters trivial on the stabilizers. The singular-link η prescription for those twists agrees with the resolved calculation in the toric checks.",
+    "source": "§5.2.1, (5.35)–(5.42), Table 2, pp. 33–35. See also §5.3 and Appendix A.2.",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2512-17906-5"
+  },
+  {
+    "id": "q-2512-17906-6",
+    "question": "Where does the mixed coupling to the flavor instanton density originate?",
+    "answer": "The flavor locus supports a seven-dimensional gauge theory. Reducing its Wess–Zumino term pairs the class dual to the support with the internal torsion class of the one-form background.",
+    "level": "technical",
+    "primary": "2512.17906",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2512-17906-4"
+    ],
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "reason": "A Wess–Zumino term localized on a flavor stratum reduces via the link pairing to a coupling between the one-form background and the flavor instanton density.",
+    "source": "§5.2.1, (5.43)–(5.46), pp. 35–36",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2512-17906-6"
+  },
+  {
+    "id": "q-2512-17906-7",
+    "question": "What can an orbifold bundle detect that an ordinary bundle misses?",
+    "answer": "It can retain the action of a stabilizer on the fiber. Its spectral invariant can therefore distinguish additional data on singular strata. The complete interpretation in terms of flavor anomalies remains open.",
+    "level": "broad",
+    "primary": "2512.17906",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2512-17906-5"
+    ],
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "reason": "Allowing all orbifold representations gives additional charge dependence. The interpretation of the unrestricted spectral function in terms of all one-form and flavor anomalies is conjectural.",
+    "source": "§5.2.2, (5.51)–(5.57), pp. 37–38, §5.3, (5.66), p. 43 and §6, (6.4)–(6.5), p. 44",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2512-17906-7"
+  },
+  {
+    "id": "q-2505-23887-1",
+    "question": "Can symmetry data be studied before choosing a global form?",
+    "answer": "The doubled symmetry theory pairs a relative state with its conjugate. A Wigner function then organizes matrix elements over phase space without first selecting one absolute theory.",
+    "level": "broad",
+    "primary": "2505.23887",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2505-23887-2"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "A density operator in the doubled symmetry theory pairs with a boundary symbol on phase space. Unfolding expresses this as a sum of matrix elements with two physical boundaries and an interface insertion.",
+    "source": "§2.4, pp. 6–7, eqs. (2.29)–(2.33) and §§3–3.1, pp. 11–15, eqs. (3.5)–(3.15)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2505-23887-1"
+  },
+  {
+    "id": "q-2505-23887-2",
+    "question": "What is lost by taking an electric marginal of the Wigner function?",
+    "answer": "For a pure state with electric polarization, summing over magnetic labels returns the absolute square of the electric partition function. That marginal alone does not retain its complex phase.",
+    "level": "intermediate",
+    "primary": "2505.23887",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2505-23887-1"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "For one finite conjugate pair the generalized discrete kernel retains the Fourier marginals if the sum of its parameters is a unit modulo N. For a pure relative state these marginals recover squared partition functions when absolute polarizations exist.",
+    "source": "§§2.3–2.5, pp. 6–9, eqs. (2.28), (2.39) and §3, pp. 10–12, eqs. (3.3), (3.11)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2505-23887-2"
+  },
+  {
+    "id": "q-2505-23887-3",
+    "question": "Why does the symmetric discrete Wigner kernel fail at even level?",
+    "answer": "The symmetric choice requires multiplication by two to be invertible modulo the level. At even level the Fourier sum fails to resolve the required delta function. Choosing r = 1 and s = 0 restores that inversion.",
+    "level": "technical",
+    "primary": "2505.23887",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2505-23887-1"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "For one finite conjugate pair the generalized discrete kernel retains the Fourier marginals if the sum of its parameters is a unit modulo N. For a pure relative state these marginals recover squared partition functions when absolute polarizations exist.",
+    "source": "§§2.3–2.5, pp. 6–9, eqs. (2.28), (2.39) and §3, pp. 10–12, eqs. (3.3), (3.11)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2505-23887-3"
+  },
+  {
+    "id": "q-2505-23887-4",
+    "question": "What happens to an operator crossing the interface in the unfolded theory?",
+    "answer": "An insertion can acquire dressing or remain attached to the wall. The symmetry theory treats linking in each matrix element and then sums with the chosen boundary and state weights.",
+    "level": "technical",
+    "primary": "2505.23887",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2505-23887-2"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "A density operator in the doubled symmetry theory pairs with a boundary symbol on phase space. Unfolding expresses this as a sum of matrix elements with two physical boundaries and an interface insertion.",
+    "source": "§2.4, pp. 6–7, eqs. (2.29)–(2.33) and §§3–3.1, pp. 11–15, eqs. (3.5)–(3.15)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2505-23887-4"
+  },
+  {
+    "id": "q-2505-23887-5",
+    "question": "Why is a nonsquare defect-group order important for a six-dimensional theory?",
+    "answer": "A Lagrangian subgroup of a nondegenerately paired finite group must have order equal to the square root of the group order. When that fails, the doubled construction still supplies a scalar pairing.",
+    "level": "intermediate",
+    "primary": "2505.23887",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2505-23887-3"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "For an ADE (2,0) theory, pairing two copies with conjugate orientation gives a doubled partition function with two-form symmetry dual to the defect group, including examples without a Lagrangian subgroup in the original group.",
+    "source": "§3.2, pp. 15–17, eqs. (3.16)–(3.22)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2505-23887-5"
+  },
+  {
+    "id": "q-2505-23887-6",
+    "question": "Can separated regions in a compactification have correlated boundary data?",
+    "answer": "Each local cone can supply an independent relative state while the common geometry fixes a joint boundary state. Tracing out sectors can leave correlations visible in a reduced density matrix.",
+    "level": "broad",
+    "primary": "2505.23887",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2505-23887-4"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "Several local cones prepare a product of relative states. The complementary geometry can correlate their boundary conditions. Partial traces may then leave a mixed state.",
+    "source": "§4.1, pp. 17–19, eqs. (4.1)–(4.4), fig. 5",
+    "url": "https://www.max-hubner.com/research/holography/#q-2505-23887-6"
+  },
+  {
+    "id": "q-2505-23887-7",
+    "question": "Can the two ends of the eternal black hole carry unrelated topological boundary conditions?",
+    "answer": "In the stated thermofield double preparation there is only one Euclidean topological boundary condition. Both Lorentzian ends must glue to it, which sets the amplitude to zero for unequal labels.",
+    "level": "intermediate",
+    "primary": "2505.23887",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2505-23887-5"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "With a single topological boundary condition in the Euclidean preparation of the thermofield double, the Lorentzian path integral vanishes for mismatched left and right topological conditions.",
+    "source": "§§4.2.1–4.2.2, pp. 22–24, eqs. (4.9)–(4.15), fig. 8",
+    "url": "https://www.max-hubner.com/research/holography/#q-2505-23887-7"
+  },
+  {
+    "id": "q-2504-10484-1",
+    "question": "What does an orbifold remember beyond its orbit space?",
+    "answer": "The stabilizers of points label additional sectors. Their fixed loci and centralizer actions enter the proposed link calculation of line charges.",
+    "level": "broad",
+    "primary": "2504.10484",
+    "secondary": [
+      "2404.17639"
+    ],
+    "alternatives": [
+      "Why keep twisted sectors in computing defect groups?"
+    ],
+    "results": [
+      "r-2504-10484-1"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "At zero torsion a proposed exact sequence removes a dual fixed-subgroup contribution from the sum of torsion orbifold homologies in degrees one and three.",
+    "source": "§3.4, (3.42)–(3.45), p. 20",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2504-10484-1"
+  },
+  {
+    "id": "q-2504-10484-2",
+    "question": "Why quotient the sum of orbifold torsion groups?",
+    "answer": "At zero torsion the dual of the abelianized subgroup generated by elements with fixed points lies in the kernel of the map to finite line charges.",
+    "level": "technical",
+    "primary": "2504.10484",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2504-10484-1"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "At zero torsion a proposed exact sequence removes a dual fixed-subgroup contribution from the sum of torsion orbifold homologies in degrees one and three.",
+    "source": "§3.4, (3.42)–(3.45), p. 20",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2504-10484-2"
+  },
+  {
+    "id": "q-2504-10484-3",
+    "question": "Can a quiver detect continuous information in addition to finite charges?",
+    "answer": "The free cokernel rank tracks a higher-dimensional rank after one universal direction is subtracted. Different Lie algebras may share that rank.",
+    "level": "intermediate",
+    "primary": "2504.10484",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2504-10484-2"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "The free rank of the fermionic cokernel includes one universal direction in addition to the rank assigned to the higher-dimensional sector.",
+    "source": "§3.4, (3.43), §4 and §8",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2504-10484-3"
+  },
+  {
+    "id": "q-2504-10484-4",
+    "question": "Can changing discrete torsion eliminate finite charges?",
+    "answer": "Yes. For the specified order-27 product action, switching on a nonzero class leaves a free cokernel in the effective quiver.",
+    "level": "broad",
+    "primary": "2504.10484",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2504-10484-3"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "In a nonzero torsion sector of the order-27 product example, the effective symmetric three-node quiver has zero antisymmetric pairing and hence no finite line-charge factor.",
+    "source": "§5.1, (5.17), (5.26)–(5.31), Appendices A–C",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2504-10484-4"
+  },
+  {
+    "id": "q-2504-10484-5",
+    "question": "Why introduce a Schur cover for a D-brane probe?",
+    "answer": "Projective Chan–Paton representations lift to linear representations of a cover. One must select the central character corresponding to the chosen torsion.",
+    "level": "intermediate",
+    "primary": "2504.10484",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2504-10484-3"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "In a nonzero torsion sector of the order-27 product example, the effective symmetric three-node quiver has zero antisymmetric pairing and hence no finite line-charge factor.",
+    "source": "§5.1, (5.17), (5.26)–(5.31), Appendices A–C",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2504-10484-5"
+  },
+  {
+    "id": "q-2504-10484-6",
+    "question": "Why does the three-node quiver have three free generators?",
+    "answer": "Its fermion matrix equals its transpose. Antisymmetrizing gives the zero endomorphism of an integral lattice of rank three.",
+    "level": "technical",
+    "primary": "2504.10484",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2504-10484-3"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "In a nonzero torsion sector of the order-27 product example, the effective symmetric three-node quiver has zero antisymmetric pairing and hence no finite line-charge factor.",
+    "source": "§5.1, (5.17), (5.26)–(5.31), Appendices A–C",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2504-10484-6"
+  },
+  {
+    "id": "q-2504-10484-7",
+    "question": "Which inertia sectors pair in the reduction?",
+    "answer": "Inversion pairs the sector labelled by a group element with that labelled by its inverse. The examples in §6.1.1 specialize to zero torsion. Equation (6.18) also describes nonzero torsion.",
+    "level": "technical",
+    "primary": "2504.10484",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2504-10484-4"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "The sector pairing uses the inverse group element and yields quadratic couplings in the symmetry theory.",
+    "source": "§3.2 (3.13), §6 (6.6)–(6.11), (6.18)",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2504-10484-7"
+  },
+  {
+    "id": "q-2503-16427-1",
+    "question": "How can a symmetry operator probe a black hole horizon?",
+    "answer": "In the high-temperature saddle the spatial sphere has a smallest representative at the Euclidean horizon. A positive-tension probe wraps it, so the normalized insertion measures a quantity proportional to its area.",
+    "level": "broad",
+    "primary": "2503.16427",
+    "secondary": [
+      "2401.09538"
+    ],
+    "alternatives": [
+      "What do thermal expectation values of symmetry defects measure in AdS/CFT?"
+    ],
+    "results": [
+      "r-2503-16427-2"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "In the probe regime the real brane action equals tension times horizon area. The logarithm of the magnitude of the insertion therefore measures the deficit fraction times the black hole entropy.",
+    "source": "§2.1, pp. 6–7, eqs. (2.12)–(2.16), fig. 2",
+    "url": "https://www.max-hubner.com/research/holography/#q-2503-16427-1"
+  },
+  {
+    "id": "q-2503-16427-2",
+    "question": "What changes across the Hawking–Page transition for a symmetry twist?",
+    "answer": "The wrapped sphere can shrink in thermal AdS, leaving the leading normalized insertion equal to one. In the black hole filling it cannot shrink and a brane action can suppress the insertion.",
+    "level": "intermediate",
+    "primary": "2503.16427",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2503-16427-1"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "Heckman, Hübner and Murdia propose evaluating the normalized twisted trace as a ratio of gravitational saddle sums. The thermal AdS saddle is unaffected at leading order, whereas the black hole admits a finite minimum spatial sphere.",
+    "source": "§2, pp. 2–5, eqs. (2.2), (2.8)–(2.11), fig. 1 and Appendix A, p. 14",
+    "url": "https://www.max-hubner.com/research/holography/#q-2503-16427-2"
+  },
+  {
+    "id": "q-2503-16427-3",
+    "question": "Can the tension of a brane be read off from a field theory observable?",
+    "answer": "Under probe and black hole dominance assumptions, divide the negative logarithm of the magnitude of the twisted trace ratio by the horizon area. This extracts the effective tension.",
+    "level": "intermediate",
+    "primary": "2503.16427",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2503-16427-2"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "In the probe regime the real brane action equals tension times horizon area. The logarithm of the magnitude of the insertion therefore measures the deficit fraction times the black hole entropy.",
+    "source": "§2.1, pp. 6–7, eqs. (2.12)–(2.16), fig. 2",
+    "url": "https://www.max-hubner.com/research/holography/#q-2503-16427-3"
+  },
+  {
+    "id": "q-2503-16427-4",
+    "question": "How does a non-invertible defect enter a thermal partition function?",
+    "answer": "Insert the operator directly inside the trace. This avoids postulating an infinitesimal conserved charge or analytically continuing a discrete or non-invertible transformation.",
+    "level": "broad",
+    "primary": "2503.16427",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2503-16427-1"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "Heckman, Hübner and Murdia propose evaluating the normalized twisted trace as a ratio of gravitational saddle sums. The thermal AdS saddle is unaffected at leading order, whereas the black hole admits a finite minimum spatial sphere.",
+    "source": "§2, pp. 2–5, eqs. (2.2), (2.8)–(2.11), fig. 1 and Appendix A, p. 14",
+    "url": "https://www.max-hubner.com/research/holography/#q-2503-16427-4"
+  },
+  {
+    "id": "q-2503-16427-5",
+    "question": "How does the BTZ conical defect check the action estimate?",
+    "answer": "With Euclidean time period 2πT and spatial period 2πR, the change in action is the defect mass times the horizon circumference 2πℓR/T. Here T sets an inverse temperature scale.",
+    "level": "technical",
+    "primary": "2503.16427",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2503-16427-3"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "For a nonrotating Euclidean BTZ saddle, the action shift has the mass times length form for a conical defect. The paper also estimates duality defects using Kodaira deficit angles.",
+    "source": "§§3.1–3.2, pp. 7–9, eq. (3.4) and Kodaira table",
+    "url": "https://www.max-hubner.com/research/holography/#q-2503-16427-5"
+  },
+  {
+    "id": "q-2503-16427-6",
+    "question": "What does a small R-symmetry twist measure in the AdS₅ black hole index?",
+    "answer": "The linearized index ratio has a phase set by the charges and a real logarithmic term proportional to the entropy times the sum of the rotation parameters. Periodic dependence needs more than this expansion.",
+    "level": "technical",
+    "primary": "2503.16427",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2503-16427-4"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "Expanding the supersymmetric on-shell action at its extremum gives an R-charge phase and an entropy term consistent with the Cartan brane deficit.",
+    "source": "§3.3, pp. 10–12, eqs. (3.11)–(3.17), note 15",
+    "url": "https://www.max-hubner.com/research/holography/#q-2503-16427-6"
+  },
+  {
+    "id": "q-2503-16427-7",
+    "question": "What is the two-sided interpretation of a one-sided symmetry insertion?",
+    "answer": "Tracing over the other member of the thermofield double yields the thermal density matrix. The one-sided expectation therefore gives the normalized twisted trace.",
+    "level": "intermediate",
+    "primary": "2503.16427",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2503-16427-5"
+    ],
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "reason": "A single-sided insertion in the thermofield double gives the same normalized thermal trace, allowing an interpretation as a modification of Euclidean state preparation.",
+    "source": "§4, p. 13, note 16, eqs. (4.1)–(4.2)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2503-16427-7"
+  },
+  {
+    "id": "q-2501-17911-1",
+    "question": "What object implements a continuous R-rotation in string theory?",
+    "answer": "An internal isometry can act as monodromy around a codimension-two locus in AdS. In the Kaluza–Klein description this is localized gauge flux near infinity. Its higher-dimensional description uses the metric fibration.",
+    "level": "broad",
+    "primary": "2501.17911",
+    "secondary": [
+      "2401.09538"
+    ],
+    "alternatives": [
+      "How does an internal isometry give a continuous symmetry operator?"
+    ],
+    "results": [
+      "r-2501-17911-2"
+    ],
+    "topics": [
+      "holography"
+    ],
+    "reason": "Isometry flux lifts to monodromy of the internal space. For the supersymmetric Cartan example, the asymptotic conical deficit determines an effective brane tension. Abelian flux spreads deeper in the interior.",
+    "source": "§§3.1–3.3, pp. 15–19, eqs. (3.7)–(3.11) and §3.5.1, pp. 22–25, eqs. (3.23)–(3.24)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2501-17911-1"
+  },
+  {
+    "id": "q-2501-17911-2",
+    "question": "How does a radial heavy defect approach a symmetry operator?",
+    "answer": "A boost raises its minimum radial coordinate. Reconnecting a pair near infinity gives a configuration parallel to the boundary, with possible additional attachment determined by fusion.",
+    "level": "intermediate",
+    "primary": "2501.17911",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2501-17911-1"
+    ],
+    "topics": [
+      "holography"
+    ],
+    "reason": "A boost of a radial probe pushes its support into an asymptotic region. Reconnecting two oppositely oriented pieces can leave a residual fusion product extending to the boundary.",
+    "source": "§§2.1–2.3, pp. 7–10, eqs. (2.5), (2.11), fig. 2 and §3.5.1, p. 25",
+    "url": "https://www.max-hubner.com/research/holography/#q-2501-17911-2"
+  },
+  {
+    "id": "q-2501-17911-3",
+    "question": "Does a delta-function model describe the whole interior of a fluxbrane?",
+    "answer": "The concentrated flux describes the asymptotic sector. Once the bulk kinetic terms contribute, the Abelian flux spreads. Localized Kaluza–Klein sources can survive this spreading.",
+    "level": "intermediate",
+    "primary": "2501.17911",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2501-17911-2"
+    ],
+    "topics": [
+      "holography"
+    ],
+    "reason": "Isometry flux lifts to monodromy of the internal space. For the supersymmetric Cartan example, the asymptotic conical deficit determines an effective brane tension. Abelian flux spreads deeper in the interior.",
+    "source": "§§3.1–3.3, pp. 15–19, eqs. (3.7)–(3.11) and §3.5.1, pp. 22–25, eqs. (3.23)–(3.24)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2501-17911-3"
+  },
+  {
+    "id": "q-2501-17911-4",
+    "question": "How is the tension of a Cartan monodromy defect inferred?",
+    "answer": "On the selected supersymmetric branch the sum of small rotation parameters gives the deficit in units of a full turn. Dividing the deficit angle by eight times pi times the five-dimensional Newton constant gives the effective tension.",
+    "level": "technical",
+    "primary": "2501.17911",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2501-17911-2"
+    ],
+    "topics": [
+      "holography"
+    ],
+    "reason": "Isometry flux lifts to monodromy of the internal space. For the supersymmetric Cartan example, the asymptotic conical deficit determines an effective brane tension. Abelian flux spreads deeper in the interior.",
+    "source": "§§3.1–3.3, pp. 15–19, eqs. (3.7)–(3.11) and §3.5.1, pp. 22–25, eqs. (3.23)–(3.24)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2501-17911-4"
+  },
+  {
+    "id": "q-2501-17911-5",
+    "question": "Which internal cycles let a wrapped operator end on a monodromy wall?",
+    "answer": "A cycle in the kernel of the map from the generic to the exceptional fiber can cap off at the wall. The corresponding brane must also define an allowed operator for the chosen boundary conditions.",
+    "level": "technical",
+    "primary": "2501.17911",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2501-17911-3"
+    ],
+    "topics": [
+      "holography"
+    ],
+    "reason": "To identify lower-degree topological couplings, vary the bulk action of the defect’s own symmetry theory with respect to a field coupling to an endable defect. Cycle collapse tests possible endpoints.",
+    "source": "§4, pp. 26–28, eqs. (4.1)–(4.3) and §5, pp. 33–35",
+    "url": "https://www.max-hubner.com/research/holography/#q-2501-17911-5"
+  },
+  {
+    "id": "q-2501-17911-6",
+    "question": "Can a continuous rotation act invertibly on local fields while absorbing extended operators?",
+    "answer": "In the ℂ³/ℤ₃ quiver an R-rotation is accompanied by a projector that allows discrete symmetry operators to end. This extra factor is invisible to the charged local fields discussed in the example.",
+    "level": "broad",
+    "primary": "2501.17911",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2501-17911-4"
+    ],
+    "topics": [
+      "holography"
+    ],
+    "reason": "In the ℂ³/ℤ₃ example the R-rotation is invertible on charged local operators. A condensation factor permits discrete symmetry operators to terminate on the wall.",
+    "source": "§4.2, pp. 30–32, eqs. (4.11)–(4.16)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2501-17911-6"
+  },
+  {
+    "id": "q-2501-17911-7",
+    "question": "Is linking with a giant graviton sufficient to establish a conserved current?",
+    "answer": "No. The candidate gauge field may have a massive component whose spin-one dual lies above the conserved-current dimension. The reduction must isolate the massless vector.",
+    "level": "intermediate",
+    "primary": "2501.17911",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2501-17911-5"
+    ],
+    "topics": [
+      "holography"
+    ],
+    "reason": "A linked probe and giant graviton can mimic a symmetry construction even though the relevant massive vector is dual to a nonconserved operator.",
+    "source": "Appendix A, pp. 36–38",
+    "url": "https://www.max-hubner.com/research/holography/#q-2501-17911-7"
+  },
+  {
+    "id": "q-2408-12600-1",
+    "question": "Can the symmetry theory of a QFT have gapless modes?",
+    "answer": "Yes. A continuous flavor sector can remain gapless after one interval construction. In the examples studied, treating that sector as a relative theory exposes a gapped bulk a further dimension up.",
+    "level": "broad",
+    "primary": "2408.12600",
+    "secondary": [
+      "2304.03300"
+    ],
+    "alternatives": [
+      "Where do propagating modes enter a symmetry theory?"
+    ],
+    "results": [
+      "r-2408-12600-1"
+    ],
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "reason": "Successive relative descriptions place the original theory at a corner. In the selected examples the bulk two dimensions up is gapped while a neighboring edge carries the continuous flavor dynamics.",
+    "source": "§§2.1–2.2, pp. 9–16, (2.6)–(2.12), Fig. 1, §5",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2408-12600-1"
+  },
+  {
+    "id": "q-2408-12600-2",
+    "question": "Why does a five-dimensional theory appear at a corner of a seven-dimensional system?",
+    "answer": "A flavor locus extending away from the singular point supplies a six-dimensional edge after reduction. Treating its own symmetry theory in seven dimensions places the five-dimensional degrees of freedom at the meeting of edges.",
+    "level": "intermediate",
+    "primary": "2408.12600",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2408-12600-1"
+    ],
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "reason": "Successive relative descriptions place the original theory at a corner. In the selected examples the bulk two dimensions up is gapped while a neighboring edge carries the continuous flavor dynamics.",
+    "source": "§§2.1–2.2, pp. 9–16, (2.6)–(2.12), Fig. 1, §5",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2408-12600-2"
+  },
+  {
+    "id": "q-2408-12600-3",
+    "question": "Why does excising the fixed circle seem to overcount the five-dimensional lines?",
+    "answer": "The excised link retains order-2n data for the coupled edge and corner. Removing defects movable into the flavor sector leaves the order-n quotient of intrinsic lines.",
+    "level": "technical",
+    "primary": "2408.12600",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2408-12600-2"
+    ],
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "reason": "In the cyclic example the intrinsic M2 line charges form a quotient of order n, while the corresponding symmetry backgrounds occur as a subgroup of order n. The missing order-two contribution is accounted for by mixed defects.",
+    "source": "§3.2, pp. 37–40, (3.28)–(3.35), §4.1.2, (4.20)–(4.21)",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2408-12600-3"
+  },
+  {
+    "id": "q-2408-12600-4",
+    "question": "When does the cyclic extension of a flavor center by a one-form symmetry split?",
+    "answer": "For the order-2n extension with kernel of order n and quotient of order two, a splitting exists precisely when n is odd. The even case is the one relevant for nontrivial mixing in this family.",
+    "level": "technical",
+    "primary": "2408.12600",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2408-12600-2"
+    ],
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "reason": "In the cyclic example the intrinsic M2 line charges form a quotient of order n, while the corresponding symmetry backgrounds occur as a subgroup of order n. The missing order-two contribution is accounted for by mixed defects.",
+    "source": "§3.2, pp. 37–40, (3.28)–(3.35), §4.1.2, (4.20)–(4.21)",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2408-12600-4"
+  },
+  {
+    "id": "q-2408-12600-5",
+    "question": "What information can be lost when one restricts an anomaly pairing to the localized sector?",
+    "answer": "The mixed triple product permits an extended background in its last slot. In the cyclic family the restricted value is 2/n modulo one, so it can vanish even when the extended value 1/n is nonzero.",
+    "level": "intermediate",
+    "primary": "2408.12600",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2408-12600-3"
+    ],
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "reason": "The unrefined triple product has an extended third argument. Restricting that argument to the intrinsic symmetry gives twice the value on the extended generator.",
+    "source": "§4.1.3, pp. 69–70, (4.37)–(4.40), App. A.2, (A.47), A.3.2",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2408-12600-5"
+  },
+  {
+    "id": "q-2408-12600-6",
+    "question": "Why is a cubic linking product insufficient to fix a Chern–Simons phase?",
+    "answer": "A value modulo one has no canonical division by six. A refinement must specify the phase beyond the data of the unrefined triple product.",
+    "level": "technical",
+    "primary": "2408.12600",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2408-12600-3"
+    ],
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "reason": "The unrefined triple product has an extended third argument. Restricting that argument to the intrinsic symmetry gives twice the value on the extended generator.",
+    "source": "§4.1.3, pp. 69–70, (4.37)–(4.40), App. A.2, (A.47), A.3.2",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2408-12600-6"
+  },
+  {
+    "id": "q-2408-12600-7",
+    "question": "How can anomaly inflow reach a four-dimensional fermion from six dimensions?",
+    "answer": "In the cone construction, inflow first relates a six-dimensional coupling to five-dimensional edge terms. Gauge variations on the two edges then give the anomalies that a chiral fermion at their common boundary must match.",
+    "level": "broad",
+    "primary": "2408.12600",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2408-12600-4"
+    ],
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "reason": "In the weighted-projective cone example a bulk variation cancels against a five-dimensional edge variation. The two edges supply the cubic Abelian and mixed non-Abelian contributions to the anomaly at the chiral corner.",
+    "source": "§4.2, pp. 72–77, (4.47), (4.54)–(4.55), Fig. 20, App. A.3.1",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2408-12600-7"
+  },
+  {
+    "id": "q-2406-08485-1",
+    "question": "Where can an observer detect a change of symmetry in a time-dependent cone?",
+    "answer": "Follow the outgoing disturbance to future null infinity. The compact space carried over each cut specifies which cycles still support wrapped operators.",
+    "level": "broad",
+    "primary": "2406.08485",
+    "secondary": [
+      "2404.17639"
+    ],
+    "alternatives": [
+      "What can future null infinity tell us about the decay of a string background?"
+    ],
+    "results": [
+      "r-2406-08485-1"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "The arrival of an outgoing transition at future null infinity partitions the boundary according to which internal link supports symmetry operators.",
+    "source": "§2, (2.2)–(2.4) and Fig. 2",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2406-08485-1"
+  },
+  {
+    "id": "q-2406-08485-2",
+    "question": "What fixes the endpoints of the celestial coordinate?",
+    "answer": "The radial Penrose diagram assigns zero to spatial infinity and one to future timelike infinity. Intermediate values label cuts along the intervening null ray.",
+    "level": "technical",
+    "primary": "2406.08485",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2406-08485-1"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "The arrival of an outgoing transition at future null infinity partitions the boundary according to which internal link supports symmetry operators.",
+    "source": "§2, (2.2)–(2.4) and Fig. 2",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2406-08485-2"
+  },
+  {
+    "id": "q-2406-08485-3",
+    "question": "What distinguishes two decay channels of a D3-brane quiver?",
+    "answer": "Weak coupling suggests replacement of the original orbifold by a daughter geometry. In the proposed strong coupling evolution a bubble removes part of the future boundary.",
+    "level": "intermediate",
+    "primary": "2406.08485",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2406-08485-2"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "The weak coupling picture replaces the link by another one. The strong coupling picture removes a portion of the boundary.",
+    "source": "§§3.1–3.2, Figs. 4–6",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2406-08485-3"
+  },
+  {
+    "id": "q-2406-08485-4",
+    "question": "Which coupling is varied in the D3-brane interpolation?",
+    "answer": "The paper uses the large N ’t Hooft parameter λ = 2πgₛN, comparing a perturbative regime with a candidate gravitational description.",
+    "level": "technical",
+    "primary": "2406.08485",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2406-08485-2"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "The weak coupling picture replaces the link by another one. The strong coupling picture removes a portion of the boundary.",
+    "source": "§§3.1–3.2, Figs. 4–6",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2406-08485-4"
+  },
+  {
+    "id": "q-2406-08485-5",
+    "question": "Does a symmetry-preserving non-supersymmetric conformal point exist?",
+    "answer": "The proposed interpolation gives evidence for one in this family. Preserving a link alone does not establish that every beta function vanishes.",
+    "level": "broad",
+    "primary": "2406.08485",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2406-08485-3"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "In the proposed interpolation the change of decay channel happens at future timelike infinity. The preserved link motivates a candidate conformal point.",
+    "source": "§3.3, pp. 10–13, Fig. 7",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2406-08485-5"
+  },
+  {
+    "id": "q-2406-08485-6",
+    "question": "Why must the turnaround reach the end of the null ray in this argument?",
+    "answer": "An earlier turn would leave a daughter region whose disappearance the assumed continuous history cannot explain. The argument relies on that restriction on the channels.",
+    "level": "intermediate",
+    "primary": "2406.08485",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2406-08485-3"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "In the proposed interpolation the change of decay channel happens at future timelike infinity. The preserved link motivates a candidate conformal point.",
+    "source": "§3.3, pp. 10–13, Fig. 7",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2406-08485-6"
+  },
+  {
+    "id": "q-2406-08485-7",
+    "question": "Does the causal argument compute a critical coupling?",
+    "answer": "It predicts a limiting value of the arrival coordinate. Determining the coupling at which the signal reaches that limit requires dynamical information.",
+    "level": "technical",
+    "primary": "2406.08485",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2406-08485-3"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "In the proposed interpolation the change of decay channel happens at future timelike infinity. The preserved link motivates a candidate conformal point.",
+    "source": "§3.3, pp. 10–13, Fig. 7",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2406-08485-7"
+  },
+  {
+    "id": "q-2404-17639-1",
+    "question": "Can an unstable string background have a well-defined defect group?",
+    "answer": "A probe at a specified stage can measure a finite charge pairing. Comparisons across a decay require additional information about the interpolation.",
+    "level": "broad",
+    "primary": "2404.17639",
+    "secondary": [
+      "2406.08485"
+    ],
+    "alternatives": [
+      "Which generalized symmetries can be measured during tachyon condensation?"
+    ],
+    "results": [
+      "r-2404-17639-1"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "Antisymmetrizing the fermion multiplicities gives the Dirac pairing. The torsion subgroup of its integral cokernel yields the finite line charges before polarization.",
+    "source": "§2.2.1, (2.12)–(2.13), pp. 10–13",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2404-17639-1"
+  },
+  {
+    "id": "q-2404-17639-2",
+    "question": "Which arrows matter in a non-supersymmetric D0 quiver?",
+    "answer": "Use oriented fermion multiplicities. The net imbalance measures the Berry phase under rotation of the separation of fractional branes.",
+    "level": "intermediate",
+    "primary": "2404.17639",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2404-17639-1"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "Antisymmetrizing the fermion multiplicities gives the Dirac pairing. The torsion subgroup of its integral cokernel yields the finite line charges before polarization.",
+    "source": "§2.2.1, (2.12)–(2.13), pp. 10–13",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2404-17639-2"
+  },
+  {
+    "id": "q-2404-17639-3",
+    "question": "How does one remove free directions in an integral Dirac pairing?",
+    "answer": "Take Smith normal form. Nonzero diagonal entries greater than one give finite cyclic summands of the cokernel. Zero entries give free summands.",
+    "level": "technical",
+    "primary": "2404.17639",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2404-17639-1"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "Antisymmetrizing the fermion multiplicities gives the Dirac pairing. The torsion subgroup of its integral cokernel yields the finite line charges before polarization.",
+    "source": "§2.2.1, (2.12)–(2.13), pp. 10–13",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2404-17639-3"
+  },
+  {
+    "id": "q-2404-17639-4",
+    "question": "When does ordinary first homology miss line charges?",
+    "answer": "In the order-nine example the fixed three-sphere projects to a lens space in the link. Doubling the first homology of the coarse link misses a pair of order-three charges.",
+    "level": "intermediate",
+    "primary": "2404.17639",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2404-17639-2"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "For the order-nine action with spin weights (5,7,1,5), ordinary first homology gives only one order-three factor. The quiver yields four in the electric and magnetic group together.",
+    "source": "§3.6, (3.43)–(3.46), p. 33 and Appendix A",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2404-17639-4"
+  },
+  {
+    "id": "q-2404-17639-5",
+    "question": "Which order-nine spin action exhibits the extra charge pair?",
+    "answer": "The four spin weights are 5, 7, 1 and 5 modulo nine. The vector action has weights ±8, ±6 and ±3 and admits a fixed stratum.",
+    "level": "technical",
+    "primary": "2404.17639",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2404-17639-2"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "For the order-nine action with spin weights (5,7,1,5), ordinary first homology gives only one order-three factor. The quiver yields four in the electric and magnetic group together.",
+    "source": "§3.6, (3.43)–(3.46), p. 33 and Appendix A",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2404-17639-5"
+  },
+  {
+    "id": "q-2404-17639-6",
+    "question": "Can a smooth endpoint conceal intermediate generalized symmetries?",
+    "answer": "Yes. During the specified order-17 decay, one intermediate cone carries an order-seven electric factor before subsequent marginal and metric resolutions yield a smooth space.",
+    "level": "intermediate",
+    "primary": "2404.17639",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2404-17639-3"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "In the order-17 example the first subdivision creates a cone with order-seven electric charges. The chosen sequence reaches a smooth endpoint after a marginal subdivision and generic metric blowups.",
+    "source": "§3.2, (3.18)–(3.22), pp. 24–26 and Appendix B",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2404-17639-6"
+  },
+  {
+    "id": "q-2404-17639-7",
+    "question": "What compares symmetry operators before and after a localized decay?",
+    "answer": "An interpolating cobordism relates the old and new links. Maps into its homology distinguish cycles that can pass through from ones that bound.",
+    "level": "broad",
+    "primary": "2404.17639",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2404-17639-4"
+    ],
+    "topics": [
+      "orbifolds"
+    ],
+    "reason": "The homology of an interpolating region records cycles transported or lost across successive boundaries.",
+    "source": "§§5.1–5.2, (5.5)–(5.12)",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2404-17639-7"
+  },
+  {
+    "id": "q-2401-09538-1",
+    "question": "Can the bulk dual of a topological operator carry stress energy?",
+    "answer": "Yes. In the reconstruction argument a change in the radial profile of a charged insertion requires a source. The metric dependence of this source is compatible with topological motion of the boundary generator.",
+    "level": "broad",
+    "primary": "2401.09538",
+    "secondary": [
+      "2503.16427"
+    ],
+    "alternatives": [
+      "Why can a topological boundary symmetry have a dynamical bulk dual?"
+    ],
+    "results": [
+      "r-2401-09538-1"
+    ],
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "reason": "The linked configuration ceases to be separately resolvable at a radial scale set by the enclosing region. Comparing the resulting covariant radial profiles, Heckman, Hübner and Murdia argue that the reconstructed insertion contributes stress energy and cannot stay purely topological.",
+    "source": "§§2.1–2.2, pp. 7–10, eqs. (2.6)–(2.8), figs. 2–4",
+    "url": "https://www.max-hubner.com/research/holography/#q-2401-09538-1"
+  },
+  {
+    "id": "q-2401-09538-2",
+    "question": "Does a non-invertible symmetry of a CFT imply a global symmetry of gravity?",
+    "answer": "A bulk global generator would have to remain topological under extrapolation to the boundary and reconstruction. The proposed reconstruction gives a dynamical object even when the boundary operation has no inverse.",
+    "level": "broad",
+    "primary": "2401.09538",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2401-09538-2"
+    ],
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "reason": "Taking a proposed bulk topological generator to the boundary and reconstructing it gives an obstruction to bulk global symmetries, including non-invertible candidates. A dynamical brane action can retain the original topological sector.",
+    "source": "§2, p. 6, §§2.4–2.6, pp. 11–15, eqs. (2.9)–(2.11)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2401-09538-2"
+  },
+  {
+    "id": "q-2401-09538-3",
+    "question": "What sets the radial resolution of a linked pair in AdS?",
+    "answer": "The entanglement wedge of a causal diamond containing the pair gives a characteristic depth. Beyond it, the reconstruction sees the transformed operator. The precise crossover is scheme dependent.",
+    "level": "intermediate",
+    "primary": "2401.09538",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2401-09538-1"
+    ],
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "reason": "The linked configuration ceases to be separately resolvable at a radial scale set by the enclosing region. Comparing the resulting covariant radial profiles, Heckman, Hübner and Murdia argue that the reconstructed insertion contributes stress energy and cannot stay purely topological.",
+    "source": "§§2.1–2.2, pp. 7–10, eqs. (2.6)–(2.8), figs. 2–4",
+    "url": "https://www.max-hubner.com/research/holography/#q-2401-09538-3"
+  },
+  {
+    "id": "q-2401-09538-4",
+    "question": "Why insert a Wilson defect when comparing radial field profiles?",
+    "answer": "Charged fields at distinct radii require parallel transport before subtraction. This covariant comparison tests whether the transformed and untransformed profiles differ after accounting for the gauge connection.",
+    "level": "technical",
+    "primary": "2401.09538",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2401-09538-1"
+    ],
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "reason": "The linked configuration ceases to be separately resolvable at a radial scale set by the enclosing region. Comparing the resulting covariant radial profiles, Heckman, Hübner and Murdia argue that the reconstructed insertion contributes stress energy and cannot stay purely topological.",
+    "source": "§§2.1–2.2, pp. 7–10, eqs. (2.6)–(2.8), figs. 2–4",
+    "url": "https://www.max-hubner.com/research/holography/#q-2401-09538-4"
+  },
+  {
+    "id": "q-2401-09538-5",
+    "question": "Why might a non-Abelian symmetry generator stay attached to the conformal boundary?",
+    "answer": "An individual group element changes under bulk conjugation. A dressing can retain that information, whereas a detached gauge-invariant vortex is labelled by a conjugacy class.",
+    "level": "intermediate",
+    "primary": "2401.09538",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2401-09538-3"
+    ],
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "reason": "For a connected non-Abelian symmetry, parallel transport obstructs the Abelian Stokes argument. An element-specific operator may require a dressing extending back to the boundary. An autonomous vortex carries conjugacy-class data.",
+    "source": "§3, pp. 16–18, eqs. (3.2)–(3.8)",
+    "url": "https://www.max-hubner.com/research/holography/#q-2401-09538-5"
+  },
+  {
+    "id": "q-2401-09538-6",
+    "question": "How can one divide a topological defect that has edge modes?",
+    "answer": "Dress each piece by the degrees of freedom on its cut. If pairs on adjacent cuts can be gapped and the fusion assumptions hold, the pieces can deform back to the initial defect.",
+    "level": "technical",
+    "primary": "2401.09538",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2401-09538-4"
+    ],
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "reason": "One can attempt to split a non-invertible defect by including edge modes on the cuts and gapping pairs along shared faces. This gives a route to extending the splittability argument.",
+    "source": "§4, pp. 18–20, eqs. (4.1)–(4.2), figs. 7–8",
+    "url": "https://www.max-hubner.com/research/holography/#q-2401-09538-6"
+  },
+  {
+    "id": "q-2401-09538-7",
+    "question": "What could a minus-two-form symmetry mean in a defect theory?",
+    "answer": "The proposed construction treats a D-dimensional theory as a codimension-one defect. A parameter of the ambient theory supplies the candidate symmetry. An intrinsic construction remains open.",
+    "level": "intermediate",
+    "primary": "2401.09538",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2401-09538-5"
+    ],
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "reason": "A parameter change can be modelled by a bulk wall. For more negative degrees, a theory viewed as a defect can formally inherit an ambient parameter symmetry.",
+    "source": "§2.3, pp. 10–11 and §5.1, pp. 20–22, fig. 9",
+    "url": "https://www.max-hubner.com/research/holography/#q-2401-09538-7"
+  },
+  {
+    "id": "q-2310-12980-1",
+    "question": "Can decoupled local dynamics coexist with correlated line operators?",
+    "answer": "Yes. In the adjoint Higgsing example a finite quotient correlates the center charges of separate low-energy sectors. Specifying a representation of one simple algebra alone does not determine an allowed Wilson line.",
+    "level": "broad",
+    "primary": "2310.12980",
+    "secondary": [
+      "2307.13027"
+    ],
+    "alternatives": [
+      "Can separate gauge sectors share a constraint on allowed Wilson lines?"
+    ],
+    "results": [
+      "r-2310-12980-1"
+    ],
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "reason": "In a two-block adjoint Higgsing, the global quotient ties the two non-Abelian factors to a common Abelian sector. The common center of order g can glue through the junction without the Abelian field.",
+    "source": "§4.3, pp. 35–40, (38)–(41), (50)–(56)",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2310-12980-1"
+  },
+  {
+    "id": "q-2310-12980-2",
+    "question": "Where can a dynamical gauge field live in a collection of topological theories?",
+    "answer": "In the seven-dimensional M-theory example three eight-dimensional topological theories meet along a junction supporting a dynamical Abelian vector multiplet.",
+    "level": "intermediate",
+    "primary": "2310.12980",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2310-12980-2"
+    ],
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "reason": "Joining the two lens spaces along a Hopf circle leaves torsion in degree one and a free class in degree two. In the Higgsing example the latter gives a seven-dimensional Abelian vector multiplet at the junction.",
+    "source": "§4.3, pp. 35–37, (41), (43)–(47), App. C.1–C.2",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2310-12980-2"
+  },
+  {
+    "id": "q-2310-12980-3",
+    "question": "How does the greatest common divisor of the two block sizes enter the topology of a Higgsing?",
+    "answer": "The critical shell glues two lens spaces along Hopf fibers. Identifying their generators leaves a cyclic first homology group of order gcd(N₁,N₂).",
+    "level": "technical",
+    "primary": "2310.12980",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2310-12980-2"
+    ],
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "reason": "Joining the two lens spaces along a Hopf circle leaves torsion in degree one and a free class in degree two. In the Higgsing example the latter gives a seven-dimensional Abelian vector multiplet at the junction.",
+    "source": "§4.3, pp. 35–37, (41), (43)–(47), App. C.1–C.2",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2310-12980-3"
+  },
+  {
+    "id": "q-2310-12980-4",
+    "question": "Which subgroup of the parent center acts through both non-Abelian factors alone?",
+    "answer": "For the two-block breaking of SU(N₁+N₂), the phases common to both special unitary factors form the subgroup of order gcd(N₁,N₂). Other phases require the junction U(1).",
+    "level": "technical",
+    "primary": "2310.12980",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2310-12980-1"
+    ],
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "reason": "In a two-block adjoint Higgsing, the global quotient ties the two non-Abelian factors to a common Abelian sector. The common center of order g can glue through the junction without the Abelian field.",
+    "source": "§4.3, pp. 35–40, (38)–(41), (50)–(56)",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2310-12980-4"
+  },
+  {
+    "id": "q-2310-12980-5",
+    "question": "How do you compute the Abelian charge dressing a fundamental Wilson line geometrically?",
+    "answer": "Intersect the cycle representing the defect with the free two-cycle on the critical shell. The two blocks give N₂/g and −N₁/g, with g the greatest common divisor.",
+    "level": "technical",
+    "primary": "2310.12980",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2310-12980-3"
+    ],
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "reason": "An M2 defect entering either throat acquires an Abelian charge by intersection with the junction cycle. A particular combination of lines from both sectors has zero total dressing charge.",
+    "source": "§4.4, pp. 40–42, (58)–(59), App. C.1",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2310-12980-5"
+  },
+  {
+    "id": "q-2310-12980-6",
+    "question": "Can a composite of lines avoid coupling to the junction photon?",
+    "answer": "Yes. Taking N₁/g copies of the first fundamental and N₂/g copies of the second cancels their opposite weighted charges. This realizes an undressed composite in the electric frame.",
+    "level": "intermediate",
+    "primary": "2310.12980",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2310-12980-3"
+    ],
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "reason": "An M2 defect entering either throat acquires an Abelian charge by intersection with the junction cycle. A particular combination of lines from both sectors has zero total dressing charge.",
+    "source": "§4.4, pp. 40–42, (58)–(59), App. C.1",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2310-12980-6"
+  },
+  {
+    "id": "q-2310-12980-7",
+    "question": "How can Wilson lines be compared across gauge theories of different rank?",
+    "answer": "One proposal embeds the sectors in a common parent theory. Dressing the lines and choosing a global form gives them a shared electric charge label, even as the individual centers vary.",
+    "level": "broad",
+    "primary": "2310.12980",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2310-12980-4"
+    ],
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "reason": "Wilson lines in different rank sectors can acquire a common electric one-form charge after dressing. This supports a proposal for averaging certain line observables across nearby ranks.",
+    "source": "§5.2.1, (74), §8.1, pp. 64–68, App. E",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2310-12980-7"
+  },
+  {
+    "id": "q-2307-13027-1",
+    "question": "How does a compact space select the global form of a gauge group?",
+    "answer": "Gluing fixes which combinations of local probe charges extend to compact branes. The kernel of the center action on this spectrum determines the quotient, including possible Abelian identifications.",
+    "level": "broad",
+    "primary": "2307.13027",
+    "secondary": [
+      "2505.23887"
+    ],
+    "alternatives": [
+      "How does restoring gravity restrict the allowed gauge group?"
+    ],
+    "results": [
+      "r-2307-13027-1"
+    ],
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "reason": "On a singular K3 the boundary map records which local thimbles close. Its torsion image determines the quotient acting on non-Abelian factors. A further identification correlates their centers with bulk Abelian charges.",
+    "source": "§§4.1–4.2, pp. 15–27, (4.7), (4.22), (4.35), (4.40)–(4.43), (4.51)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2307-13027-1"
+  },
+  {
+    "id": "q-2307-13027-2",
+    "question": "Why can local symmetries reappear as gravity decouples?",
+    "answer": "The states stretching between singularities can become arbitrarily heavy. The infrared sectors can retain correlated boundary conditions inherited from the compact model even after these states decouple.",
+    "level": "broad",
+    "primary": "2307.13027",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2307-13027-1"
+    ],
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "reason": "On a singular K3 the boundary map records which local thimbles close. Its torsion image determines the quotient acting on non-Abelian factors. A further identification correlates their centers with bulk Abelian charges.",
+    "source": "§§4.1–4.2, pp. 15–27, (4.7), (4.22), (4.35), (4.40)–(4.43), (4.51)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2307-13027-2"
+  },
+  {
+    "id": "q-2307-13027-3",
+    "question": "Which lattice measures the purely non-Abelian center quotient on K3?",
+    "answer": "Take the primitive closure of the exceptional lattice inside the unimodular K3 lattice and divide by the exceptional lattice. The quotient is torsion in second homology after contraction.",
+    "level": "technical",
+    "primary": "2307.13027",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2307-13027-1"
+    ],
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "reason": "On a singular K3 the boundary map records which local thimbles close. Its torsion image determines the quotient acting on non-Abelian factors. A further identification correlates their centers with bulk Abelian charges.",
+    "source": "§§4.1–4.2, pp. 15–27, (4.7), (4.22), (4.35), (4.40)–(4.43), (4.51)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2307-13027-3"
+  },
+  {
+    "id": "q-2307-13027-4",
+    "question": "Why are there two center quotients in the Kummer compactification?",
+    "answer": "Differences of exceptional fibers encode five relations among the sixteen SU(2) centers. The six remaining identifications correlate four centers apiece with an Abelian half-turn.",
+    "level": "technical",
+    "primary": "2307.13027",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2307-13027-2"
+    ],
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "reason": "For the Kummer quotient five independent center relations act on non-Abelian factors. Six more mix these factors with Abelian rotations.",
+    "source": "§5.1, pp. 31–35, (5.8)–(5.25), Appendix A, (A.8)–(A.10)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2307-13027-4"
+  },
+  {
+    "id": "q-2307-13027-5",
+    "question": "Can a collection of anomalous one-form symmetries admit a consistent gauging?",
+    "answer": "The order-three orbifold has 27 E₀ sectors. The compact model selects combinations in which the discrete anomalies cancel, permitting a rank-four subgroup to be gauged.",
+    "level": "intermediate",
+    "primary": "2307.13027",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2307-13027-3"
+    ],
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "reason": "In the order-three torus quotient, dynamical particles break seventeen of the twenty-seven candidate electric factors. Six are absorbed into Abelian groups and four are gauged. Dynamical strings break the resulting magnetic symmetry.",
+    "source": "§6.1, pp. 47–51, (6.4)–(6.15), Appendix D.1, (D.7)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2307-13027-5"
+  },
+  {
+    "id": "q-2307-13027-6",
+    "question": "How can gauging a common flavor symmetry produce lines of order four?",
+    "answer": "In the order-four orbifold, four local line charges have the same nonzero double W. The shared flavor Wilson line has order two, so each local generator has order four.",
+    "level": "intermediate",
+    "primary": "2307.13027",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2307-13027-4"
+    ],
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "reason": "Four point sectors along one compact A₁ curve share a flavor Wilson line. Each local line doubles to that line. This retains an order-four factor when the local flavor symmetry is gauged.",
+    "source": "§6.2.1, pp. 52–55, (6.20)–(6.31)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2307-13027-6"
+  },
+  {
+    "id": "q-2307-13027-7",
+    "question": "Where does Mordell–Weil torsion enter the thimble description of gauge groups?",
+    "answer": "A torsion section maps to zero under the rational Shioda homomorphism. Its fractional exceptional-curve correction identifies a combination of thimbles that is integral globally.",
+    "level": "technical",
+    "primary": "2307.13027",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2307-13027-5"
+    ],
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "reason": "In elliptic K3 examples, fractional contributions of torsion sections are combinations of compact thimble representatives. This relates the central quotient to Mordell–Weil torsion.",
+    "source": "§5.3, pp. 40–43, (5.41)–(5.53), §5.4 Sen limit",
+    "url": "https://www.max-hubner.com/research/branes/#q-2307-13027-7"
+  },
+  {
+    "id": "q-2305-09665-1",
+    "question": "Which operator measures a free lattice of brane charges?",
+    "answer": "The proposed detector is a fluxbrane coupled to the improved magnetic curvature. Free internal cycles pair by integral intersection.",
+    "level": "broad",
+    "primary": "2305.09665",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2305-09665-1"
+    ],
+    "topics": [
+      "branes"
+    ],
+    "reason": "For a free charge lattice the proposed fluxbrane couples to a curvature and pairs by integral intersection at infinity. Its internal support has one dimension more than in the torsion prescription.",
+    "source": "§2, pp. 3–6, (2.5)–(2.14), Appendix A, pp. 16–18",
+    "url": "https://www.max-hubner.com/research/branes/#q-2305-09665-1"
+  },
+  {
+    "id": "q-2305-09665-2",
+    "question": "Can a continuous symmetry label always be realized by a finite brane construction?",
+    "answer": "Appendix A gives a nested brane and antibrane construction for rational labels. The paper leaves gauge invariance at irrational labels conditional.",
+    "level": "intermediate",
+    "primary": "2305.09665",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2305-09665-1"
+    ],
+    "topics": [
+      "branes"
+    ],
+    "reason": "For a free charge lattice the proposed fluxbrane couples to a curvature and pairs by integral intersection at infinity. Its internal support has one dimension more than in the torsion prescription.",
+    "source": "§2, pp. 3–6, (2.5)–(2.14), Appendix A, pp. 16–18",
+    "url": "https://www.max-hubner.com/research/branes/#q-2305-09665-2"
+  },
+  {
+    "id": "q-2305-09665-3",
+    "question": "How does a surface intersection become a monopole charge measurement?",
+    "answer": "Lift one curve to a circle bundle in the boundary. Its intersection with the asymptotic two-cycle reduces to the intersection of curve classes on the Fano surface.",
+    "level": "technical",
+    "primary": "2305.09665",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2305-09665-2"
+    ],
+    "topics": [
+      "branes"
+    ],
+    "reason": "For the boundary circle bundle the pairing of free classes reduces to the surface intersection form. The flux four-brane on a three-cycle gives a surface operator with an invertible factor and a normalized projector.",
+    "source": "§§3.1–3.2, pp. 8–12, (3.4)–(3.20)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2305-09665-3"
+  },
+  {
+    "id": "q-2305-09665-4",
+    "question": "Where does the projector on the fluxbrane come from?",
+    "answer": "Reduction leaves a worldvolume gauge field coupled to a background flux component. Summing over the gauge sectors yields a normalized condensation factor.",
+    "level": "technical",
+    "primary": "2305.09665",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2305-09665-2"
+    ],
+    "topics": [
+      "branes"
+    ],
+    "reason": "For the boundary circle bundle the pairing of free classes reduces to the surface intersection form. The flux four-brane on a three-cycle gives a surface operator with an invertible factor and a normalized projector.",
+    "source": "§§3.1–3.2, pp. 8–12, (3.4)–(3.20)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2305-09665-4"
+  },
+  {
+    "id": "q-2305-09665-5",
+    "question": "What is created when a D5 bubble passes a flux four-brane?",
+    "answer": "Changing the linking number induces a fundamental flux two-brane. Its worldvolume spans the common two-sphere and the interval separating the two objects.",
+    "level": "intermediate",
+    "primary": "2305.09665",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2305-09665-3"
+    ],
+    "topics": [
+      "branes"
+    ],
+    "reason": "The D5 bubble crossing the flux four-brane changes their linking and induces a fundamental flux two-brane stretched along an interval.",
+    "source": "§3.3, pp. 12–13, (3.21)–(3.23), Fig. 3",
+    "url": "https://www.max-hubner.com/research/branes/#q-2305-09665-5"
+  },
+  {
+    "id": "q-2305-09665-6",
+    "question": "Why can a monopole stable in a local model decay after compactification?",
+    "answer": "Its supporting two-cycle can bound a three-chain in the full compact space. This permits an unwinding channel whose rate depends on the compactification.",
+    "level": "broad",
+    "primary": "2305.09665",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2305-09665-4"
+    ],
+    "topics": [
+      "branes"
+    ],
+    "reason": "When the locally stable two-cycle bounds in the compact geometry the monopole can unwind. The ability to contract the detector inside the expanding bubble diagnoses magnetic screening and electric confinement.",
+    "source": "§3, p. 7, §3.4, pp. 13–15, Figs. 2–3, note 18",
+    "url": "https://www.max-hubner.com/research/branes/#q-2305-09665-6"
+  },
+  {
+    "id": "q-2305-09665-7",
+    "question": "How is confinement diagnosed during the expansion of a monopole core?",
+    "answer": "Outside the bubble the surface detects the magnetic line. Inside it can contract. The authors interpret this change as magnetic screening and confinement of electric charges.",
+    "level": "intermediate",
+    "primary": "2305.09665",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2305-09665-4"
+    ],
+    "topics": [
+      "branes"
+    ],
+    "reason": "When the locally stable two-cycle bounds in the compact geometry the monopole can unwind. The ability to contract the detector inside the expanding bubble diagnoses magnetic screening and electric confinement.",
+    "source": "§3, p. 7, §3.4, pp. 13–15, Figs. 2–3, note 18",
+    "url": "https://www.max-hubner.com/research/branes/#q-2305-09665-7"
+  },
+  {
+    "id": "q-2304-03300-1",
+    "question": "Does every four-dimensional junction of conformal theories define an independent conformal field theory?",
+    "answer": "No such conclusion follows from the geometry. A localized excitation can transfer energy to the bulk. The term quasi-SCFT records that the four-dimensional sector may lack an independently conserved stress tensor.",
+    "level": "broad",
+    "primary": "2304.03300",
+    "secondary": [
+      "2408.12600"
+    ],
+    "alternatives": [
+      "When does an apparent four-dimensional fixed point require higher-dimensional degrees of freedom?"
+    ],
+    "results": [
+      "r-2304-03300-1"
+    ],
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "reason": "A compact transverse two-cycle supporting seven-dimensional gauge fields yields radial five-dimensional gauging. Its changing volume sets the gauge kinetic coefficient. A localized four-dimensional modulus can couple to this bulk system.",
+    "source": "§§3.3–3.4, pp. 17–21, (3.15)–(3.19), §3.6, Fig. 4",
+    "url": "https://www.max-hubner.com/research/g2/#q-2304-03300-1"
+  },
+  {
+    "id": "q-2304-03300-2",
+    "question": "Why can a five-dimensional gauge coupling vary with position in a G₂ compactification?",
+    "answer": "The seven-dimensional gauge field is reduced on a transverse two-cycle whose area changes with radius. That area sets the inverse squared five-dimensional coupling in the corresponding gauged sector.",
+    "level": "intermediate",
+    "primary": "2304.03300",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2304-03300-1"
+    ],
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "reason": "A compact transverse two-cycle supporting seven-dimensional gauge fields yields radial five-dimensional gauging. Its changing volume sets the gauge kinetic coefficient. A localized four-dimensional modulus can couple to this bulk system.",
+    "source": "§§3.3–3.4, pp. 17–21, (3.15)–(3.19), §3.6, Fig. 4",
+    "url": "https://www.max-hubner.com/research/g2/#q-2304-03300-2"
+  },
+  {
+    "id": "q-2304-03300-3",
+    "question": "How does a pair of singular lines become a four-way junction in M-theory?",
+    "answer": "In a cyclic quotient of the bundle over S⁴, each pole supports a line with an isolated transverse threefold singularity. Shrinking the zero section joins the two lines at the origin and leaves four radial branches.",
+    "level": "broad",
+    "primary": "2304.03300",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2304-03300-2"
+    ],
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "reason": "For a cyclic action with isolated transverse threefold singularities at both poles, the resolved geometry contains two singular lines. Collapsing the four-cycle produces a four-valent junction of five-dimensional sectors, termed a Quadrion.",
+    "source": "§§4.1–4.2, pp. 25–29, (4.4)–(4.5), (4.10), Fig. 6",
+    "url": "https://www.max-hubner.com/research/g2/#q-2304-03300-3"
+  },
+  {
+    "id": "q-2304-03300-4",
+    "question": "Which cyclic weights isolate the transverse singularities at both poles?",
+    "answer": "For the actions in (4.4) and (4.5), each of c, d, c+d and c−d must be coprime to the group order K. Otherwise some group elements can fix a positive-dimensional set in a transverse chart.",
+    "level": "technical",
+    "primary": "2304.03300",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2304-03300-2"
+    ],
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "reason": "For a cyclic action with isolated transverse threefold singularities at both poles, the resolved geometry contains two singular lines. Collapsing the four-cycle produces a four-valent junction of five-dimensional sectors, termed a Quadrion.",
+    "source": "§§4.1–4.2, pp. 25–29, (4.4)–(4.5), (4.10), Fig. 6",
+    "url": "https://www.max-hubner.com/research/g2/#q-2304-03300-4"
+  },
+  {
+    "id": "q-2304-03300-5",
+    "question": "How does a bulk one-form symmetry act on local operators at an edge?",
+    "answer": "A radial charged line can end as a pointlike insertion. The boundary map on supporting cycles encodes the allowed endpoints. Pontryagin duality reverses the map to give the action on the edge.",
+    "level": "intermediate",
+    "primary": "2304.03300",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2304-03300-3"
+    ],
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "reason": "A boundary map sends the supporting two-cycle of an electric junction charge to the one-cycles linking incident bulk singularities. Dualizing the map gives the inherited symmetry action. For a Quadrion the image is three copies of the cyclic group and the cokernel is one copy.",
+    "source": "§5.2, pp. 38–39, (5.8)–(5.10), §5.4.1, pp. 41–43, (5.16)–(5.21)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2304-03300-5"
+  },
+  {
+    "id": "q-2304-03300-6",
+    "question": "What constraint ties the four line charges of a Quadrion together?",
+    "answer": "In the basis of (5.18) the endpoint data satisfy x₁−x₂=x₃−x₄ modulo K. Any such tuple has a preimage, so three independent cyclic labels survive and the cokernel is one cyclic factor.",
+    "level": "technical",
+    "primary": "2304.03300",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2304-03300-3"
+    ],
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "reason": "A boundary map sends the supporting two-cycle of an electric junction charge to the one-cycles linking incident bulk singularities. Dualizing the map gives the inherited symmetry action. For a Quadrion the image is three copies of the cyclic group and the cokernel is one copy.",
+    "source": "§5.2, pp. 38–39, (5.8)–(5.10), §5.4.1, pp. 41–43, (5.16)–(5.21)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2304-03300-6"
+  },
+  {
+    "id": "q-2304-03300-7",
+    "question": "How can the symmetry seen by local operators change while the asymptotic link stays fixed?",
+    "answer": "The interior resolution changes which relative cycles can support charged operators. The branes at infinity can survive while the vacuum changes. In the Quadrion example this accounts for the loss of one cyclic factor in the electric zero-form contribution.",
+    "level": "intermediate",
+    "primary": "2304.03300",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2304-03300-4"
+    ],
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "reason": "At finite size of the zero section, the Quadrion electric zero-form contribution loses one cyclic factor. The asymptotic link stays fixed, supporting a spontaneous breaking interpretation.",
+    "source": "§5.3, pp. 39–40, §5.4.1, pp. 41–43, (5.14)–(5.15), (5.22)–(5.23), Appendix C, (C.18), (C.22)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2304-03300-7"
+  },
+  {
+    "id": "q-2212-09743-1",
+    "question": "What does a duality wall look like in type IIB string theory?",
+    "answer": "A seven-brane wraps the entire internal link. Its monodromy acts on the two-form potentials and hence on the lattice of electric and magnetic probe charges.",
+    "level": "broad",
+    "primary": "2212.09743",
+    "secondary": [
+      "2503.16427"
+    ],
+    "alternatives": [
+      "How can one engineer an S-duality interface with seven-branes?"
+    ],
+    "results": [
+      "r-2212-09743-1"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "reason": "Seven-branes wrapped on the whole five-dimensional link generate interfaces. A cut along the asymptotic boundary can change the line polarization. A cut ending on the D3 stack can implement the mixed-anomaly construction at suitable couplings.",
+    "source": "§2.1, pp. 9–16, Figs. 3–8, (2.15)–(2.16), §4.1",
+    "url": "https://www.max-hubner.com/research/branes/#q-2212-09743-1"
+  },
+  {
+    "id": "q-2212-09743-2",
+    "question": "Why can half-space gauging and anomaly inflow give related interfaces?",
+    "answer": "The constructions use different endpoints for seven-brane cuts in a common five-dimensional theory. The endpoints determine which boundary data transform.",
+    "level": "intermediate",
+    "primary": "2212.09743",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2212-09743-1"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "reason": "Seven-branes wrapped on the whole five-dimensional link generate interfaces. A cut along the asymptotic boundary can change the line polarization. A cut ending on the D3 stack can implement the mixed-anomaly construction at suitable couplings.",
+    "source": "§2.1, pp. 9–16, Figs. 3–8, (2.15)–(2.16), §4.1",
+    "url": "https://www.max-hubner.com/research/branes/#q-2212-09743-2"
+  },
+  {
+    "id": "q-2212-09743-3",
+    "question": "When does a genuine line acquire an attached surface crossing a wall?",
+    "answer": "For a string charge Q changed by monodromy, the crossing creates a surface carrying Q(ρ−1) modulo N in the orientation of Fig. 9.",
+    "level": "technical",
+    "primary": "2212.09743",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2212-09743-2"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "reason": "A line crossing can create an attached surface. Its charge is the difference of the transported and original string charge vectors, reduced modulo N.",
+    "source": "§2.1, pp. 14–18, Figs. 9–10, (2.23)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2212-09743-3"
+  },
+  {
+    "id": "q-2212-09743-4",
+    "question": "Which seven-brane lines can couple to the ambient two-forms?",
+    "answer": "In the cyclic case quotient by monodromy and by screening modulo N. A cyclic group of order gcd(k,N) survives, with k the initial torsion order.",
+    "level": "technical",
+    "primary": "2212.09743",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2212-09743-3"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "reason": "For the cyclic case, monodromy and D3 screening leave a finite charged line factor. The refined self-linking fixes spin data and a minimal Abelian TFT splits off under arithmetic conditions.",
+    "source": "§3.1, pp. 21–23, (3.1)–(3.3), Table 1",
+    "url": "https://www.max-hubner.com/research/branes/#q-2212-09743-4"
+  },
+  {
+    "id": "q-2212-09743-5",
+    "question": "Does anomaly inflow fix every line of a duality defect?",
+    "answer": "It constrains a coupled sector. A neutral decoupled topological theory can remain, even when the charged sector is minimal.",
+    "level": "intermediate",
+    "primary": "2212.09743",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2212-09743-3"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "reason": "For the cyclic case, monodromy and D3 screening leave a finite charged line factor. The refined self-linking fixes spin data and a minimal Abelian TFT splits off under arithmetic conditions.",
+    "source": "§3.1, pp. 21–23, (3.1)–(3.3), Table 1",
+    "url": "https://www.max-hubner.com/research/branes/#q-2212-09743-5"
+  },
+  {
+    "id": "q-2212-09743-6",
+    "question": "Can the global form alone affect invertibility of a duality wall?",
+    "answer": "At τ=i with algebra su(2), the invariant field is a fixed background for the dyonic SO(3) choice. Gauging to SU(2) makes it dynamical and the defect becomes non-invertible.",
+    "level": "broad",
+    "primary": "2212.09743",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2212-09743-4"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "reason": "In the N=2 D3 stack example the type III* wall at τ=i has a charged minimal theory with K=2. Its coupling changes from background to dynamical upon changing global form, giving the non-invertible wall for SU(2).",
+    "source": "§§4.1–4.2, pp. 24–30, Figs. 15–19",
+    "url": "https://www.max-hubner.com/research/branes/#q-2212-09743-6"
+  },
+  {
+    "id": "q-2212-09743-7",
+    "question": "What extra information enters duality walls in a D3-brane quiver?",
+    "answer": "Torsion cycles in the link carry discrete zero-form sectors. The example of the order-three quotient exhibits their mixed couplings alongside the diagonal one-form sector.",
+    "level": "intermediate",
+    "primary": "2212.09743",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2212-09743-5"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "reason": "Torsion reduction adds mixed couplings beyond the diagonal one-form sector. For the scalar order-three quotient both relevant linking integrals equal −1/3 in the chosen conventions.",
+    "source": "§5, pp. 34–40, (5.8)–(5.11), Appendix C, pp. 48–49, (C.3)–(C.5)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2212-09743-7"
+  },
+  {
+    "id": "q-2209-03343-1",
+    "question": "What does a symmetry brane wrap if the charged brane extends to infinity?",
+    "answer": "It wraps a linking cycle in the boundary of the internal space. Magnetic duality gives its external support the dimension needed to link the charged defect.",
+    "level": "broad",
+    "primary": "2209.03343",
+    "secondary": [
+      "2305.09665"
+    ],
+    "alternatives": [
+      "Which cycles support the branes at infinity that link charged defects?"
+    ],
+    "results": [
+      "r-2209-03343-1"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "reason": "A p-brane ending at infinity on the boundary of a relative k-cycle gives an m-dimensional defect. The proposed operator wraps a magnetic q-brane on a linking (D−1−k)-cycle at infinity. Its fluctuations decouple in the local limit.",
+    "source": "§2, pp. 2–5, (2.1)–(2.8), Fig. 1",
+    "url": "https://www.max-hubner.com/research/branes/#q-2209-03343-1"
+  },
+  {
+    "id": "q-2209-03343-2",
+    "question": "Why can a tensionful brane give a topological operator?",
+    "answer": "In the decoupling limit its local fluctuations at infinity decouple from the theory at the singularity. Topological couplings still measure linking.",
+    "level": "broad",
+    "primary": "2209.03343",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2209-03343-1"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "reason": "A p-brane ending at infinity on the boundary of a relative k-cycle gives an m-dimensional defect. The proposed operator wraps a magnetic q-brane on a linking (D−1−k)-cycle at infinity. Its fluctuations decouple in the local limit.",
+    "source": "§2, pp. 2–5, (2.1)–(2.8), Fig. 1",
+    "url": "https://www.max-hubner.com/research/branes/#q-2209-03343-2"
+  },
+  {
+    "id": "q-2209-03343-3",
+    "question": "Does a cyclic defect group determine all fusion rules?",
+    "answer": "Even the cyclic ADE example has extra projection factors when background fields are retained. The usual phase on surface charges sees only the flux part.",
+    "level": "intermediate",
+    "primary": "2209.03343",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2209-03343-2"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For a cyclic ADE quotient the D3 insertion factors into a flux operator and two normalized condensation projectors. With the two-form potentials switched off only the flux action remains.",
+    "source": "§3.1, pp. 8–11, (3.7)–(3.14)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2209-03343-3"
+  },
+  {
+    "id": "q-2209-03343-4",
+    "question": "How can a D3-brane with constant axio-dilaton have twisted gauge fields?",
+    "answer": "A duality transformation can fix the scalar while rotating the electric and magnetic fields. Reduction along the wrapped circle must use their local coefficient system.",
+    "level": "intermediate",
+    "primary": "2209.03343",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2209-03343-3"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For finite-order monodromy the twisted coefficient group is read from the torsion of the torus mapping space over the wrapped circle. Orders 2, 3, 4 and 6 give respectively the Klein four group, order three, order two and the trivial group.",
+    "source": "§3.2, pp. 12–15, Table 2, (3.23), (3.31)–(3.33)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2209-03343-4"
+  },
+  {
+    "id": "q-2209-03343-5",
+    "question": "How is the finite group in the wrapped D3 theory computed?",
+    "answer": "Form the torus bundle over the circle and take the torsion of its first homology. The monodromy contribution is the cokernel of ρ−1.",
+    "level": "technical",
+    "primary": "2209.03343",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2209-03343-3"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For finite-order monodromy the twisted coefficient group is read from the torsion of the torus mapping space over the wrapped circle. Orders 2, 3, 4 and 6 give respectively the Klein four group, order three, order two and the trivial group.",
+    "source": "§3.2, pp. 12–15, Table 2, (3.23), (3.31)–(3.33)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2209-03343-5"
+  },
+  {
+    "id": "q-2209-03343-6",
+    "question": "What survives fusion of a wrapped D3 insertion with its adjoint at order four?",
+    "answer": "In the rank-one example the flux factors cancel. A discrete torsion weighted surface sum with coefficients in the order-two group remains.",
+    "level": "technical",
+    "primary": "2209.03343",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2209-03343-4"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For orders three and four the proposed action gives a weighted sum over surface insertions when an operator fuses with its adjoint. For order six the extra sector is absent.",
+    "source": "§3.2, pp. 17–19, (3.38)–(3.44)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2209-03343-6"
+  },
+  {
+    "id": "q-2209-03343-7",
+    "question": "Is nontrivial elliptic monodromy sufficient for extra fusion channels?",
+    "answer": "The −12 curve has order-six monodromy with trivial twisted group. The insertion in equation (3.39) reduces to the cyclic flux operator.",
+    "level": "intermediate",
+    "primary": "2209.03343",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2209-03343-4"
+    ],
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For orders three and four the proposed action gives a weighted sum over surface insertions when an operator fuses with its adjoint. For order six the extra sector is absent.",
+    "source": "§3.2, pp. 17–19, (3.38)–(3.44)",
+    "url": "https://www.max-hubner.com/research/branes/#q-2209-03343-7"
+  },
+  {
+    "id": "q-2203-10102-1",
+    "question": "How can a line endpoint change the global form of a flavor symmetry?",
+    "answer": "The endpoint can carry a center character that no genuine local operator carries. Keeping those lines until the flavor locus is glued back identifies the central quotient acting faithfully on genuine local operators.",
+    "level": "broad",
+    "primary": "2203.10102",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10102-1"
+    ],
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For disjoint ADE flavor loci with the stated torsion assumptions, the kernel of restoring the excised locus records the dual of the central subgroup C divided out of the flavor group. Its dual extension defines the Bockstein used for the Postnikov class.",
+    "source": "§§2.1–2.3, (2.21)–(2.28), pp. 13–15 and (2.34)–(2.36), p. 17",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10102-1"
+  },
+  {
+    "id": "q-2203-10102-2",
+    "question": "What obstructs choosing flavor and one-form backgrounds independently?",
+    "answer": "The flavor bundle has a lifting obstruction valued in the quotient subgroup C. Apply the Bockstein of the dual charge extension. A nonzero image in degree three gives the 2-group Postnikov class.",
+    "level": "technical",
+    "primary": "2203.10102",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10102-1"
+    ],
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For disjoint ADE flavor loci with the stated torsion assumptions, the kernel of restoring the excised locus records the dual of the central subgroup C divided out of the flavor group. Its dual extension defines the Bockstein used for the Postnikov class.",
+    "source": "§§2.1–2.3, (2.21)–(2.28), pp. 13–15 and (2.34)–(2.36), p. 17",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10102-2"
+  },
+  {
+    "id": "q-2203-10102-3",
+    "question": "Why can ordinary and orbifold homology give different line charges?",
+    "answer": "For a sphere quotient, orbifold first homology retains the abelianized group. On the underlying space one first kills the normal subgroup generated by elements with fixed points. That difference records screening.",
+    "level": "intermediate",
+    "primary": "2203.10102",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10102-1"
+    ],
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For disjoint ADE flavor loci with the stated torsion assumptions, the kernel of restoring the excised locus records the dual of the central subgroup C divided out of the flavor group. Its dual extension defines the Bockstein used for the Postnikov class.",
+    "source": "§§2.1–2.3, (2.21)–(2.28), pp. 13–15 and (2.34)–(2.36), p. 17",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10102-3"
+  },
+  {
+    "id": "q-2203-10102-4",
+    "question": "When does an A₁ flavor circle lead to a nontrivial 2-group?",
+    "answer": "For the cyclic family with weights (1,1,2n−2), the order-two subgroup sits in the order-2n group of charges on the complement. This extension splits for odd n. Even n gives the nontrivial 2-group with SO(3) flavor.",
+    "level": "technical",
+    "primary": "2203.10102",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10102-2"
+    ],
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For a cyclic quotient of order 2n with weights (1,1,2n−2), the localized flavor group is SO(3) and the one-form symmetry is cyclic of order n. The 2-group is nontrivial for even n.",
+    "source": "§3.1.2, (3.16)–(3.24) and subsequent example, pp. 23–24",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10102-4"
+  },
+  {
+    "id": "q-2203-10102-5",
+    "question": "Can boundary topology see the exceptional enhancement of the T₃ theory?",
+    "answer": "The construction finds the manifest SU(3)³ quotient. Its embedding is compatible with E₆ modulo its center, but the enhanced algebra requires additional information.",
+    "level": "intermediate",
+    "primary": "2203.10102",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10102-3"
+    ],
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "reason": "For the standard product quotient engineering the five-dimensional T_N system the geometric flavor group divides the product of three SU(N) factors by two center factors.",
+    "source": "§3.1.5, (3.51)–(3.55), pp. 28–29 and Appendix B, (B.15)–(B.19), pp. 67–68",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10102-5"
+  },
+  {
+    "id": "q-2203-10102-6",
+    "question": "What changes when both intersecting seven-brane stacks supply flavor symmetries?",
+    "answer": "With two transverse non-compact I-type components over the flat base, the common cyclic subgroup acts trivially on the bifundamental. It enters the flavor quotient and there is no residual electric one-form symmetry.",
+    "level": "intermediate",
+    "primary": "2203.10102",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10102-4"
+    ],
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "reason": "Two transverse non-compact I-type components over the axes in the flat base give a diagonal quotient of the non-Abelian flavor group and trivial electric one-form symmetry.",
+    "source": "§4.3, (4.35)–(4.44), p. 40",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10102-6"
+  },
+  {
+    "id": "q-2203-10102-7",
+    "question": "Can one study global symmetries in a proposed G₂ compactification without its metric?",
+    "answer": "The M-theory circle bundle away from the D6 loci has an Euler class fixed by the fluxes. In the vector-like SQCD example the Gysin and gluing sequences then determine the common center quotient. Existence of the metric is a separate issue.",
+    "level": "broad",
+    "primary": "2203.10102",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10102-5"
+    ],
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "reason": "Vector-like matter in the proposed lift of the D6 construction screens the electric one-form symmetry. A common color and flavor center persists in the flavor quotient.",
+    "source": "§5.2.1, (5.16)–(5.24), p. 50. Compare the chiral construction in Appendix A.",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10102-7"
+  },
+  {
+    "id": "q-2203-10022-1",
+    "question": "How can one construct charged lines directly in an elliptic fibration?",
+    "answer": "Fiber a vanishing one-cycle over a path from the discriminant to the boundary. An M2-brane on this relative two-cycle gives a line. Compact curves identify charges by screening.",
+    "level": "broad",
+    "primary": "2203.10022",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10022-1"
+    ],
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "reason": "A Kodaira thimble in a local A-type model has a compact rational representative. Integral shifts correspond to compact curves, giving the center pairing modulo one.",
+    "source": "§§2.2, 3.1.1, (3.4)–(3.7), p. 15 and §3.1.3, (3.17)–(3.21), pp. 18–20",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10022-1"
+  },
+  {
+    "id": "q-2203-10022-2",
+    "question": "Why can disconnected discriminant components change a thimble calculation?",
+    "answer": "Compact cycles can stretch between different components. Their intersections enter the rational representative. Two mutually local stacks with sizes m and n on a local K3 give a cyclic group of order m+n.",
+    "level": "technical",
+    "primary": "2203.10022",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10022-1"
+    ],
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "reason": "A Kodaira thimble in a local A-type model has a compact rational representative. Integral shifts correspond to compact curves, giving the center pairing modulo one.",
+    "source": "§§2.2, 3.1.1, (3.4)–(3.7), p. 15 and §3.1.3, (3.17)–(3.21), pp. 18–20",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10022-2"
+  },
+  {
+    "id": "q-2203-10022-3",
+    "question": "Which part of the center survives bifundamental matter?",
+    "answer": "For SU(m) and SU(n) with a single bifundamental and no further screening, the center acting trivially on the matter is cyclic of order gcd(m,n). The fibral symmetry thus disappears when m and n are coprime.",
+    "level": "intermediate",
+    "primary": "2203.10022",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10022-2"
+    ],
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "reason": "For a transverse Iₘ–Iₙ collision with bifundamental matter, the surviving fibral charge group is cyclic of order gcd(m,n). Box graphs and resolutions give the same answer.",
+    "source": "§4.2.1, (4.19)–(4.22), p. 30 and §4.3.1, (4.41)–(4.43), p. 34",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10022-3"
+  },
+  {
+    "id": "q-2203-10022-4",
+    "question": "Can box graphs replace a full resolution when testing screening?",
+    "answer": "In the quiver examples the graphs give the splitting of the fiber into weight curves. Test for integral intersections with all such curves. Weights differing by roots give the same test modulo one.",
+    "level": "technical",
+    "primary": "2203.10022",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10022-2"
+    ],
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "reason": "For a transverse Iₘ–Iₙ collision with bifundamental matter, the surviving fibral charge group is cyclic of order gcd(m,n). Box graphs and resolutions give the same answer.",
+    "source": "§4.2.1, (4.19)–(4.22), p. 30 and §4.3.1, (4.41)–(4.43), p. 34",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10022-4"
+  },
+  {
+    "id": "q-2203-10022-5",
+    "question": "Does Mordell–Weil torsion fix the global gauge group of a local theory?",
+    "answer": "The local order-two and order-three examples admit different choices of genuine lines. The global form depends on a polarization even after the spectrum of local operators is known.",
+    "level": "broad",
+    "primary": "2203.10022",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10022-3"
+    ],
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "reason": "In the tuned local models with order-two or order-three sections, enhancement to type III or IV adds no screening curve. Different global forms remain available.",
+    "source": "§§4.4.1–4.4.2, (4.47)–(4.65), pp. 35–38",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10022-5"
+  },
+  {
+    "id": "q-2203-10022-6",
+    "question": "How can two symmetries have a mixed term when each cubic self-coupling vanishes?",
+    "answer": "In the −3 cluster the two independent order-three divisors have integral cubes and fractional mixed triple products. These encode a coupling between the base and fiber sectors.",
+    "level": "intermediate",
+    "primary": "2203.10022",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10022-4"
+    ],
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "reason": "For the −3 non-Higgsable cluster the two cubic self-intersections vanish modulo one while both mixed intersections give 2/3. They encode mixed symmetry data on the circle.",
+    "source": "§5.1.1, (5.5)–(5.7), p. 39",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10022-6"
+  },
+  {
+    "id": "q-2203-10022-7",
+    "question": "Why does a greatest common divisor occur in the torsion of a Hopf-link fibration?",
+    "answer": "The vanishing circle swept over an interval gives a two-cycle. Monodromies around the two components construct bounding three-chains for n₁ and n₂ copies. The homology calculation gives exact order gcd(n₁,n₂).",
+    "level": "technical",
+    "primary": "2203.10022",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2203-10022-5"
+    ],
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "reason": "For two transverse non-compact I-type components over the coordinate axes, a torsion two-cycle arises by fibering a vanishing cycle between components of the link.",
+    "source": "§6.2, Fig. 10, (6.5), pp. 48–49",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2203-10022-7"
+  },
+  {
+    "id": "q-2201-00018-1",
+    "question": "Can a defect of a relative theory itself be relative?",
+    "answer": "Yes. Mutually nonlocal lines on a four-dimensional defect can require an attached five-dimensional topological system. That system lives as a defect in the seven-dimensional topological theory associated to the six-dimensional parent.",
+    "level": "broad",
+    "primary": "2201.00018",
+    "secondary": [
+      "2102.01693"
+    ],
+    "alternatives": [
+      "When do punctures contribute their own relative sectors?"
+    ],
+    "results": [
+      "r-2201-00018-1"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "A relative defect inside a relative theory has a map recording attachment to bulk objects and another recording bulk objects squeezed onto the defect. Trapped classes arise from the kernel of attachment modulo the image of squeezing.",
+    "source": "§2.4 (2.14)–(2.17), pp. 17–19. §2.5 (2.33)–(2.41), pp. 25–26.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2201-00018-1"
+  },
+  {
+    "id": "q-2201-00018-2",
+    "question": "How can a sphere with a single puncture yield a one-form symmetry?",
+    "answer": "An untwisted irregular puncture can support trapped lines independently of closed cycles on the punctured sphere. The trapped group then supplies the relative charges from which one chooses a polarization.",
+    "level": "broad",
+    "primary": "2201.00018",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2201-00018-3"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "On a sphere with a single untwisted irregular insertion the line group is the trapped group. The corresponding isolated hypersurface model, when available, computes this group from a torsion kernel on the link.",
+    "source": "§3.1 (3.3)–(3.5), p. 28. §5.1 (5.1)–(5.7), pp. 45–46. §6.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2201-00018-2"
+  },
+  {
+    "id": "q-2201-00018-3",
+    "question": "What distinguishes a genuine puncture line from a trapped line?",
+    "answer": "Genuine means that the line needs no attached nontrivial bulk surface. A genuine line can still descend from a surface wrapped around the puncture. Trapped classes quotient by these squeezed lines.",
+    "level": "intermediate",
+    "primary": "2201.00018",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2201-00018-1"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "A relative defect inside a relative theory has a map recording attachment to bulk objects and another recording bulk objects squeezed onto the defect. Trapped classes arise from the kernel of attachment modulo the image of squeezing.",
+    "source": "§2.4 (2.14)–(2.17), pp. 17–19. §2.5 (2.33)–(2.41), pp. 25–26.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2201-00018-3"
+  },
+  {
+    "id": "q-2201-00018-4",
+    "question": "What replaces ordinary homology when punctures admit surface endpoints?",
+    "answer": "One adds local line data and paths carrying compatible endpoint charges to the transported cycles. A small loop and the puncture line obtained by squeezing that loop must be identified.",
+    "level": "technical",
+    "primary": "2201.00018",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2201-00018-2"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "Puncture magnetic lines map onto bulk charges that can end at the puncture. The electric sequence is dual. Class S combines these local groups with transported charges on the curve, identifying small loops with their squeezed lines.",
+    "source": "§§4.1–4.3 (4.9), (4.25)–(4.31), (4.55)–(4.63), pp. 34–44.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2201-00018-4"
+  },
+  {
+    "id": "q-2201-00018-5",
+    "question": "Can the attachment data be reconstructed just from the orders of the finite groups?",
+    "answer": "No. A lifted order-two bulk element can have order four upstairs. The D-series example requires a non-split extension, so treating trapped and inherited contributions as independent summands loses information.",
+    "level": "technical",
+    "primary": "2201.00018",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2201-00018-5"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "The proposed untwisted A families have trivial trapped part. Certain D families allow a non-split extension with order-four lifts. For an explicit D₆ example the genuine group has invariant factors 2, 2 and 4.",
+    "source": "§7.2 (7.5), p. 71. §8.4 (8.42)–(8.43), p. 85. §8.5 (8.57)–(8.63), pp. 87–88.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2201-00018-5"
+  },
+  {
+    "id": "q-2201-00018-6",
+    "question": "What does spectral monodromy measure in a local ALE fibration?",
+    "answer": "On the root lattice, the torsion cokernel of monodromy minus the identity computes a boundary group identified with genuine puncture lines in tested examples. Additional maps determine which electric classes descend from the bulk.",
+    "level": "technical",
+    "primary": "2201.00018",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2201-00018-4"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "A mapping torus of the ALE fiber gives a torsion cokernel on its root lattice. The checks identify this group with the genuine lines of the puncture, retaining the electric lines obtainable by squeezing.",
+    "source": "§5.3 (5.56)–(5.62), pp. 54–55. §11, p. 110. Appendix B, pp. 114–116.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2201-00018-6"
+  },
+  {
+    "id": "q-2201-00018-7",
+    "question": "Can a puncture carry intrinsic line charges when the six-dimensional center is trivial?",
+    "answer": "Yes. Table 13 gives a trapped group ℤ₅ × ℤ₅ for the untwisted E₈ puncture with b = 20 and k = 24. Since the E₈ center is trivial, none of those charges can come from squeezing a bulk center charge.",
+    "level": "intermediate",
+    "primary": "2201.00018",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2201-00018-6"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "For the untwisted exceptional hypersurface punctures studied, combining the trapped and genuine data yields split electric extensions. The trivial E₈ center eliminates the bulk electric image altogether. For b = 20 and k = 24, the E₈ trapped group is ℤ₅ × ℤ₅.",
+    "source": "§10 (10.4)–(10.6), p. 100. Tables 8–13 and §§10.2–10.3.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2201-00018-7"
+  },
+  {
+    "id": "q-2106-10265-1",
+    "question": "How can confinement be diagnosed without a Lagrangian?",
+    "answer": "For the untwisted A-series deformations considered, cycles of the vacuum curve predict which genuine line charges have perimeter law. Any remaining genuine classes give a nontrivial unbroken one-form symmetry.",
+    "level": "broad",
+    "primary": "2106.10265",
+    "secondary": [
+      "2102.01693"
+    ],
+    "alternatives": [
+      "How can one test the area law in a non-Lagrangian vacuum?"
+    ],
+    "results": [
+      "r-2106-10265-2"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "Project cycles of the vacuum curve, intersect with the allowed charge chains S and take their image under the screening quotient q. The unbroken symmetry is dual to genuine line charges modulo the resulting perimeter subgroup.",
+    "source": "§3.5 (3.37)–(3.45), pp. 31–34.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2106-10265-1"
+  },
+  {
+    "id": "q-2106-10265-2",
+    "question": "Why is a pair of eigenvalue equations insufficient to specify an N=1 curve?",
+    "answer": "The eigenvalues must belong to common eigenvectors of commuting Higgs fields. Their sheet permutations must agree in a consistent pairing, with the prescribed singular behavior maintained.",
+    "level": "technical",
+    "primary": "2106.10265",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2106-10265-1"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "Vacuum data are encoded by a paired cover of two commuting Higgs fields. Matching monodromies constrains candidate degenerations, followed by holomorphic checks at fixed boundary conditions.",
+    "source": "§§3.3–3.4 (3.28)–(3.36), pp. 27–31. Appendix D, pp. 76–80.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2106-10265-2"
+  },
+  {
+    "id": "q-2106-10265-3",
+    "question": "Why do strings represented by M2-branes fail to conserve every winding charge?",
+    "answer": "An M2 can end on the M5 supporting the vacuum curve. A winding represented on that curve can therefore disappear. One must still impose puncture restrictions and select genuine lines.",
+    "level": "intermediate",
+    "primary": "2106.10265",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2106-10265-2"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "Project cycles of the vacuum curve, intersect with the allowed charge chains S and take their image under the screening quotient q. The unbroken symmetry is dual to genuine line charges modulo the resulting perimeter subgroup.",
+    "source": "§3.5 (3.37)–(3.45), pp. 31–34.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2106-10265-3"
+  },
+  {
+    "id": "q-2106-10265-4",
+    "question": "Does changing the global gauge group change which vacua confine?",
+    "answer": "For gauge algebra su(2), both vacua confine the genuine Wilson line of SU(2). For SO(3) with the purely magnetic polarization the magnetic generator has perimeter law in the monopole vacuum and area law in the dyon vacuum.",
+    "level": "intermediate",
+    "primary": "2106.10265",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2106-10265-3"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "For pure super-Yang–Mills the r-th branch identifies perimeter charges generated by a dyon H+rW. In the simply connected theory all nontrivial purely electric classes thus have area law.",
+    "source": "§2.3 (2.22)–(2.26), pp. 16–17. §4.5 (4.19)–(4.32), pp. 41–43.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2106-10265-4"
+  },
+  {
+    "id": "q-2106-10265-5",
+    "question": "How does a difference of dyon labels enter the confinement index?",
+    "answer": "Subtracting H+r₂W from H+r₁W leaves an electric class (r₁−r₂)W. Together with block windings n₁W and n₂W this generates the electric perimeter subgroup, giving the greatest common divisor formula.",
+    "level": "technical",
+    "primary": "2106.10265",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2106-10265-4"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "With a cubic superpotential and two blocks of sizes n₁ and n₂, windings around each block and the difference of the two dyonic charges reproduce the confinement index.",
+    "source": "§5 (5.4)–(5.5), p. 45. §§5.2–5.3 (5.26)–(5.28), pp. 52–53. Appendices C–E.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2106-10265-5"
+  },
+  {
+    "id": "q-2106-10265-6",
+    "question": "Can gauging a non-Lagrangian matter sector lead to confinement?",
+    "answer": "Gauging the three su(3) factors of the E₆ Minahan–Nemeschansky theory and applying the specified deformation produces a candidate vacuum preserving the full electric ℤ₃ × ℤ₃ one-form symmetry.",
+    "level": "broad",
+    "primary": "2106.10265",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2106-10265-5"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "Specific rotations of a sphere with n irregular P₀ punctures give confining vacua. For prime n the full electric one-form symmetry survives in the exhibited vacuum, while composite n can admit perimeter-law combinations of Wilson charges.",
+    "source": "§§6.2–6.3 (6.23)–(6.32), pp. 58–60.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2106-10265-6"
+  },
+  {
+    "id": "q-2106-10265-7",
+    "question": "Why does primality matter for the Pₙ,ₙ example?",
+    "answer": "If k is a proper nontrivial divisor of n, multiplying the sum of k chosen Wilson generators by n/k yields a perimeter combination in the illustrated vacuum, even though each generator has area law.",
+    "level": "technical",
+    "primary": "2106.10265",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2106-10265-5"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "Specific rotations of a sphere with n irregular P₀ punctures give confining vacua. For prime n the full electric one-form symmetry survives in the exhibited vacuum, while composite n can admit perimeter-law combinations of Wilson charges.",
+    "source": "§§6.2–6.3 (6.23)–(6.32), pp. 58–60.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2106-10265-7"
+  },
+  {
+    "id": "q-2102-01693-1",
+    "question": "Why can different four-dimensional theories share the same local operator algebra?",
+    "answer": "Discrete choices of mutually local line charges can distinguish their global forms. In class S a polarization Λ picks the genuine line sector and its character group acts as a one-form symmetry.",
+    "level": "broad",
+    "primary": "2102.01693",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2102-01693-1"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "A typical regular puncture contributes no independent charge from a small loop with an allowed label. For untwisted regular insertions the usual closed-curve group survives, with the one-form symmetry dual to the selected maximal mutually local subgroup.",
+    "source": "§3.1 (3.1)–(3.5), p. 9. §§4.1–4.2 (4.1), pp. 19–24. §4.4, pp. 45–48. §6.2, figs. 42–43.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2102-01693-1"
+  },
+  {
+    "id": "q-2102-01693-2",
+    "question": "Does adding regular punctures always increase the number of line charges?",
+    "answer": "After resolving any atypical punctures, an untwisted regular puncture adds no independent small-loop class modulo screening and flavor. At a twisted regular puncture the monodromy still restricts the allowed labels.",
+    "level": "intermediate",
+    "primary": "2102.01693",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2102-01693-1"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "A typical regular puncture contributes no independent charge from a small loop with an allowed label. For untwisted regular insertions the usual closed-curve group survives, with the one-form symmetry dual to the selected maximal mutually local subgroup.",
+    "source": "§3.1 (3.1)–(3.5), p. 9. §§4.1–4.2 (4.1), pp. 19–24. §4.4, pp. 45–48. §6.2, figs. 42–43.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2102-01693-2"
+  },
+  {
+    "id": "q-2102-01693-3",
+    "question": "Why do invariants and coinvariants appear on different cycles of a twisted handle?",
+    "answer": "A line crossing a twist must close with the same label. Sliding a parallel line around the handle identifies its label with the transformed one. The first operation selects invariants and the second imposes a quotient.",
+    "level": "technical",
+    "primary": "2102.01693",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2102-01693-2"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "A closed order-two twist along B selects invariant charges along A and coinvariants along B. For A of odd rank with the nontrivial automorphism both factors have order two and their generators pair to one half.",
+    "source": "§3.2 (3.13)–(3.22), pp. 11–14.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2102-01693-3"
+  },
+  {
+    "id": "q-2102-01693-4",
+    "question": "Can compactification produce an emergent one-form symmetry?",
+    "answer": "On the outer-twisted A₂ₙ torus a screening instanton becomes infinitely massive as the torus shrinks. A genuine order-two symmetry survives after choosing any of the three allowed line polarizations.",
+    "level": "broad",
+    "primary": "2102.01693",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2102-01693-3"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "The outer-twisted A₂ₙ torus has trivial inherited group but acquires electric and magnetic order-two line classes in the four-dimensional limit. The five-dimensional instanton particle screening the electric line decouples.",
+    "source": "§3.2 (3.24) and discussion, pp. 15–16.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2102-01693-4"
+  },
+  {
+    "id": "q-2102-01693-5",
+    "question": "Which type IIB boundary cycles can support charges of four-dimensional lines?",
+    "answer": "A relative D3-brane three-cycle must bound the proposed two-cycle in the interior. Exactness then identifies line charges modulo compact D3-branes with the kernel of inclusion on second homology.",
+    "level": "technical",
+    "primary": "2102.01693",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2102-01693-4"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "D3-branes on relative three-cycles modulo screening by compact cycles give the kernel of the map from boundary two-cycles into the threefold. This accounts geometrically for moving invariant labels through regular punctures.",
+    "source": "§6.2 (6.5)–(6.16), pp. 54–57.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2102-01693-5"
+  },
+  {
+    "id": "q-2102-01693-6",
+    "question": "How can a sphere carry both electric and magnetic line charges?",
+    "answer": "With two irregular P₀ punctures the electric charge can wind around one puncture and the magnetic charge can follow a path joining them. Both survive the allowed puncture relations.",
+    "level": "intermediate",
+    "primary": "2102.01693",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2102-01693-5"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "For two P₀ irregular punctures in the A series a wrapping loop and a path joining the punctures carry the electric and magnetic generators of pure gauge theory.",
+    "source": "§5 (5.3)–(5.4), pp. 49–50.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2102-01693-6"
+  },
+  {
+    "id": "q-2102-01693-7",
+    "question": "What is the Dirac pairing on an outer-twisted A₂ₙ₋₁ handle?",
+    "answer": "In the inherited sector the invariant charge n and the odd coinvariant class have pairing one half modulo one. A choice of polarization cannot include both as independent genuine generators.",
+    "level": "technical",
+    "primary": "2102.01693",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2102-01693-2"
+    ],
+    "topics": [
+      "class-s"
+    ],
+    "reason": "A closed order-two twist along B selects invariant charges along A and coinvariants along B. For A of odd rank with the nontrivial automorphism both factors have order two and their generators pair to one half.",
+    "source": "§3.2 (3.13)–(3.22), pp. 11–14.",
+    "url": "https://www.max-hubner.com/research/class-s/#q-2102-01693-7"
+  },
+  {
+    "id": "q-2009-07136-1",
+    "question": "What information does color add to supersymmetric quantum mechanics on a three-manifold?",
+    "answer": "A constrained fermion labels the Lie algebra component of a form. Quantization then gives the same differential as the seven-dimensional gauge theory and allows different root sectors to enter one overlap integral.",
+    "level": "broad",
+    "primary": "2009.07136",
+    "secondary": [
+      "1812.06072"
+    ],
+    "alternatives": [
+      "How can a particle probe follow a root under monodromy?"
+    ],
+    "results": [
+      "r-2009-07136-1"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Quantization of the constrained colored particle recovers the gauge zero-mode complex of adjoint-valued forms. With a split Cartan background and vanishing gauge field, the supercharge restricts to a Witten differential for each root.",
+    "source": "§§4.2–4.4, pp. 24–28, (4.13)–(4.14), §5.1, p. 30, (5.8), Appendix C, (C.11)–(C.15), Appendix D.1, (D.13)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2009-07136-1"
+  },
+  {
+    "id": "q-2009-07136-2",
+    "question": "How does a single gauge-theory supercharge produce a family of Witten complexes?",
+    "answer": "For a split diagonal Higgs field and zero gauge connection, commutation with the Higgs field multiplies each root generator by a one-form. Cartan generators see the ordinary exterior derivative.",
+    "level": "technical",
+    "primary": "2009.07136",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2009-07136-1"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Quantization of the constrained colored particle recovers the gauge zero-mode complex of adjoint-valued forms. With a split Cartan background and vanishing gauge field, the supercharge restricts to a Witten differential for each root.",
+    "source": "§§4.2–4.4, pp. 24–28, (4.13)–(4.14), §5.1, p. 30, (5.8), Appendix C, (C.11)–(C.15), Appendix D.1, (D.13)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2009-07136-2"
+  },
+  {
+    "id": "q-2009-07136-3",
+    "question": "How can a membrane contribution to a cubic interaction be calculated by localization?",
+    "answer": "In the local gauge description, three wavefunctions propagate on half-lines ending at a common point. The localized configurations are Y-shaped trajectories with a sign fixed by the fermion determinant. The outgoing root is the sum of the incoming roots.",
+    "level": "intermediate",
+    "primary": "2009.07136",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2009-07136-2"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Localization expresses the cubic overlap as a signed sum of Y-shaped flow trees. For exact profiles its leading exponential is fixed by the endpoint potentials. The product descends to a cup product on cohomology.",
+    "source": "§5.2, pp. 32–37, (5.13), (5.23)–(5.29)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2009-07136-3"
+  },
+  {
+    "id": "q-2009-07136-4",
+    "question": "When can two geometrically allowed flow trees cancel in the superpotential?",
+    "answer": "With exact root profiles, the leading exponential depends on the three endpoints. Two trees with the same endpoints can therefore have equal weight and opposite orientation signs.",
+    "level": "technical",
+    "primary": "2009.07136",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2009-07136-2"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Localization expresses the cubic overlap as a signed sum of Y-shaped flow trees. For exact profiles its leading exponential is fixed by the endpoint potentials. The product descends to a cup product on cohomology.",
+    "source": "§5.2, pp. 32–37, (5.13), (5.23)–(5.29)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2009-07136-4"
+  },
+  {
+    "id": "q-2009-07136-5",
+    "question": "What happens to charged states when the sheets of a spectral cover are permuted?",
+    "answer": "The wavefunction must continue in the root sector selected by the monodromy. In the cyclic examples the components in an orbit glue to a state on the cover, with a single globally defined one-form governing its motion.",
+    "level": "broad",
+    "primary": "2009.07136",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2009-07136-3"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Monodromy glues root sectors into orbits. The associated quantum mechanics can live on a spectral cover component. In the reflection-symmetric two-sheet SU(4) example, the degree-one and degree-two Novikov groups each have rank ℓ−2.",
+    "source": "§3.2, pp. 15–17, (3.8)–(3.12), §§6.1–6.3, pp. 39–46, (6.4), (6.16)–(6.27)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2009-07136-5"
+  },
+  {
+    "id": "q-2009-07136-6",
+    "question": "What are the massless multiplicities in the reflection-symmetric double-cover example?",
+    "answer": "For ℓ disks in the SU(4) construction the relevant Novikov groups in degrees one and two each have dimension ℓ−2. Reflection cancels paired instantons, a property specific to this geometry.",
+    "level": "technical",
+    "primary": "2009.07136",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2009-07136-3"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Monodromy glues root sectors into orbits. The associated quantum mechanics can live on a spectral cover component. In the reflection-symmetric two-sheet SU(4) example, the degree-one and degree-two Novikov groups each have rank ℓ−2.",
+    "source": "§3.2, pp. 15–17, (3.8)–(3.12), §§6.1–6.3, pp. 39–46, (6.4), (6.16)–(6.27)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2009-07136-6"
+  },
+  {
+    "id": "q-2009-07136-7",
+    "question": "Can a flat connection change which chiral multiplets acquire masses?",
+    "answer": "Yes. The relative phase of two tunnelling paths measures the holonomy around the resulting closed loop. A nontrivial phase can spoil a cancellation and generate a mass even at zero curvature.",
+    "level": "intermediate",
+    "primary": "2009.07136",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2009-07136-4"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "A flat Abelian connection weights instantons by parallel transport. Two flows of equal magnitude and opposite sign no longer cancel if the relative Wilson phase is nontrivial.",
+    "source": "§6.4, pp. 47–49, Fig. 10, (6.30)–(6.33)",
+    "url": "https://www.max-hubner.com/research/g2/#q-2009-07136-7"
+  },
+  {
+    "id": "q-2006-01694-1",
+    "question": "What does a circle reduction contribute to a search for five-dimensional fixed points?",
+    "answer": "It provides a marginal Kaluza–Klein theory. Suitable mass deformations can then reach genuine five-dimensional fixed points. The unequal exceptional collisions give three concrete starting geometries.",
+    "level": "broad",
+    "primary": "2006.01694",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2006-01694-1"
+    ],
+    "topics": [
+      "geometry"
+    ],
+    "reason": "Counting irreducible compact surfaces gives marginal ranks 10, 18 and 20 for the (6,7), (6,8) and (7,8) collisions, respectively.",
+    "source": "§2.3, (2.15)–(2.18), pp. 8–9",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2006-01694-1"
+  },
+  {
+    "id": "q-2006-01694-2",
+    "question": "How does a non-flat fiber encode Coulomb rank?",
+    "answer": "Count its irreducible compact surface components. In the resolved E₆–E₇ collision ten such surfaces contribute. A blowup whose proposed component is excluded by a projective relation contributes nothing.",
+    "level": "intermediate",
+    "primary": "2006.01694",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2006-01694-1"
+    ],
+    "topics": [
+      "geometry"
+    ],
+    "reason": "Counting irreducible compact surfaces gives marginal ranks 10, 18 and 20 for the (6,7), (6,8) and (7,8) collisions, respectively.",
+    "source": "§2.3, (2.15)–(2.18), pp. 8–9",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2006-01694-2"
+  },
+  {
+    "id": "q-2006-01694-3",
+    "question": "How does one identify a flavor curve among the Cartan fibers?",
+    "answer": "Intersect the squared Cartan divisor with each compact surface and weight the results by the transverse pullback multiplicities. In these simply laced models a total of −2 identifies a flavor curve.",
+    "level": "technical",
+    "primary": "2006.01694",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2006-01694-2"
+    ],
+    "topics": [
+      "geometry"
+    ],
+    "reason": "Reduced triple intersections detect which Cartan fibers lie in the compact surface union. The three resulting marginal diagrams each contain two rational curves of self-intersection −1.",
+    "source": "§§2.4–2.7, (2.29)–(2.34), pp. 11–12 and (2.42)–(2.43), Figs. 7–9, pp. 20–21",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2006-01694-3"
+  },
+  {
+    "id": "q-2006-01694-4",
+    "question": "Which flops represent decoupling a hypermultiplet?",
+    "answer": "An internal flop can move a curve between compact surfaces while preserving their combined fiber diagram. Flopping a suitable rational −1 curve out of the compact union gives a descendant.",
+    "level": "intermediate",
+    "primary": "2006.01694",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2006-01694-3"
+    ],
+    "topics": [
+      "geometry"
+    ],
+    "reason": "Iterating curve removal yields 90, 196 and 225 descendant diagrams for (6,7), (6,8) and (7,8), respectively.",
+    "source": "§3.1, (3.1)–(3.3), pp. 21–23",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2006-01694-4"
+  },
+  {
+    "id": "q-2006-01694-5",
+    "question": "How does deleting a vertex change the genus of a neighboring curve?",
+    "answer": "If the deleted rational −1 curve meets a surviving curve with multiplicity m, add m(m−1)/2 to the genus of that curve. The correction vanishes for a transverse single intersection.",
+    "level": "technical",
+    "primary": "2006.01694",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2006-01694-3"
+    ],
+    "topics": [
+      "geometry"
+    ],
+    "reason": "Iterating curve removal yields 90, 196 and 225 descendant diagrams for (6,7), (6,8) and (7,8), respectively.",
+    "source": "§3.1, (3.1)–(3.3), pp. 21–23",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2006-01694-5"
+  },
+  {
+    "id": "q-2006-01694-6",
+    "question": "How many descendants arise from unequal exceptional conformal matter?",
+    "answer": "For E₆–E₇, E₆–E₈ and E₇–E₈, the paper reports 90, 196 and 225 descendant diagrams, respectively, under the specified mass transitions.",
+    "level": "intermediate",
+    "primary": "2006.01694",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2006-01694-3"
+    ],
+    "topics": [
+      "geometry"
+    ],
+    "reason": "Iterating curve removal yields 90, 196 and 225 descendant diagrams for (6,7), (6,8) and (7,8), respectively.",
+    "source": "§3.1, (3.1)–(3.3), pp. 21–23",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2006-01694-6"
+  },
+  {
+    "id": "q-2006-01694-7",
+    "question": "Can a quiver be identified uniquely from the rank and flavor symmetry of a fixed point?",
+    "answer": "The E₆–E₇ tests leave five maximal-depth candidates even with further matter and embedding constraints. A compatible geometric ruling would supply evidence beyond this test.",
+    "level": "broad",
+    "primary": "2006.01694",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-2006-01694-4"
+    ],
+    "topics": [
+      "geometry"
+    ],
+    "reason": "Five maximal-depth quivers survive the tests for (E₆,E₇). One candidate has two symplectic gauge nodes, each of rank five.",
+    "source": "§§3.2–3.3, (3.4)–(3.14), pp. 24–28 and §4",
+    "url": "https://www.max-hubner.com/research/geometry/#q-2006-01694-7"
+  },
+  {
+    "id": "q-1812-06072-1",
+    "question": "How does M-theory on a singular G₂ space produce matter localized at a point?",
+    "answer": "For an ALE fibration the periods over a fiber two-sphere form a one-form on the three-dimensional base. An isolated zero can collapse that sphere and enhance the gauge algebra there. The corresponding localized state can still pair up through tunnelling.",
+    "level": "broad",
+    "primary": "1812.06072",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-1812-06072-1"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "The twisted scalar triplet is a one-form. In the commuting sector its components encode the three hyperkähler periods of a fiber cycle. In the A₁ example the two-sphere collapses where that one-form vanishes.",
+    "source": "§§2.1–2.2, pp. 11–15, (2.18), (2.27)–(2.33)",
+    "url": "https://www.max-hubner.com/research/g2/#q-1812-06072-1"
+  },
+  {
+    "id": "q-1812-06072-2",
+    "question": "Why can counting singular points overestimate the massless four-dimensional spectrum?",
+    "answer": "Isolated critical points generate a Morse complex. Trajectories contribute to its differential, which is the mass matrix between candidate modes. Only cohomology classes survive.",
+    "level": "intermediate",
+    "primary": "1812.06072",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-1812-06072-4"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Localized states can acquire masses from gradient trajectories. For cubic couplings the relevant three-chains meet over a trivalent tree when their fiber classes sum to zero. The volume of a corresponding associative controls the exponential weight of the M2 instanton.",
+    "source": "§5.2, pp. 32–34, (5.10)–(5.17), §§6.2–6.3, pp. 44–49, (6.5)–(6.13), §8.3, (8.12)",
+    "url": "https://www.max-hubner.com/research/g2/#q-1812-06072-2"
+  },
+  {
+    "id": "q-1812-06072-3",
+    "question": "Which boundary conditions convert a Higgs-bundle zero-mode problem into relative cohomology?",
+    "answer": "For the chosen sign of the effective charge, set the tangential component to zero on the negative boundary and impose the complementary normal condition on the positive boundary. Reversing the charge exchanges the two boundaries.",
+    "level": "technical",
+    "primary": "1812.06072",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-1812-06072-2"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "For exact Abelian Higgs profiles, the massless charged fermions of opposite chiralities are counted by the first and second relative Betti numbers of the excised base. The signed difference is independent of the linking rank in the charged-graph model.",
+    "source": "§§4.1–4.3, pp. 23–28, (4.13)–(4.18), (4.28)–(4.30), Appendix C",
+    "url": "https://www.max-hubner.com/research/g2/#q-1812-06072-3"
+  },
+  {
+    "id": "q-1812-06072-4",
+    "question": "Can two charged graphs give the same chiral index but different spectra?",
+    "answer": "Yes. In the S³ model the independent linking rank enters both relative Betti numbers with the same sign. Varying that rank can change the two multiplicities while preserving their difference.",
+    "level": "intermediate",
+    "primary": "1812.06072",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-1812-06072-2"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "For exact Abelian Higgs profiles, the massless charged fermions of opposite chiralities are counted by the first and second relative Betti numbers of the excised base. The signed difference is independent of the linking rank in the charged-graph model.",
+    "source": "§§4.1–4.3, pp. 23–28, (4.13)–(4.18), (4.28)–(4.30), Appendix C",
+    "url": "https://www.max-hubner.com/research/g2/#q-1812-06072-4"
+  },
+  {
+    "id": "q-1812-06072-5",
+    "question": "Why does a circle of matter in a twisted connected sum yield zero net chirality?",
+    "answer": "In the stretched-neck model with orientable negative eigenbundle the normal ground state has degree one. The degree-zero and degree-one classes of the circle then supply states in total degrees one and two, with opposite chirality.",
+    "level": "intermediate",
+    "primary": "1812.06072",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-1812-06072-3"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "In the stretched-neck local models, a critical circle gives a conjugate pair. Resolving a circle into isolated critical points need not generate a net chiral spectrum. Joining two equally signed source circles into one connected graph with two loops changes the relative index by one in magnitude.",
+    "source": "§§5.4–5.5, pp. 36–40, §§7.2–7.4, pp. 53–59, (7.11)–(7.13), (7.18)–(7.19), Fig. 14",
+    "url": "https://www.max-hubner.com/research/g2/#q-1812-06072-5"
+  },
+  {
+    "id": "q-1812-06072-6",
+    "question": "What change of source topology can produce chirality in a local G₂ model?",
+    "answer": "Fusing two circles of the same sign into a connected graph with two loops lowers the component count by one without lowering the loop count. The local index changes by a unit. A compact metric realizing this transition is a separate problem.",
+    "level": "technical",
+    "primary": "1812.06072",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-1812-06072-3"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "In the stretched-neck local models, a critical circle gives a conjugate pair. Resolving a circle into isolated critical points need not generate a net chiral spectrum. Joining two equally signed source circles into one connected graph with two loops changes the relative index by one in magnitude.",
+    "source": "§§5.4–5.5, pp. 36–40, §§7.2–7.4, pp. 53–59, (7.11)–(7.13), (7.18)–(7.19), Fig. 14",
+    "url": "https://www.max-hubner.com/research/g2/#q-1812-06072-6"
+  },
+  {
+    "id": "q-1812-06072-7",
+    "question": "How can three matter fields localized at different points have a Yukawa coupling?",
+    "answer": "One can fiber the vanishing spheres over the three legs of a gradient tree. Their classes must cancel at the common vertex so that the chains close. A Euclidean M2-brane on the resulting associative can contribute to the cubic interaction.",
+    "level": "broad",
+    "primary": "1812.06072",
+    "secondary": [],
+    "alternatives": [],
+    "results": [
+      "r-1812-06072-4"
+    ],
+    "topics": [
+      "g2"
+    ],
+    "reason": "Localized states can acquire masses from gradient trajectories. For cubic couplings the relevant three-chains meet over a trivalent tree when their fiber classes sum to zero. The volume of a corresponding associative controls the exponential weight of the M2 instanton.",
+    "source": "§5.2, pp. 32–34, (5.10)–(5.17), §§6.2–6.3, pp. 44–49, (6.5)–(6.13), §8.3, (8.12)",
+    "url": "https://www.max-hubner.com/research/g2/#q-1812-06072-7"
+  },
+  {
+    "id": "q-2603-12323-8",
+    "question": "How does a cubic coupling recover the finite Heisenberg group of an orbifold?",
+    "answer": "For D3-branes on ℂ³/ℤ₃ the five-dimensional coupling imposes δe₁ = b₁ ∪ c₁ modulo three. Two quotient generators then commute up to a central generator, giving Δ₂₇. Its center may overlap a connected symmetry.",
+    "level": "technical",
+    "primary": "2603.12323",
+    "secondary": [
+      "2212.09743"
+    ],
+    "alternatives": [
+      "Which extension follows from reducing the type IIB Chern–Simons term on the order-three lens space?"
+    ],
+    "results": [
+      "r-2603-12323-6"
+    ],
+    "topics": [
+      "symtft"
+    ],
+    "reason": "For D3-branes probing the order-three orbifold, a cubic type IIB coupling in the five-dimensional symmetry theory reproduces the known non-Abelian group Δ₂₇ as a central extension.",
+    "source": "App. F, pp. 70–73, (F.5)–(F.12), refs. 92–94",
+    "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-8"
+  }
+]

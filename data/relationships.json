@@ -1,0 +1,886 @@
+[
+  {
+    "id": "link-2006.01694-2203.10022",
+    "first": "2006.01694",
+    "second": "2203.10022",
+    "category": "methodological",
+    "explanation": "Both studies use resolved fiber curves and Cartan intersections. The first selects curves controlling mass flows, the second tests integrality on matter curves to identify surviving symmetry generators.",
+    "sources": {
+      "2006.01694": "§§2.5–2.7 and 3.2",
+      "2203.10022": "§§3.3 and 4.1–4.3"
+    },
+    "basis": "inferred",
+    "significance": "high"
+  },
+  {
+    "id": "link-2006.01694-2203.10102",
+    "first": "2006.01694",
+    "second": "2203.10102",
+    "category": "complementary",
+    "explanation": "Unequal exceptional collisions provide marginal geometries and descendant diagrams. The later study of equal ADE factors extracts diagonal flavor quotients on the partially resolved tensor branch. The results address different families.",
+    "sources": {
+      "2006.01694": "§§2.3, 2.7 and 3.1",
+      "2203.10102": "§4.3, (4.46)–(4.53)"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2203.10022-2203.10102",
+    "first": "2203.10022",
+    "second": "2203.10102",
+    "category": "complementary",
+    "explanation": "The one-cycle test in an elliptic boundary underlies the split into base and fiber charge sectors. An I-type intersection can encode either residual gauge-center symmetry or a flavor quotient, depending on compactness.",
+    "sources": {
+      "2203.10022": "§4.2.1, (4.22) and §§6.2–6.3",
+      "2203.10102": "§§4.2–4.3, (4.21)–(4.22), (4.35)–(4.44), ref. 94"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2203.10022-2512.17906",
+    "first": "2203.10022",
+    "second": "2512.17906",
+    "category": "technical foundation",
+    "explanation": "The rational A-type thimble supplies the divisor representative against which the spectral mixed anomaly is compared. The quadratic refinement retains a choice obscured by halving an intersection modulo one.",
+    "sources": {
+      "2203.10022": "§3.1.1, (3.7)",
+      "2512.17906": "§4.1, (4.25)–(4.27), (4.34), ref. 87"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2203.10102-2512.17906",
+    "first": "2203.10102",
+    "second": "2512.17906",
+    "category": "application",
+    "explanation": "The extension of line charges on a singular boundary fixes which twists define ordinary line bundles. The later analysis compares the resulting anomaly data to that obtained with general orbifold twists.",
+    "sources": {
+      "2203.10102": "§§2.2–2.3, (3.2)–(3.5)",
+      "2512.17906": "§2.3, (2.10)–(2.14), §§5.2.1–5.2.2, ref. 62"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2203.10102-2307.13027",
+    "first": "2203.10102",
+    "second": "2307.13027",
+    "category": "application",
+    "explanation": "The local order-four orbifold has an A₁ circle and a non-split extension. In a compact torus quotient several local flavor singularities join into a compact gauge locus.",
+    "sources": {
+      "2203.10102": "§3.1.2, (3.23)–(3.24) with order four",
+      "2307.13027": "§6.2, Fig. 13, ref. 107"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2408.12600-2512.17906",
+    "first": "2408.12600",
+    "second": "2512.17906",
+    "category": "direct continuation",
+    "explanation": "The later work uses the extended triple pairing to pose the refinement problem for 5D anomaly phases. It tests η-invariant prescriptions on singular links.",
+    "sources": {
+      "2408.12600": "§4.1.3, (4.39)–(4.40), §5",
+      "2512.17906": "§5, pp. 32–33, (5.31)–(5.34), ref. 34"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2404.17639-2512.17906",
+    "first": "2404.17639",
+    "second": "2512.17906",
+    "category": "conceptual",
+    "explanation": "One can assign symmetry data at a specified stage of a tachyonic instability. The later paper applies this perspective to a mixed anomaly in a six-dimensional type IIA example, changing the internal dimension.",
+    "sources": {
+      "2404.17639": "§§2.2–2.3 and 3",
+      "2512.17906": "§4.2, (4.35), ref. 31"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2102.01693-2106.10265",
+    "first": "2102.01693",
+    "second": "2106.10265",
+    "category": "application",
+    "explanation": "The loop and open path of the two-P₀ sphere become W and H. The deformation retains the relative charge data and uses projected cycles to decide which linear combinations have perimeter law.",
+    "sources": {
+      "2102.01693": "§5 (5.3)–(5.4)",
+      "2106.10265": "§2.3 (2.19)–(2.26), §3.5 (3.39)"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2102.01693-2201.00018",
+    "first": "2102.01693",
+    "second": "2201.00018",
+    "category": "generalization",
+    "explanation": "The regular-puncture loop rule is the case of trivial puncture group. For an irregular insertion the wrapped loop can instead equal a local electric line, and the defect can have further trapped charges.",
+    "sources": {
+      "2102.01693": "§§4.1–4.2, §6.2 figs. 42–43",
+      "2201.00018": "§4.2 (4.31), §4.3 (4.55)–(4.56)"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2106.10265-2201.00018",
+    "first": "2106.10265",
+    "second": "2201.00018",
+    "category": "refinement",
+    "explanation": "The confinement calculation uses which surface charges can end and which loops are screened. Attachment and squeezing refine these data for punctures carrying internal lines. Extending the vacuum prescription to these lines is a further question.",
+    "sources": {
+      "2106.10265": "§3.2 (3.5)–(3.8) and §7",
+      "2201.00018": "§4.1 (4.9)–(4.30) and §11, p. 110"
+    },
+    "basis": "inferred",
+    "significance": "high"
+  },
+  {
+    "id": "link-2201.00018-2203.10022",
+    "first": "2201.00018",
+    "second": "2203.10022",
+    "category": "shared topological technique",
+    "explanation": "Both calculations use torsion in a mapping-torus cokernel. The puncture calculation transports two-cycles of an ALE fiber. The elliptic example transports one-cycles of a torus using ordered seven-brane monodromies.",
+    "sources": {
+      "2201.00018": "§5.3 (5.56)–(5.60)",
+      "2203.10022": "§3 (3.18), p. 19 and (6.2)"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2201.00018-2408.12600",
+    "first": "2201.00018",
+    "second": "2408.12600",
+    "category": "conceptual comparison",
+    "explanation": "Local and ambient topological sectors have compatible choices of genuine defects in both constructions. A puncture in a relative theory and a corner coupled to higher-dimensional edge degrees of freedom have distinct bulk geometries.",
+    "sources": {
+      "2201.00018": "§2.4 (2.24)–(2.25)",
+      "2408.12600": "§§2.1–2.3, §§3.2–3.4"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2209.03343-2212.09743",
+    "first": "2209.03343",
+    "second": "2212.09743",
+    "category": "generalization",
+    "explanation": "The brane-at-infinity prescription extends to seven-branes on the entire D3 link. Monodromy and the endpoints of its cut then determine interface data.",
+    "sources": {
+      "2209.03343": "§2, pp. 3–5",
+      "2212.09743": "§2.1, pp. 9–16, citing [103]"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2209.03343-2305.09665",
+    "first": "2209.03343",
+    "second": "2305.09665",
+    "category": "generalization",
+    "explanation": "For free charges the internal torsion linking form is replaced by integral intersection. Raising the dimension of the wrapped cycle by one leads to fluxbranes and curvature couplings.",
+    "sources": {
+      "2209.03343": "§2, (2.3)–(2.8)",
+      "2305.09665": "§2, (2.3)–(2.13), citing [5]"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2209.03343-2307.13027",
+    "first": "2209.03343",
+    "second": "2307.13027",
+    "category": "direct continuation",
+    "explanation": "A qualitative question about branes becoming dynamical when infinity disappears is made quantitative by tracking which local cycles close or bound in compact models.",
+    "sources": {
+      "2209.03343": "§5, p. 21",
+      "2307.13027": "§2.1, citing [134], §§3–4.1, (4.7)"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2305.09665-2307.13027",
+    "first": "2305.09665",
+    "second": "2307.13027",
+    "category": "application",
+    "explanation": "The fluxbrane construction for free cycles is used on the fiber and the restricted zero section at a common boundary of elliptic threefold patches. This extends the detector construction beyond the monopole example.",
+    "sources": {
+      "2305.09665": "§2, (2.7)–(2.13)",
+      "2307.13027": "§6.3, p. 59, following (6.53), citing [181]"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2203.10022-2307.13027",
+    "first": "2203.10022",
+    "second": "2307.13027",
+    "category": "technical foundation",
+    "explanation": "Compact representatives for Kodaira thimbles translate boundary linking into rational intersections. On compact K3, integrality in the full lattice determines the central quotient.",
+    "sources": {
+      "2203.10022": "§§3.1–3.3",
+      "2307.13027": "§4.2.1, (4.30)–(4.42), §5.3, citing [234]"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2212.09743-2503.16427",
+    "first": "2212.09743",
+    "second": "2503.16427",
+    "category": "application",
+    "explanation": "The wrapped seven-brane description of duality and triality defects supplies the Kodaira data for estimating a thermal insertion by its bulk deficit angle.",
+    "sources": {
+      "2212.09743": "§4.3, (4.10)–(4.19), Table 1",
+      "2503.16427": "§3.2, citing [6]"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2307.13027-2310.12980",
+    "first": "2307.13027",
+    "second": "2310.12980",
+    "category": "conceptual foundation",
+    "explanation": "Several local symmetry theories can share a boundary with Abelian degrees of freedom in the K3 decoupling limit. SymTrees develop the junction description in multi-sector field theory without assuming a compact gravitational completion.",
+    "sources": {
+      "2307.13027": "§4.3, pp. 27–28, Fig. 4",
+      "2310.12980": "Fig. 7, §9, p. 69, citing [41]"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2209.03343-2401.09538",
+    "first": "2209.03343",
+    "second": "2401.09538",
+    "category": "conceptual foundation",
+    "explanation": "The wrapped magnetic brane at infinity supplies a microscopic example of a topological sector that survives at the conformal boundary. The reconstruction argument asks why metric dependence must reappear in the interior.",
+    "sources": {
+      "2209.03343": "§2",
+      "2401.09538": "§2.6 and §3, ref. 13"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2401.09538-2501.17911",
+    "first": "2401.09538",
+    "second": "2501.17911",
+    "category": "explicit realization",
+    "explanation": "The proposed bulk soliton for an internal isometry is realized as a monodromy of the internal metric fibration. The Cartan solution supplies a deficit and hence tension.",
+    "sources": {
+      "2401.09538": "§3, pp. 17–18",
+      "2501.17911": "§§3.3–3.5, (3.24), ref. 5"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2401.09538-2503.16427",
+    "first": "2401.09538",
+    "second": "2503.16427",
+    "category": "application",
+    "explanation": "The metric-dependent part of the reconstructed brane action becomes observable as a shift in the gravitational action of the twisted thermal saddle.",
+    "sources": {
+      "2401.09538": "§2.6, (2.9)",
+      "2503.16427": "§§1–2.1, (2.11)–(2.16), ref. 7"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2501.17911-2503.16427",
+    "first": "2501.17911",
+    "second": "2503.16427",
+    "category": "application",
+    "explanation": "The small-angle Cartan deficit fixes the gravitational entropy coefficient compared to the variation of the supersymmetric index.",
+    "sources": {
+      "2501.17911": "§3.5.1, (3.23)–(3.24)",
+      "2503.16427": "§3.3, (3.14)–(3.17), note 15 and ref. 40"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2401.09538-2505.23887",
+    "first": "2401.09538",
+    "second": "2505.23887",
+    "category": "generalization",
+    "explanation": "The asymptotic symmetry theory adjacent to a semiclassical bulk is generalized to several boundary components. Gluing then constrains the allowed correlated choices of global form.",
+    "sources": {
+      "2401.09538": "§2.4, fig. 6",
+      "2505.23887": "§4.2, figs. 6–8, ref. 20"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2503.16427-2505.23887",
+    "first": "2503.16427",
+    "second": "2505.23887",
+    "category": "complementary perspective",
+    "explanation": "The thermal calculation evaluates an operator on one side of the thermofield double. The later analysis asks which pairs of topological conditions admit that common preparation.",
+    "sources": {
+      "2503.16427": "§4, (4.1)–(4.2)",
+      "2505.23887": "§4.2.2, (4.14)–(4.15)"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2310.12980-2505.23887",
+    "first": "2310.12980",
+    "second": "2505.23887",
+    "category": "complementary perspective",
+    "explanation": "Global data can correlate sectors in a tree. In the wavefunction picture a bulk boundary state weights products of local partition functions. The latter is a distinct mechanism from averaging over nearby ranks.",
+    "sources": {
+      "2310.12980": "§2, §8.1",
+      "2505.23887": "§4.1, (4.2)–(4.4), ref. 18"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2209.03343-2310.12980",
+    "first": "2209.03343",
+    "second": "2310.12980",
+    "category": "extension to a different physical setting",
+    "explanation": "Magnetic branes on cycles at infinity link charged defects. Following those cycles through the critical shell of a Higgsing determines how the action distributes across two throats.",
+    "sources": {
+      "2209.03343": "§2, (2.1)–(2.6)",
+      "2310.12980": "§4.1, pp. 32–33, ref. 35 and §4.4, pp. 40–42, Fig. 9"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2310.12980-2408.12600",
+    "first": "2310.12980",
+    "second": "2408.12600",
+    "category": "technical foundation",
+    "explanation": "The second interval in the relative construction uses trivalent junctions of the type analyzed for a multi-sector theory. The geometry can also glue multiple corner systems into a tree.",
+    "sources": {
+      "2310.12980": "§2, Figs. 4–7, §3.1",
+      "2408.12600": "§2.1, (2.6), §3.5, Fig. 17, ref. 26"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2203.10102-2408.12600",
+    "first": "2203.10102",
+    "second": "2408.12600",
+    "category": "alternative derivation",
+    "explanation": "The order-2n extension deduced from excising fixed loci reappears as restrictions on fields in adjacent dimensions. The two descriptions use dual sequences for charges and backgrounds.",
+    "sources": {
+      "2203.10102": "§3.1.2, (3.23)–(3.24)",
+      "2408.12600": "§4.1.2, (4.20)–(4.21), ref. 75"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2505.23887-2603.12323",
+    "first": "2505.23887",
+    "second": "2603.12323",
+    "category": "shared physical structure",
+    "explanation": "The Wigner wall permits a symmetry operator to remain attached after crossing it. A finite-group example makes attachment calculable by exhibiting the quotient-generator commutator. These walls need not coincide.",
+    "sources": {
+      "2505.23887": "§3, Fig. 4, pp. 14–15",
+      "2603.12323": "§3.3.1, (3.84)–(3.93)"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2310.12980-2611.25012",
+    "first": "2310.12980",
+    "second": "2611.25012",
+    "category": "technical foundation",
+    "explanation": "The radial construction of junctions extends to a two-ended bordism. The frozen example needs only gluing conditions, unlike the dynamical Abelian junction of the Higgsing example.",
+    "sources": {
+      "2310.12980": "§3.1, §4.3, (47)–(55)",
+      "2611.25012": "§3.2, §5.2, (5.55)–(5.58), §6, ref. 10"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2408.12600-2611.25012",
+    "first": "2408.12600",
+    "second": "2611.25012",
+    "category": "technical foundation",
+    "explanation": "Restriction and connecting maps for fields on cut geometries determine boundary data at a corner and, for the later bordism, tangential and normal gluing across a finite interface.",
+    "sources": {
+      "2408.12600": "§3.3, (3.39)–(3.45)",
+      "2611.25012": "§5.2, Table 2 and (5.55)–(5.58), §6, ref. 16"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2404.17639-2406.08485",
+    "first": "2404.17639",
+    "second": "2406.08485",
+    "category": "continuation",
+    "explanation": "The bordism between successive orbifold links becomes a change of compact fiber on future null infinity. The later paper compares it to a bubble ending the geometry.",
+    "sources": {
+      "2404.17639": "§5, (5.12)",
+      "2406.08485": "§2, ref. 39 and §3.3"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2404.17639-2504.10484",
+    "first": "2404.17639",
+    "second": "2504.10484",
+    "category": "refinement",
+    "explanation": "The fixed three-sphere in the earlier cyclic examples illustrates how the coarse link misses charges. Inertia sectors in the later prescription track fixed loci systematically.",
+    "sources": {
+      "2404.17639": "§3.6 and Appendix A",
+      "2504.10484": "§§3.2–3.4, (4.42)–(4.43), Fig. 8"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2310.12980-2404.17639",
+    "first": "2310.12980",
+    "second": "2404.17639",
+    "category": "application",
+    "explanation": "Junctions between symmetry theories describe the matching across cobordisms shed during decay. Here the interfaces separate energy intervals of an evolving configuration.",
+    "sources": {
+      "2310.12980": "SymTree construction",
+      "2404.17639": "§5.1, Fig. 15"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2203.10102-2404.17639",
+    "first": "2203.10102",
+    "second": "2404.17639",
+    "category": "application",
+    "explanation": "An extension tying the center of the covering flavor group to a one-form symmetry reappears in intermediate cones of tachyon flows.",
+    "sources": {
+      "2203.10102": "orbifold cutting and gluing",
+      "2404.17639": "§3, (3.29) and (3.41)"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2209.03343-2406.08485",
+    "first": "2209.03343",
+    "second": "2406.08485",
+    "category": "foundation",
+    "explanation": "A brane wrapped at infinity needs a support cycle. Allowing that cycle to change along null infinity converts the wrapping prescription into a diagnostic of decay.",
+    "sources": {
+      "2209.03343": "brane construction",
+      "2406.08485": "§2 after (2.4)"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2404.17639-2611.25012",
+    "first": "2404.17639",
+    "second": "2611.25012",
+    "category": "comparison",
+    "explanation": "Maps from boundary cycles into a bordism constrain matching in both constructions. A moving decay interface need not be topological in the sense required by the frozen model.",
+    "sources": {
+      "2404.17639": "§5.1, (5.12)",
+      "2611.25012": "§3, (3.4)–(3.10)"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2504.10484-2512.17906",
+    "first": "2504.10484",
+    "second": "2512.17906",
+    "category": "complement",
+    "explanation": "Distinguishing strata of a singular link matters to both the line spectrum and the anomaly phase. Agreement of the charge groups does not supply an eta invariant.",
+    "sources": {
+      "2504.10484": "§§3–4",
+      "2512.17906": "§§2.2–2.3 and 5.2–5.3"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2203.10102-2611.25012",
+    "first": "2203.10102",
+    "second": "2611.25012",
+    "category": "technical foundation",
+    "explanation": "The circle fibration calculation supplies kernels and cokernels used to reconstruct the homology of the frozen bordism.",
+    "sources": {
+      "2203.10102": "(4.4)–(4.6)",
+      "2611.25012": "Appendix B.1 (B.1), ref. 118"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2212.09743-2406.08485",
+    "first": "2212.09743",
+    "second": "2406.08485",
+    "category": "application",
+    "explanation": "Reduction on a supersymmetric lens space provides a model for the symmetry data of the daughter quiver.",
+    "sources": {
+      "2212.09743": "Appendix C (C.3)–(C.5)",
+      "2406.08485": "§3.1 p. 6, ref. 53"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2401.09538-2406.08485",
+    "first": "2401.09538",
+    "second": "2406.08485",
+    "category": "application",
+    "explanation": "A symmetry theory near the AdS boundary is extended into the asymptotically flat region to follow a candidate instability.",
+    "sources": {
+      "2401.09538": "Fig. 1",
+      "2406.08485": "§3.2 (3.2)–(3.3), ref. 29"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2203.10022-2504.10484",
+    "first": "2203.10022",
+    "second": "2504.10484",
+    "category": "technical foundation",
+    "explanation": "Rational compact representatives of thimbles inform the use of exceptional sphere times circle cycles to explain torsion at contraction.",
+    "sources": {
+      "2203.10022": "§3.1 (3.2)–(3.5)",
+      "2504.10484": "§4.1 after (4.22), ref. 90"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2212.09743-2404.17639",
+    "first": "2212.09743",
+    "second": "2404.17639",
+    "category": "application",
+    "explanation": "The seven-brane construction of duality interfaces is followed across a cobordism, subject to the approximate large N duality used in the later example.",
+    "sources": {
+      "2212.09743": "§3 and Appendix B",
+      "2404.17639": "§5 pp. 39, 44–47, ref. 13"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-1812.06072-2009.07136",
+    "first": "1812.06072",
+    "second": "2009.07136",
+    "category": "direct continuation",
+    "explanation": "The first work relates a cubic interaction to three gradient trajectories and the volume of the resulting associative. The colored quantum mechanics computes the signed leading sum, including the coefficient left undetermined in the earlier calculation. It also treats branched covers beyond the original split count.",
+    "sources": {
+      "1812.06072": "§§6.2–6.3, (6.5)–(6.13), §9",
+      "2009.07136": "§5.2, (5.26)–(5.29) and discussion of [21], §§6.1–6.3"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-1812.06072-2304.03300",
+    "first": "1812.06072",
+    "second": "2304.03300",
+    "category": "complementary perspective",
+    "explanation": "The A₁ enhancement in the Higgs model has a local cone with twistor link CP³. Orbifolding this link produces a different physical regime in which higher-dimensional singular strata carry bulk fields. The common local geometry explains why strengthening the singularity can change the interpretation of a four-dimensional mode.",
+    "sources": {
+      "1812.06072": "§2.2, (2.29)–(2.32), p. 15",
+      "2304.03300": "§§3.1–3.2, (3.3)–(3.8), §4.2"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2203.10102-2304.03300",
+    "first": "2203.10102",
+    "second": "2304.03300",
+    "category": "extension to a different physical setting",
+    "explanation": "Excision of singular strata in a threefold link constrains the flavor and higher-form data. Applying the same Mayer–Vietoris construction to a G₂ link identifies which combinations of radial lines can end at a four-dimensional junction.",
+    "sources": {
+      "2203.10102": "§§2.2, 3 and 5",
+      "2304.03300": "§5.2, (5.6)–(5.10), discussion of [85,86]"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2209.03343-2304.03300",
+    "first": "2209.03343",
+    "second": "2304.03300",
+    "category": "application",
+    "explanation": "The construction of symmetry operators on cycles at infinity explains why a local deformation can change the electric defect spectrum without altering the available asymptotic symmetry operators.",
+    "sources": {
+      "2209.03343": "§2, §4",
+      "2304.03300": "§§5.1 and 5.3, discussion of [108], §5.4.1, (5.23)"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2304.03300-2408.12600",
+    "first": "2304.03300",
+    "second": "2408.12600",
+    "category": "conceptual foundation",
+    "explanation": "Strongly coupled G₂ junctions exemplify why a lower-dimensional theory should sometimes be studied relative to its ambient system. The subsequent work identifies determining the complete relative symmetry theory of such junctions as an open problem.",
+    "sources": {
+      "2304.03300": "§§3.4 and 5.2, (3.19), (5.8)–(5.10)",
+      "2408.12600": "§3 following (3.5) and §5, pp. 77–78, discussion of [67]"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2401.09538-2603.12323",
+    "first": "2401.09538",
+    "second": "2603.12323",
+    "category": "conceptual foundation",
+    "explanation": "A boundary dressing retains a non-Abelian element when an isolated vortex would retain only its conjugacy class. The finite-group construction makes the attachment an explicit surface and computes ordered line fusion.",
+    "sources": {
+      "2401.09538": "§3, pp. 17–18",
+      "2603.12323": "§1, ref. 48 and §§3.1.2, 5.2"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2212.09743-2603.12323",
+    "first": "2212.09743",
+    "second": "2603.12323",
+    "category": "technical foundation",
+    "explanation": "The torsion reduction for D3 probes supplies a cubic product of a three-cochain and two one-cochains in five dimensions. Appendix F uses it together with conjugate BF pairs to study finite group data.",
+    "sources": {
+      "2212.09743": "§5.1, (5.8)–(5.11), App. C (C.5)",
+      "2603.12323": "Appendix F, (F.5)–(F.6), ref. 90"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2307.13027-2505.23887",
+    "first": "2307.13027",
+    "second": "2505.23887",
+    "category": "conceptual foundation",
+    "explanation": "The smooth complement in a compact model can tie centers of different local gauge sectors to bulk modes. The phase-space treatment describes this common complement as a state whose coefficients can correlate boundary choices.",
+    "sources": {
+      "2307.13027": "§§4.1–4.2, (4.40)–(4.43)",
+      "2505.23887": "§4.1, (4.1)–(4.4), ref. 68"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2406.08485-2504.10484",
+    "first": "2406.08485",
+    "second": "2504.10484",
+    "category": "complementary perspective",
+    "explanation": "The change of link at infinity in a decaying D3 background motivates scale-dependent symmetry data. The discrete-torsion study discusses incorporating temporal or radial interfaces when assembling the symmetry theory.",
+    "sources": {
+      "2406.08485": "§§2–3, Figs. 2, 4–6",
+      "2504.10484": "PDF pp. 21, 48, refs. 12 and 61"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2203.10102-2504.10484",
+    "first": "2203.10102",
+    "second": "2504.10484",
+    "category": "shared construction",
+    "explanation": "The finite Abelian subgroup presentation used to analyze fixed loci in threefold quotients also supplies a representative diagonal action for the orbifold charge calculation. The treatment of discrete torsion needs additional projective data.",
+    "sources": {
+      "2203.10102": "Appendix B, (B.15)–(B.19)",
+      "2504.10484": "§4, (4.5), ref. 9"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2305.09665-2501.17911",
+    "first": "2305.09665",
+    "second": "2501.17911",
+    "category": "generalization",
+    "explanation": "The fluxbrane construction for continuously labelled operators motivates an isometry version. Kaluza–Klein gauge flux then lifts to a singular metric fibration rather than the specific monopole geometry.",
+    "sources": {
+      "2305.09665": "§2, (2.5)–(2.14)",
+      "2501.17911": "§3.1 note 17, §§3.2–3.3, (3.8)–(3.11)"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2212.09743-2501.17911",
+    "first": "2212.09743",
+    "second": "2501.17911",
+    "category": "alternative construction",
+    "explanation": "The type III* duality wall at the self-dual coupling has charged lines. In the torus description a collapsing cycle allows a Gukov–Witten surface to terminate, giving a geometric interpretation of the endpoint lines.",
+    "sources": {
+      "2212.09743": "§§3.1, 4.1",
+      "2501.17911": "§5, (5.1)–(5.2), pp. 33–35, ref. 53"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2209.03343-2501.17911",
+    "first": "2209.03343",
+    "second": "2501.17911",
+    "category": "application",
+    "explanation": "Wrapping at infinity constructs the ambient symmetry operators. When the wrapping cycle collapses at the isometry wall, those operators can acquire endpoints, as illustrated by D3-branes on the lens space.",
+    "sources": {
+      "2209.03343": "§2, (2.1)–(2.8)",
+      "2501.17911": "§4, (4.3), §4.2, pp. 31–32, ref. 4"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2203.10022-2408.12600",
+    "first": "2203.10022",
+    "second": "2408.12600",
+    "category": "technical input",
+    "explanation": "Center data of A-type fibers provide the local flavor coefficient needed in the anomaly analysis at a corner. The corner analysis additionally tracks the mixed and intrinsic sectors.",
+    "sources": {
+      "2203.10022": "§3.1.1, (3.4)–(3.7)",
+      "2408.12600": "§4.1.3, (4.33), refs. 13 and 88"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2209.03343-2404.17639",
+    "first": "2209.03343",
+    "second": "2404.17639",
+    "category": "application",
+    "explanation": "For an electric line in the type IIA orbifold example the magnetic construction gives a D4-brane on a linking three-cycle. Fixed sets complicate the subsequent identification of the complete charge group.",
+    "sources": {
+      "2209.03343": "§2, (2.1)–(2.8)",
+      "2404.17639": "§2, PDF p. 7, ref. 12 and §3.6"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2304.03300-2310.12980",
+    "first": "2304.03300",
+    "second": "2310.12980",
+    "category": "complementary perspective",
+    "explanation": "The G₂ junctions exemplify dynamical edge degrees of freedom coupled to gapless bulk sectors. The multi-sector analysis uses this comparison to delimit when a purely topological branch description is insufficient.",
+    "sources": {
+      "2304.03300": "§§3.3–3.4 and 4.2",
+      "2310.12980": "PDF p. 50, ref. 37"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2203.10022-2209.03343",
+    "first": "2203.10022",
+    "second": "2209.03343",
+    "category": "complementary perspective",
+    "explanation": "Non-Higgsable clusters admit a geometric charge analysis using rational thimbles. The brane calculation studies an additional question, namely how monodromy and the worldvolume theory enter fusion in these backgrounds.",
+    "sources": {
+      "2203.10022": "§5.1.1, (5.5)–(5.7)",
+      "2209.03343": "§§3.2–3.3, Table 2, ref. 130"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2102.01693-2505.23887",
+    "first": "2102.01693",
+    "second": "2505.23887",
+    "category": "conceptual comparison",
+    "explanation": "The class S construction chooses a mutually local set of compactified line charges. The doubled description asks how to retain a paired partition function even before choosing an absolute form of the six-dimensional theory.",
+    "sources": {
+      "2102.01693": "§§3.1–3.2",
+      "2505.23887": "§3.2, (3.16)–(3.22)"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2201.00018-2501.17911",
+    "first": "2201.00018",
+    "second": "2501.17911",
+    "category": "conceptual comparison",
+    "explanation": "Both constructions test endability. A trapped line is defined by a quotient involving attachment and squeezing, whereas the isometry wall is tested by a cycle becoming trivial in the exceptional fiber. These criteria should not be identified.",
+    "sources": {
+      "2201.00018": "§2.4, (2.14)–(2.17)",
+      "2501.17911": "§4, (4.3) and §5"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2212.09743-2401.09538",
+    "first": "2212.09743",
+    "second": "2401.09538",
+    "category": "illustrative example",
+    "explanation": "The microscopic string crossing of a seven-brane duality wall produces a localized junction. The holographic analysis contrasts this line-changing mechanism with a crossover in radial resolution.",
+    "sources": {
+      "2212.09743": "§2.1, (2.23)",
+      "2401.09538": "§2.5, note 22, ref. 14"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2307.13027-2401.09538",
+    "first": "2307.13027",
+    "second": "2401.09538",
+    "category": "complementary perspective",
+    "explanation": "Compact geometry identifies local higher-form symmetries lost through screening and gauging. Holographic reconstruction instead tests a putative topological bulk generator by its gravitational stress response.",
+    "sources": {
+      "2307.13027": "§§4.1–4.2 and 6.1",
+      "2401.09538": "§§2.1–2.4"
+    },
+    "basis": "inferred",
+    "significance": "medium"
+  },
+  {
+    "id": "link-2307.13027-2611.25012",
+    "first": "2307.13027",
+    "second": "2611.25012",
+    "category": "technical foundation",
+    "explanation": "The complement of the sixteen singularities of T⁴/ℤ₂ supplies the torsion sequence used to isolate the decoupled sector in the toroidal example. The local limit is a separate issue.",
+    "sources": {
+      "2307.13027": "(5.33)",
+      "2611.25012": "Footnote 6, (2.16), (4.18), ref. 102"
+    },
+    "basis": "explicit",
+    "significance": "high"
+  },
+  {
+    "id": "link-2305.09665-2310.12980",
+    "first": "2305.09665",
+    "second": "2310.12980",
+    "category": "technical foundation",
+    "explanation": "The continuous fluxbrane treatment distinguishes free pairings from torsion linking. This distinction matters at the junction, where free classes coexist with discrete center data.",
+    "sources": {
+      "2305.09665": "§2, (2.8), Appendix A",
+      "2310.12980": "§3, PDF p. 23 and §4.3, (43)–(47)"
+    },
+    "basis": "explicit",
+    "significance": "medium"
+  }
+]

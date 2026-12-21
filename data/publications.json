@@ -1,0 +1,1341 @@
+[
+  {
+    "id": "2611.25012",
+    "title": "Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms",
+    "arxiv_title": "Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms",
+    "journal_title_of_article": null,
+    "authors": [
+      "Max Hübner",
+      "Ling Lin",
+      "Daniel Robbins",
+      "Subham Roy"
+    ],
+    "submitted": "2026-11-18",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2026-11-18"
+    },
+    "pages": 70,
+    "abstract": "M-theory local models may exhibit torsional cycles and other non-trivial topology which interpolate between quantum field theory sectors localized at singularities and the asymptotic regions of the local model. We show that such structures give rise, in standard decoupling limits, to additional topological sectors which can couple non-trivially to the localized QFT. From a symmetry topological field theory (SymTFT) perspective, the physical boundary conditions associated to such local models are modified. We give a construction of SymTFT interfaces from geometric bordisms interpolating between the local singularity and the asymptotic boundary. We apply this construction to the circle compactification of a frozen $D_5$ singularity, identifying a topological interface between the $\\mathbb{Z}_4$ SymTFT of the full theory and the $\\mathbb{Z}_2$ SymTFT of its local $\\mathfrak{su}(2)$ gauge sector. We show that the resulting coupling between the gauge theory and an additional topological quantum field theory accounts for the apparent mismatch between electric and magnetic symmetries of the frozen theory.",
+    "journal": null,
+    "published_date_parts": null,
+    "doi": null,
+    "inspire_id": "3231207",
+    "arxiv": "https://arxiv.org/abs/2611.25012",
+    "pdf": "https://arxiv.org/pdf/2611.25012",
+    "inspire": "https://inspirehep.net/literature/3231207",
+    "doi_url": null,
+    "bibtex": "@article{Hubner:2026lti,\n    author = {H{\\\"u}bner, Max and Lin, Ling and Robbins, Daniel and Roy, Subham},\n    title = \"{Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms}\",\n    eprint = \"2611.25012\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    month = \"11\",\n    year = \"2026\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2611.25012/",
+    "topics": [
+      "symtft"
+    ],
+    "primary_topic": "symtft",
+    "results": [
+      "r-2611-25012-1",
+      "r-2611-25012-2",
+      "r-2611-25012-3"
+    ],
+    "questions": [
+      "q-2611-25012-1",
+      "q-2611-25012-2",
+      "q-2611-25012-3",
+      "q-2611-25012-4",
+      "q-2611-25012-5",
+      "q-2611-25012-6",
+      "q-2611-25012-7"
+    ]
+  },
+  {
+    "id": "2603.12323",
+    "title": "On the SymTFTs of Finite Non-Abelian Symmetries",
+    "arxiv_title": "On the SymTFTs of Finite Non-Abelian Symmetries",
+    "journal_title_of_article": null,
+    "authors": [
+      "Oren Bergman",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Daniele Migliorati",
+      "Xingyang Yu",
+      "Hao Y. Zhang"
+    ],
+    "submitted": "2026-03-12",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2026-03-12",
+      "v2": "2026-04-20"
+    },
+    "pages": 82,
+    "abstract": "The $(D+1)$-dimensional symmetry topological field theory (SymTFT$_{D+1}$) of a $D$-dimensional absolute quantum field theory (QFT$_D$) provides a topological characterization of symmetry data. In this framework, the SymTFT comes equipped with a physical boundary specifying a relative QFT, and a topological boundary which specifies the global form of symmetries. In general, there need not be a unique bulk theory which encodes this information but it is often helpful to have a more manifest presentation of symmetries in terms of bulk degrees of freedom. For the case of a finite non-Abelian symmetry group $G$, the bulk SymTFT may be described by a Dijkgraaf-Witten TFT with gauge group $G$. This makes manifest the ``electric'' presentation of the symmetry data but can obscure some of the magnetic data as well as non-Abelian structure present in the absolute QFT$_D$ such as symmetry operators which cannot fully detach from the topological boundary. We address these issues for 3D SymTFTs by constructing discrete BF-like theory Lagrangians for finite groups which admit a presentation as an extension by a finite Abelian group and a finite (possibly non-Abelian) group. This enables us to give a streamlined approach to reconstructing the fusion rules of the accompanying Drinfeld center, but also allows us to construct surface-attaching non-genuine line operators associated directly with non-Abelian group elements rather than just their conjugacy classes. We also sketch how our treatment generalizes to higher-dimensional SymTFTs.",
+    "journal": null,
+    "published_date_parts": null,
+    "doi": null,
+    "inspire_id": "3129127",
+    "arxiv": "https://arxiv.org/abs/2603.12323",
+    "pdf": "https://arxiv.org/pdf/2603.12323",
+    "inspire": "https://inspirehep.net/literature/3129127",
+    "doi_url": null,
+    "bibtex": "@article{Bergman:2026lnz,\n    author = {Bergman, Oren and Heckman, Jonathan J. and H{\\\"u}bner, Max and Migliorati, Daniele and Yu, Xingyang and Zhang, Hao Y.},\n    title = \"{On the SymTFTs of Finite Non-Abelian Symmetries}\",\n    eprint = \"2603.12323\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    month = \"3\",\n    year = \"2026\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2603.12323/",
+    "topics": [
+      "symtft"
+    ],
+    "primary_topic": "symtft",
+    "results": [
+      "r-2603-12323-1",
+      "r-2603-12323-2",
+      "r-2603-12323-3",
+      "r-2603-12323-4",
+      "r-2603-12323-5",
+      "r-2603-12323-6"
+    ],
+    "questions": [
+      "q-2603-12323-1",
+      "q-2603-12323-2",
+      "q-2603-12323-3",
+      "q-2603-12323-4",
+      "q-2603-12323-5",
+      "q-2603-12323-6",
+      "q-2603-12323-7",
+      "q-2603-12323-8"
+    ]
+  },
+  {
+    "id": "2512.17906",
+    "title": "Extra-Dimensional η-Invariants and Anomaly Theories",
+    "arxiv_title": "Extra-Dimensional \\eta-Invariants and Anomaly Theories",
+    "journal_title_of_article": null,
+    "authors": [
+      "Mirjam Cvetič",
+      "Ron Donagi",
+      "Jonathan J. Heckman",
+      "Max Hübner"
+    ],
+    "submitted": "2025-12-19",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2025-12-19",
+      "v2": "2026-03-31"
+    },
+    "pages": 63,
+    "abstract": "Anomalies of a quantum field theory (QFT) constitute fundamental non-perturbatively robust data. In this paper we extract anomalies of 5D superconformal field theories (SCFTs) directly from the underlying extra-dimensional geometry. We show that all of this information can be efficiently extracted from extra-dimensional $\\eta$-invariants, bypassing previously established approaches based on computationally cumbersome blowup / resolution techniques. We illustrate these considerations for 5D SCFTs engineered in M-theory by non-compact geometries $X=\\mathbb{C}^3/\\Gamma$ with finite subgroup $\\Gamma\\subset SU(3)$, where the anomalies are determined by the $\\eta$-invariants of the asymptotic boundary $\\partial X=S^5/\\Gamma$. Our results apply equally to Abelian and non-Abelian $\\Gamma$, as well as isolated and non-isolated singularities. In the setting of non-isolated singularities we further analyze the interplay of anomaly structures across different strata of the singular locus. Our considerations extend readily to backgrounds which are not global orbifolds, as well as those which do not preserve supersymmetry.",
+    "journal": null,
+    "published_date_parts": null,
+    "doi": null,
+    "inspire_id": "3094501",
+    "arxiv": "https://arxiv.org/abs/2512.17906",
+    "pdf": "https://arxiv.org/pdf/2512.17906",
+    "inspire": "https://inspirehep.net/literature/3094501",
+    "doi_url": null,
+    "bibtex": "@article{Cvetic:2025lat,\n    author = {Cveti{\\v{c}}, Mirjam and Donagi, Ron and Heckman, Jonathan J. and H{\\\"u}bner, Max},\n    title = \"{Extra-Dimensional {\\ensuremath{\\eta}}-Invariants and Anomaly Theories}\",\n    eprint = \"2512.17906\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    month = \"12\",\n    year = \"2025\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2512.17906/",
+    "topics": [
+      "geometry",
+      "symtft"
+    ],
+    "primary_topic": "geometry",
+    "results": [
+      "r-2512-17906-1",
+      "r-2512-17906-2",
+      "r-2512-17906-3",
+      "r-2512-17906-4",
+      "r-2512-17906-5"
+    ],
+    "questions": [
+      "q-2512-17906-1",
+      "q-2512-17906-2",
+      "q-2512-17906-3",
+      "q-2512-17906-4",
+      "q-2512-17906-5",
+      "q-2512-17906-6",
+      "q-2512-17906-7"
+    ]
+  },
+  {
+    "id": "2505.23887",
+    "title": "Symmetry Theories, Wigner's Function, Compactification, and Holography",
+    "arxiv_title": "Symmetry Theories, Wigner's Function, Compactification, and Holography",
+    "journal_title_of_article": "Symmetry theories, Wigner’s function, compactification, and holography",
+    "authors": [
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Chitraang Murdia"
+    ],
+    "submitted": "2025-05-29",
+    "version": "v3",
+    "version_dates": {
+      "v1": "2025-05-29",
+      "v2": "2025-07-18",
+      "v3": "2025-12-21"
+    },
+    "pages": 31,
+    "abstract": "The global symmetry data of a $D$-dimensional absolute quantum field theory can sometimes be packaged in terms of a $(D+1)$-dimensional bulk system obtained by extending along an interval, with a relative QFT$_D$ at one end and suitable gapped / free boundary conditions at the other end. The partition function of the QFT$_D$ can then be interpreted as a wavefunction depending on background fields. However, in some cases, it is not possible or simply cumbersome to fix an absolute form of the symmetry data. Additionally, it is also of interest to consider entangled and mixed states of relative QFTs as well as entangled and mixed states of gapped / free boundary conditions. We argue that Wigner's quasi-probabilistic function on phase space provides a physical interpretation of the symmetry data in all such situations. We illustrate these considerations in the case of string compactifications and holographic systems.",
+    "journal": "Phys.Rev.D 113 (2026), 026003",
+    "published_date_parts": [
+      2026,
+      1,
+      6
+    ],
+    "doi": "10.1103/8jhb-b4pd",
+    "inspire_id": "2926920",
+    "arxiv": "https://arxiv.org/abs/2505.23887",
+    "pdf": "https://arxiv.org/pdf/2505.23887",
+    "inspire": "https://inspirehep.net/literature/2926920",
+    "doi_url": "https://doi.org/10.1103/8jhb-b4pd",
+    "bibtex": "@article{Heckman:2025lmw,\n    author = {Heckman, Jonathan J. and H{\\\"u}bner, Max and Murdia, Chitraang},\n    title = \"{Symmetry theories, Wigner{\\textquoteright}s function, compactification, and holography}\",\n    eprint = \"2505.23887\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/8jhb-b4pd\",\n    journal = \"Phys. Rev. D\",\n    volume = \"113\",\n    number = \"2\",\n    pages = \"026003\",\n    year = \"2026\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2505.23887/",
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "primary_topic": "holography",
+    "results": [
+      "r-2505-23887-1",
+      "r-2505-23887-2",
+      "r-2505-23887-3",
+      "r-2505-23887-4",
+      "r-2505-23887-5"
+    ],
+    "questions": [
+      "q-2505-23887-1",
+      "q-2505-23887-2",
+      "q-2505-23887-3",
+      "q-2505-23887-4",
+      "q-2505-23887-5",
+      "q-2505-23887-6",
+      "q-2505-23887-7"
+    ]
+  },
+  {
+    "id": "2504.10484",
+    "title": "Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds",
+    "arxiv_title": "Generalized Symmetries of Non-SUSY and Discrete Torsion String Backgrounds",
+    "journal_title_of_article": "Generalized symmetries of non-SUSY and discrete torsion string backgrounds",
+    "authors": [
+      "Noah Braeger",
+      "Vivek Chakrabhavi",
+      "Jonathan J. Heckman",
+      "Max Hübner"
+    ],
+    "submitted": "2025-04-14",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2025-04-14",
+      "v2": "2025-05-31"
+    },
+    "pages": 71,
+    "abstract": "String / M-theory backgrounds with degrees of freedom at a localized singularity provide a general template for generating strongly correlated systems decoupled from lower-dimensional gravity. There are by now several complementary procedures for extracting the associated generalized symmetry data from orbifolds of the form $\\mathbb{R}^6 / \\Gamma$, including methods based on the boundary topology of the asymptotic geometry, as well as the adjacency matrix for fermionic degrees of freedom in the quiver gauge theory of probe branes. In this paper we show that this match between the two methods also works in non-supersymmetric and discrete torsion backgrounds. In particular, a refinement of geometric boundary data based on Chen-Ruan cohomology matches the expected answer based on quiver data. Additionally, we also show that free (i.e., non-torsion) factors count the number of higher-dimensional branes which couple to the localized singularity. We use this to also extract quadratic pairing terms in the associated symmetry theory (SymTh) for these systems, and explain how these considerations generalize to a broader class of backgrounds.",
+    "journal": "SciPost Phys. 19 (2025), 160",
+    "published_date_parts": [
+      2025,
+      12,
+      18
+    ],
+    "doi": "10.21468/SciPostPhys.19.6.160",
+    "inspire_id": "2911705",
+    "arxiv": "https://arxiv.org/abs/2504.10484",
+    "pdf": "https://arxiv.org/pdf/2504.10484",
+    "inspire": "https://inspirehep.net/literature/2911705",
+    "doi_url": "https://doi.org/10.21468/SciPostPhys.19.6.160",
+    "bibtex": "@article{Braeger:2025rov,\n    author = {Braeger, Noah and Chakrabhavi, Vivek and Heckman, Jonathan J. and H{\\\"u}bner, Max},\n    title = \"{Generalized symmetries of non-SUSY and discrete torsion string backgrounds}\",\n    eprint = \"2504.10484\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.21468/SciPostPhys.19.6.160\",\n    journal = \"SciPost Phys.\",\n    volume = \"19\",\n    number = \"6\",\n    pages = \"160\",\n    year = \"2025\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2504.10484/",
+    "topics": [
+      "orbifolds"
+    ],
+    "primary_topic": "orbifolds",
+    "results": [
+      "r-2504-10484-1",
+      "r-2504-10484-2",
+      "r-2504-10484-3",
+      "r-2504-10484-4"
+    ],
+    "questions": [
+      "q-2504-10484-1",
+      "q-2504-10484-2",
+      "q-2504-10484-3",
+      "q-2504-10484-4",
+      "q-2504-10484-5",
+      "q-2504-10484-6",
+      "q-2504-10484-7"
+    ]
+  },
+  {
+    "id": "2503.16427",
+    "title": "On the Holographic Dual of a Symmetry Operator at Finite Temperature",
+    "arxiv_title": "On the Holographic Dual of a Symmetry Operator at Finite Temperature",
+    "journal_title_of_article": "On the holographic dual of a symmetry operator at finite temperature",
+    "authors": [
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Chitraang Murdia"
+    ],
+    "submitted": "2025-03-20",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2025-03-20",
+      "v2": "2025-10-08"
+    },
+    "pages": 22,
+    "abstract": "Topological symmetry operators of holographic large $N$ CFT$_D$'s are dual to dynamical branes in the gravity dual AdS$_{D+1}$. We use this correspondence to establish a dictionary between thermal expectation values of symmetry operators in the Euclidean CFT$_D$ and the evaluation of gravitational saddles in the presence of a dynamical brane. Expectation values of $0$-form symmetry operators in the CFT$_D$ are then related to branes wrapped on volume minimizing cycles in the bulk, i.e., the Euclidean continuation of a black hole horizon. We illustrate with some representative examples, including gravity in AdS$_3$, duality / triality defects in 4D $\\mathcal{N} = 4$ Super Yang-Mills theory, and the dual of R-symmetry operators probing 5D BPS black holes.",
+    "journal": "Phys.Rev.D 112 (2025), 126010",
+    "published_date_parts": [
+      2025,
+      12,
+      15
+    ],
+    "doi": "10.1103/sg2d-frj1",
+    "inspire_id": "2902257",
+    "arxiv": "https://arxiv.org/abs/2503.16427",
+    "pdf": "https://arxiv.org/pdf/2503.16427",
+    "inspire": "https://inspirehep.net/literature/2902257",
+    "doi_url": "https://doi.org/10.1103/sg2d-frj1",
+    "bibtex": "@article{Heckman:2025isn,\n    author = {Heckman, Jonathan J. and H{\\\"u}bner, Max and Murdia, Chitraang},\n    title = \"{On the holographic dual of a symmetry operator at finite temperature}\",\n    eprint = \"2503.16427\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/sg2d-frj1\",\n    journal = \"Phys. Rev. D\",\n    volume = \"112\",\n    number = \"12\",\n    pages = \"126010\",\n    year = \"2025\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2503.16427/",
+    "topics": [
+      "branes",
+      "holography"
+    ],
+    "primary_topic": "holography",
+    "results": [
+      "r-2503-16427-1",
+      "r-2503-16427-2",
+      "r-2503-16427-3",
+      "r-2503-16427-4",
+      "r-2503-16427-5"
+    ],
+    "questions": [
+      "q-2503-16427-1",
+      "q-2503-16427-2",
+      "q-2503-16427-3",
+      "q-2503-16427-4",
+      "q-2503-16427-5",
+      "q-2503-16427-6",
+      "q-2503-16427-7"
+    ]
+  },
+  {
+    "id": "2501.17911",
+    "title": "Metric Isometries, Holography, and Continuous Symmetry Operators",
+    "arxiv_title": "Metric Isometries, Holography, and Continuous Symmetry Operators",
+    "journal_title_of_article": "Metric isometries, holography, and continuous symmetry operators",
+    "authors": [
+      "Mirjam Cvetič",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Chitraang Murdia"
+    ],
+    "submitted": "2025-01-29",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2025-01-29",
+      "v2": "2025-05-30"
+    },
+    "pages": 46,
+    "abstract": "In the AdS/CFT correspondence, a topological symmetry operator of the boundary CFT is dual to a dynamical brane in the gravitational bulk. Said differently, this predicts a dynamical brane for every global symmetry of the boundary CFT. We analyze this correspondence for continuous symmetries which arise from a consistent truncation of isometries on the \"internal\" factor $X$ of $\\text{AdS}\\times X$. In the extra-dimensional geometry, these branes are associated with various metric singularities and do not arise from wrapped D-branes. Boosts relate configurations interpreted as topological symmetry operators and heavy defects in the CFT. From the perspective of the AdS factor, with gravity and bulk gauge fields, these are codimension two Gukov-Witten-like vortex configurations which are the gravity duals of 0-form symmetry operators. These effective branes come with an asymptotic tension and size which is also fully fixed by bulk dynamics. We use this higher-dimensional perspective to determine properties of the worldvolume theory for these branes. We also discuss how these considerations generalize to more general QFTs engineered via string theory which need not possess a semi-classical gravity dual.",
+    "journal": "Phys.Rev.D 112 (2025), 106020",
+    "published_date_parts": [
+      2025,
+      11,
+      25
+    ],
+    "doi": "10.1103/t68l-n5gg",
+    "inspire_id": "2874167",
+    "arxiv": "https://arxiv.org/abs/2501.17911",
+    "pdf": "https://arxiv.org/pdf/2501.17911",
+    "inspire": "https://inspirehep.net/literature/2874167",
+    "doi_url": "https://doi.org/10.1103/t68l-n5gg",
+    "bibtex": "@article{Cvetic:2025kdn,\n    author = {Cveti{\\v{c}}, Mirjam and Heckman, Jonathan J. and H{\\\"u}bner, Max and Murdia, Chitraang},\n    title = \"{Metric isometries, holography, and continuous symmetry operators}\",\n    eprint = \"2501.17911\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/t68l-n5gg\",\n    journal = \"Phys. Rev. D\",\n    volume = \"112\",\n    number = \"10\",\n    pages = \"106020\",\n    year = \"2025\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2501.17911/",
+    "topics": [
+      "holography"
+    ],
+    "primary_topic": "holography",
+    "results": [
+      "r-2501-17911-1",
+      "r-2501-17911-2",
+      "r-2501-17911-3",
+      "r-2501-17911-4",
+      "r-2501-17911-5"
+    ],
+    "questions": [
+      "q-2501-17911-1",
+      "q-2501-17911-2",
+      "q-2501-17911-3",
+      "q-2501-17911-4",
+      "q-2501-17911-5",
+      "q-2501-17911-6",
+      "q-2501-17911-7"
+    ]
+  },
+  {
+    "id": "2408.12600",
+    "title": "Cornering Relative Symmetry Theories",
+    "arxiv_title": "Cornering Relative Symmetry Theories",
+    "journal_title_of_article": "Cornering relative symmetry theories",
+    "authors": [
+      "Mirjam Cvetič",
+      "Ron Donagi",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres"
+    ],
+    "submitted": "2024-08-22",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2024-08-22"
+    },
+    "pages": 105,
+    "abstract": "The symmetry data of a $d$-dimensional quantum field theory (QFT) can often be captured in terms of a higher-dimensional symmetry topological field theory (SymTFT). In top down (i.e., stringy) realizations of this structure, the QFT in question is localized in a higher-dimensional bulk. In many cases of interest, however, the associated $(d+1)$-dimensional bulk is not fully gapped and one must instead consider a filtration of theories to reach a gapped bulk in $D = d+m$ dimensions. Overall, this leads us to a nested structure of relative symmetry theories which descend to coupled edge modes, with the original QFT degrees of freedom localized at a corner of this $D$-dimensional bulk system. We present a bottom up characterization of this structure and also show how it naturally arises in a number of string-based constructions of QFTs with both finite and continuous symmetries.",
+    "journal": "Phys.Rev.D 111 (2025), 085026",
+    "published_date_parts": [
+      2025,
+      4,
+      21
+    ],
+    "doi": "10.1103/PhysRevD.111.085026",
+    "inspire_id": "2820701",
+    "arxiv": "https://arxiv.org/abs/2408.12600",
+    "pdf": "https://arxiv.org/pdf/2408.12600",
+    "inspire": "https://inspirehep.net/literature/2820701",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.111.085026",
+    "bibtex": "@article{Cvetic:2024dzu,\n    author = {Cveti{\\v{c}}, Mirjam and Donagi, Ron and Heckman, Jonathan J. and H{\\\"u}bner, Max and Torres, Ethan},\n    title = \"{Cornering relative symmetry theories}\",\n    eprint = \"2408.12600\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    reportNumber = \"UPR-1331-TH, CERN-TH-2024-139\",\n    doi = \"10.1103/PhysRevD.111.085026\",\n    journal = \"Phys. Rev. D\",\n    volume = \"111\",\n    number = \"8\",\n    pages = \"085026\",\n    year = \"2025\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2408.12600/",
+    "topics": [
+      "geometry",
+      "symtft",
+      "g2"
+    ],
+    "primary_topic": "symtft",
+    "results": [
+      "r-2408-12600-1",
+      "r-2408-12600-2",
+      "r-2408-12600-3",
+      "r-2408-12600-4"
+    ],
+    "questions": [
+      "q-2408-12600-1",
+      "q-2408-12600-2",
+      "q-2408-12600-3",
+      "q-2408-12600-4",
+      "q-2408-12600-5",
+      "q-2408-12600-6",
+      "q-2408-12600-7"
+    ]
+  },
+  {
+    "id": "2406.08485",
+    "title": "Celestial Topology, Symmetry Theories, and Evidence for a Non-SUSY D3-Brane CFT",
+    "arxiv_title": "Celestial Topology, Symmetry Theories, and Evidence for a Non-SUSY D3-Brane CFT",
+    "journal_title_of_article": "Celestial Topology, Symmetry Theories, and Evidence for a NonSUSY D3‐Brane CFT",
+    "authors": [
+      "Jonathan J. Heckman",
+      "Max Hübner"
+    ],
+    "submitted": "2024-06-12",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2024-06-12",
+      "v2": "2025-02-02"
+    },
+    "pages": 18,
+    "abstract": "Symmetry Theories (SymThs) provide a flexible framework for analyzing the global categorical symmetries of a $D$-dimensional QFT$_{D}$ in terms of a $(D+1)$-dimensional bulk system SymTh$_{D+1}$. In QFTs realized via local string backgrounds, these SymThs naturally arise from dimensional reduction of the linking boundary geometry. To track possible time dependent effects we introduce a celestial generalization of the standard \"boundary at infinity\" of a SymTh. As an application of these considerations we revisit large $N$ quiver gauge theories realized by spacetime filling D3-branes probing a non-supersymmetric orbifold $\\mathbb{R}^6 / \\Gamma$. Comparing the imprint of symmetry breaking on the celestial geometry at small and large 't Hooft coupling we find evidence for an intermediate symmetry preserving conformal fixed point.",
+    "journal": "Fortsch.Phys. 73 (2025), 2400270",
+    "published_date_parts": [
+      2025,
+      1,
+      8
+    ],
+    "doi": "10.1002/prop.202400270",
+    "inspire_id": "2797428",
+    "arxiv": "https://arxiv.org/abs/2406.08485",
+    "pdf": "https://arxiv.org/pdf/2406.08485",
+    "inspire": "https://inspirehep.net/literature/2797428",
+    "doi_url": "https://doi.org/10.1002/prop.202400270",
+    "bibtex": "@article{Heckman:2024zdo,\n    author = {Heckman, Jonathan J. and H{\\\"u}bner, Max},\n    title = \"{Celestial Topology, Symmetry Theories, and Evidence for a NonSUSY D3-Brane CFT}\",\n    eprint = \"2406.08485\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1002/prop.202400270\",\n    journal = \"Fortsch. Phys.\",\n    volume = \"73\",\n    number = \"4\",\n    pages = \"2400270\",\n    year = \"2025\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2406.08485/",
+    "topics": [
+      "orbifolds"
+    ],
+    "primary_topic": "orbifolds",
+    "results": [
+      "r-2406-08485-1",
+      "r-2406-08485-2",
+      "r-2406-08485-3"
+    ],
+    "questions": [
+      "q-2406-08485-1",
+      "q-2406-08485-2",
+      "q-2406-08485-3",
+      "q-2406-08485-4",
+      "q-2406-08485-5",
+      "q-2406-08485-6",
+      "q-2406-08485-7"
+    ]
+  },
+  {
+    "id": "2404.17639",
+    "title": "Generalized Symmetries of Non-Supersymmetric Orbifolds",
+    "arxiv_title": "Generalized Symmetries of Non-Supersymmetric Orbifolds",
+    "journal_title_of_article": "Generalized symmetries of nonsupersymmetric orbifolds",
+    "authors": [
+      "Noah Braeger",
+      "Vivek Chakrabhavi",
+      "Jonathan J. Heckman",
+      "Max Hübner"
+    ],
+    "submitted": "2024-04-26",
+    "version": "v3",
+    "version_dates": {
+      "v1": "2024-04-26",
+      "v2": "2024-08-26",
+      "v3": "2025-02-13"
+    },
+    "pages": 67,
+    "abstract": "We determine generalized symmetries for 4D theories engineered via type II strings on non-supersymmetric orbifold backgrounds $\\mathbb{R}^{3,1} \\times \\mathbb{R}^6 / \\Gamma$. Probe branes detect generalized symmetries via the adjacency matrix for fermionic degrees of freedom in an associated quiver gauge theory. In situations where the tachyons are sequestered away from the boundary $S^5 / \\Gamma$, this exactly matches the result extracted from singular homology. In situations with an unsequestered tachyon which stretches out to the boundary, the presence of tachyonic pulses partitions up the space into several distinct sectors, and the net contribution again matches with the answer expected via quiver methods. For IIA backgrounds, the presence of a localized closed string tachyon leads to transitions in the spectrum of states, generalized symmetries, higher-group symmetries, as well as the level matrix of the associated symmetry topological field theory (SymTFT). For IIB backgrounds with a stack of spacetime filling probe D3-branes, the onset of a radiatively generated potential leads to similar considerations involving scale dependent transitions in the symmetries of the theory, including structures such as duality defects / interfaces.",
+    "journal": "Phys.Rev.D 111 (2025), 066015",
+    "published_date_parts": [
+      2025,
+      3,
+      20
+    ],
+    "doi": "10.1103/PhysRevD.111.066015",
+    "inspire_id": "2781644",
+    "arxiv": "https://arxiv.org/abs/2404.17639",
+    "pdf": "https://arxiv.org/pdf/2404.17639",
+    "inspire": "https://inspirehep.net/literature/2781644",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.111.066015",
+    "bibtex": "@article{Braeger:2024jcj,\n    author = {Braeger, Noah and Chakrabhavi, Vivek and Heckman, Jonathan J. and H{\\\"u}bner, Max},\n    title = \"{Generalized symmetries of nonsupersymmetric orbifolds}\",\n    eprint = \"2404.17639\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/PhysRevD.111.066015\",\n    journal = \"Phys. Rev. D\",\n    volume = \"111\",\n    number = \"6\",\n    pages = \"066015\",\n    year = \"2025\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2404.17639/",
+    "topics": [
+      "orbifolds"
+    ],
+    "primary_topic": "orbifolds",
+    "results": [
+      "r-2404-17639-1",
+      "r-2404-17639-2",
+      "r-2404-17639-3",
+      "r-2404-17639-4"
+    ],
+    "questions": [
+      "q-2404-17639-1",
+      "q-2404-17639-2",
+      "q-2404-17639-3",
+      "q-2404-17639-4",
+      "q-2404-17639-5",
+      "q-2404-17639-6",
+      "q-2404-17639-7"
+    ]
+  },
+  {
+    "id": "2401.09538",
+    "title": "On the Holographic Dual of a Topological Symmetry Operator",
+    "arxiv_title": "On the Holographic Dual of a Topological Symmetry Operator",
+    "journal_title_of_article": "On the holographic dual of a topological symmetry operator",
+    "authors": [
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Chitraang Murdia"
+    ],
+    "submitted": "2024-01-17",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2024-01-17",
+      "v2": "2024-10-21"
+    },
+    "pages": 30,
+    "abstract": "We study the holographic dual of a topological symmetry operator in the context of the AdS/CFT correspondence. Symmetry operators arise from topological field theories localized on a subspace of the boundary CFT spacetime. We use bottom up considerations to construct the topological sector associated with their bulk counterparts. In particular, by exploiting the structure of entanglement wedge reconstruction we argue that the bulk counterpart has a non-topological worldvolume action, i.e., it describes a dynamical object. As a consequence, we find that there are no global $p$-form symmetries for $p \\geq 0$ in asymptotically AdS spacetimes, which includes the case of non-invertible symmetries. Provided one has a suitable notion of subregion-subregion duality, our argument for the absence of bulk global symmetries applies to more general spacetimes. These considerations also motivate us to consider for general QFTs (holographic or not) the notion of lower-form symmetries, namely, $(-m)$-form symmetries for $m \\geq 2$.",
+    "journal": "Phys.Rev.D 110 (2024), 046007",
+    "published_date_parts": [
+      2024,
+      8,
+      6
+    ],
+    "doi": "10.1103/PhysRevD.110.046007",
+    "inspire_id": "2748811",
+    "arxiv": "https://arxiv.org/abs/2401.09538",
+    "pdf": "https://arxiv.org/pdf/2401.09538",
+    "inspire": "https://inspirehep.net/literature/2748811",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.110.046007",
+    "bibtex": "@article{Heckman:2024oot,\n    author = {Heckman, Jonathan J. and H{\\\"u}bner, Max and Murdia, Chitraang},\n    title = \"{On the holographic dual of a topological symmetry operator}\",\n    eprint = \"2401.09538\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/PhysRevD.110.046007\",\n    journal = \"Phys. Rev. D\",\n    volume = \"110\",\n    number = \"4\",\n    pages = \"046007\",\n    year = \"2024\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2401.09538/",
+    "topics": [
+      "holography",
+      "symtft"
+    ],
+    "primary_topic": "holography",
+    "results": [
+      "r-2401-09538-1",
+      "r-2401-09538-2",
+      "r-2401-09538-3",
+      "r-2401-09538-4",
+      "r-2401-09538-5"
+    ],
+    "questions": [
+      "q-2401-09538-1",
+      "q-2401-09538-2",
+      "q-2401-09538-3",
+      "q-2401-09538-4",
+      "q-2401-09538-5",
+      "q-2401-09538-6",
+      "q-2401-09538-7"
+    ]
+  },
+  {
+    "id": "2310.12980",
+    "title": "SymTrees and Multi-Sector QFTs",
+    "arxiv_title": "SymTrees and Multi-Sector QFTs",
+    "journal_title_of_article": "Treelike structure of symmetry topological field theories and multisector QFTs",
+    "authors": [
+      "Florent Baume",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres",
+      "Andrew P. Turner",
+      "Xingyang Yu"
+    ],
+    "submitted": "2023-10-19",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2023-10-19",
+      "v2": "2024-01-29"
+    },
+    "pages": 99,
+    "abstract": "The global symmetries of a $D$-dimensional QFT can, in many cases, be captured in terms of a $(D+1)$-dimensional symmetry topological field theory (SymTFT). In this work we construct a $(D+1)$-dimensional theory which governs the symmetries of QFTs with multiple sectors which have connected correlators that admit a decoupling limit. The associated symmetry field theory decomposes into a SymTree, namely a treelike structure of SymTFTs fused along possibly non-topological junctions. In string-realized multi-sector QFTs, these junctions are smoothed out in the extra-dimensional geometry, as we demonstrate in examples. We further use this perspective to study the fate of higher-form symmetries in the context of holographic large $M$ averaging where the topological sectors of different large $M$ replicas become dressed by additional extended operators associated with the SymTree.",
+    "journal": "Phys.Rev.D 109 (2024), 106013",
+    "published_date_parts": [
+      2024,
+      5,
+      10
+    ],
+    "doi": "10.1103/PhysRevD.109.106013",
+    "inspire_id": "2712726",
+    "arxiv": "https://arxiv.org/abs/2310.12980",
+    "pdf": "https://arxiv.org/pdf/2310.12980",
+    "inspire": "https://inspirehep.net/literature/2712726",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.109.106013",
+    "bibtex": "@article{Baume:2023kkf,\n    author = {Baume, Florent and Heckman, Jonathan J. and H{\\\"u}bner, Max and Torres, Ethan and Turner, Andrew P. and Yu, Xingyang},\n    title = \"{SymTrees and Multi-Sector QFTs}\",\n    eprint = \"2310.12980\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    reportNumber = \"ZMP-HH/23-13, CERN-TH-2023-183\",\n    doi = \"10.1103/PhysRevD.109.106013\",\n    journal = \"Phys. Rev. D\",\n    volume = \"109\",\n    number = \"10\",\n    pages = \"106013\",\n    year = \"2024\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2310.12980/",
+    "topics": [
+      "holography",
+      "symtft",
+      "orbifolds"
+    ],
+    "primary_topic": "symtft",
+    "results": [
+      "r-2310-12980-1",
+      "r-2310-12980-2",
+      "r-2310-12980-3",
+      "r-2310-12980-4"
+    ],
+    "questions": [
+      "q-2310-12980-1",
+      "q-2310-12980-2",
+      "q-2310-12980-3",
+      "q-2310-12980-4",
+      "q-2310-12980-5",
+      "q-2310-12980-6",
+      "q-2310-12980-7"
+    ]
+  },
+  {
+    "id": "2307.13027",
+    "title": "Generalized Symmetries, Gravity, and the Swampland",
+    "arxiv_title": "Generalized Symmetries, Gravity, and the Swampland",
+    "journal_title_of_article": "Generalized symmetries, gravity, and the swampland",
+    "authors": [
+      "Mirjam Cvetič",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres"
+    ],
+    "submitted": "2023-07-24",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2023-07-24"
+    },
+    "pages": 106,
+    "abstract": "Generalized global symmetries are a common feature of many quantum field theories decoupled from gravity. By contrast, in quantum gravity / the Swampland program, it is widely expected that all global symmetries are either gauged or broken, and this breaking is in turn related to the expected completeness of the spectrum of charged states in quantum gravity. We investigate the fate of such symmetries in the context of 7D and 5D vacua realized by compact Calabi-Yau spaces with localized singularities in M-theory. We explicitly show how gravitational backgrounds support additional dynamical degrees of freedom which trivialize (i.e.,\"break\") the higher symmetries of the local geometric models. Local compatability conditions across these different sectors lead to gluing conditions for gauging higher-form and (in the 5D case) higher-group symmetries. This also leads to a preferred global structure of the gauge group and higher-form gauge symmetries. In cases based on a genus-one fibered Calabi-Yau space, we also get an F-theory model in one higher dimension with corresponding constraints on the global form of the gauge group.",
+    "journal": "Phys.Rev.D 109 (2024), 026012",
+    "published_date_parts": [
+      2024,
+      1,
+      25
+    ],
+    "doi": "10.1103/PhysRevD.109.026012",
+    "inspire_id": "2680370",
+    "arxiv": "https://arxiv.org/abs/2307.13027",
+    "pdf": "https://arxiv.org/pdf/2307.13027",
+    "inspire": "https://inspirehep.net/literature/2680370",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.109.026012",
+    "bibtex": "@article{Cvetic:2023pgm,\n    author = {Cveti{\\v{c}}, Mirjam and Heckman, Jonathan J. and H{\\\"u}bner, Max and Torres, Ethan},\n    title = \"{Generalized symmetries, gravity, and the swampland}\",\n    eprint = \"2307.13027\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/PhysRevD.109.026012\",\n    journal = \"Phys. Rev. D\",\n    volume = \"109\",\n    number = \"2\",\n    pages = \"026012\",\n    year = \"2024\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2307.13027/",
+    "topics": [
+      "branes",
+      "symtft"
+    ],
+    "primary_topic": "branes",
+    "results": [
+      "r-2307-13027-1",
+      "r-2307-13027-2",
+      "r-2307-13027-3",
+      "r-2307-13027-4",
+      "r-2307-13027-5"
+    ],
+    "questions": [
+      "q-2307-13027-1",
+      "q-2307-13027-2",
+      "q-2307-13027-3",
+      "q-2307-13027-4",
+      "q-2307-13027-5",
+      "q-2307-13027-6",
+      "q-2307-13027-7"
+    ]
+  },
+  {
+    "id": "2305.09665",
+    "title": "Fluxbranes, Generalized Symmetries, and Verlinde's Metastable Monopole",
+    "arxiv_title": "Fluxbranes, Generalized Symmetries, and Verlinde's Metastable Monopole",
+    "journal_title_of_article": "Fluxbranes, generalized symmetries, and Verlinde’s metastable monopole",
+    "authors": [
+      "Mirjam Cvetič",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres"
+    ],
+    "submitted": "2023-05-16",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2023-05-16"
+    },
+    "pages": 23,
+    "abstract": "The stringy realization of generalized symmetry operators involves wrapping \"branes at infinity\". We argue that in the case of continuous (as opposed to discrete) symmetries, the appropriate objects are fluxbranes. We use this perspective to revisit the phase structure of Verlinde's monopole, a proposed particle which is BPS when gravity is decoupled, but is non-BPS and metastable when gravity is switched on. Geometrically, this monopole is obtained from branes wrapped on locally stable but globally trivial cycles of a compactification geometry. The fluxbrane picture allows us to characterize electric (resp. magnetic) confinement (resp. screening) in the 4D theory as a result of monopole decay. In the presence of the fluxbrane, this decay also creates lower-dimensional fluxbranes, which in the field theory is interpreted as the creation of an additional topological field theory sector.",
+    "journal": "Phys.Rev.D 109 (2024), 046007",
+    "published_date_parts": [
+      2024,
+      2,
+      8
+    ],
+    "doi": "10.1103/PhysRevD.109.046007",
+    "inspire_id": "2660284",
+    "arxiv": "https://arxiv.org/abs/2305.09665",
+    "pdf": "https://arxiv.org/pdf/2305.09665",
+    "inspire": "https://inspirehep.net/literature/2660284",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.109.046007",
+    "bibtex": "@article{Cvetic:2023plv,\n    author = {Cveti{\\v{c}}, Mirjam and Heckman, Jonathan J. and H{\\\"u}bner, Max and Torres, Ethan},\n    title = \"{Fluxbranes, generalized symmetries, and Verlinde{\\textquoteright}s metastable monopole}\",\n    eprint = \"2305.09665\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/PhysRevD.109.046007\",\n    journal = \"Phys. Rev. D\",\n    volume = \"109\",\n    number = \"4\",\n    pages = \"046007\",\n    year = \"2024\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2305.09665/",
+    "topics": [
+      "branes"
+    ],
+    "primary_topic": "branes",
+    "results": [
+      "r-2305-09665-1",
+      "r-2305-09665-2",
+      "r-2305-09665-3",
+      "r-2305-09665-4"
+    ],
+    "questions": [
+      "q-2305-09665-1",
+      "q-2305-09665-2",
+      "q-2305-09665-3",
+      "q-2305-09665-4",
+      "q-2305-09665-5",
+      "q-2305-09665-6",
+      "q-2305-09665-7"
+    ]
+  },
+  {
+    "id": "2304.03300",
+    "title": "Junctions, Edge Modes, and G₂-Holonomy Orbifolds",
+    "arxiv_title": "Junctions, Edge Modes, and $G_2$-Holonomy Orbifolds",
+    "journal_title_of_article": "Junctions, edge modes, and $G_2$-holonomy orbifolds",
+    "authors": [
+      "Bobby Samir Acharya",
+      "Michele Del Zotto",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres"
+    ],
+    "submitted": "2023-04-06",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2023-04-06"
+    },
+    "pages": 86,
+    "abstract": "One of the general strategies for realizing a wide class of interacting QFTs is via junctions and intersections of higher-dimensional bulk theories. In the context of string/M-theory, this includes many $D > 4$ superconformal field theories (SCFTs) coupled to an IR free bulk. Gauging the flavor symmetries of these theories and allowing position dependent gauge couplings provides a general strategy for realizing novel higher-dimensional junctions of theories coupled to localized edge modes. Here, we show that M-theory on singular, asymptotically conical $G_2$-holonomy orbifolds provides a general template for realizing strongly coupled 5D bulk theories with 4D $\\mathcal{N} = 1$ edge modes. This geometric approach also shows how bulk generalized symmetries are inherited in the boundary system.",
+    "journal": "Beijing J.Pure Appl.Math. 1 (2024), 273–371",
+    "published_date_parts": [
+      2024
+    ],
+    "doi": "10.4310/bpam.2024.v1.n1.a5",
+    "inspire_id": "2650055",
+    "arxiv": "https://arxiv.org/abs/2304.03300",
+    "pdf": "https://arxiv.org/pdf/2304.03300",
+    "inspire": "https://inspirehep.net/literature/2650055",
+    "doi_url": "https://doi.org/10.4310/bpam.2024.v1.n1.a5",
+    "bibtex": "@article{Acharya:2023bth,\n    author = \"Acharya, Bobby Samir and Del Zotto, Michele and Heckman, Jonathan J. and Hubner, Max and Torres, Ethan\",\n    title = \"{Junctions, edge modes, and $G_2$-holonomy orbifolds}\",\n    eprint = \"2304.03300\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    reportNumber = \"KCL-PH-TH/2023-22\",\n    doi = \"10.4310/bpam.2024.v1.n1.a5\",\n    journal = \"Beijing J. Pure Appl. Math.\",\n    volume = \"1\",\n    number = \"1\",\n    pages = \"273--371\",\n    year = \"2024\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2304.03300/",
+    "topics": [
+      "symtft",
+      "g2"
+    ],
+    "primary_topic": "g2",
+    "results": [
+      "r-2304-03300-1",
+      "r-2304-03300-2",
+      "r-2304-03300-3",
+      "r-2304-03300-4"
+    ],
+    "questions": [
+      "q-2304-03300-1",
+      "q-2304-03300-2",
+      "q-2304-03300-3",
+      "q-2304-03300-4",
+      "q-2304-03300-5",
+      "q-2304-03300-6",
+      "q-2304-03300-7"
+    ]
+  },
+  {
+    "id": "2212.09743",
+    "title": "Top Down Approach to Topological Duality Defects",
+    "arxiv_title": "Top Down Approach to Topological Duality Defects",
+    "journal_title_of_article": "Top down approach to topological duality defects",
+    "authors": [
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres",
+      "Xingyang Yu",
+      "Hao Y. Zhang"
+    ],
+    "submitted": "2022-12-19",
+    "version": "v4",
+    "version_dates": {
+      "v1": "2022-12-19",
+      "v2": "2023-04-06",
+      "v3": "2023-07-20",
+      "v4": "2024-05-16"
+    },
+    "pages": 62,
+    "abstract": "Topological duality defects arise as codimension one generalized symmetry operators in quantum field theories (QFTs) with a duality symmetry. Recent investigations have shown that in the case of 4D $\\mathcal{N} = 4$ Super Yang-Mills (SYM) theory, an appropriate choice of (complexified) gauge coupling and global form of the gauge group can lead to a rather rich fusion algebra for the associated defects, leading to examples of non-invertible symmetries. In this work we present a top down construction of these duality defects which generalizes to QFTs with lower supersymmetry, where other 0-form symmetries are often present. We realize the QFTs of interest via D3-branes probing $X$ a Calabi-Yau threefold cone with an isolated singularity at the tip of the cone. The IIB duality group descends to dualities of the 4D worldvolume theory. Non-trivial codimension one topological interfaces arise from configurations of 7-branes \"at infinity\" which implement a suitable $SL(2, \\mathbb{Z})$ transformation when they are crossed. Reduction on the boundary topology $\\partial X$ results in a 5D symmetry TFT. Different realizations of duality defects, such as the gauging of 1-form symmetries with certain mixed anomalies and half-space gauging constructions, simply amount to distinct choices of where to place the branch cuts in the 5D bulk.",
+    "journal": "Phys.Rev.D 108 (2023), 046015",
+    "published_date_parts": [
+      2023,
+      8,
+      22
+    ],
+    "doi": "10.1103/PhysRevD.108.046015",
+    "inspire_id": "2616093",
+    "arxiv": "https://arxiv.org/abs/2212.09743",
+    "pdf": "https://arxiv.org/pdf/2212.09743",
+    "inspire": "https://inspirehep.net/literature/2616093",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.108.046015",
+    "bibtex": "@article{Heckman:2022xgu,\n    author = \"Heckman, Jonathan J. and Hubner, Max and Torres, Ethan and Yu, Xingyang and Zhang, Hao Y.\",\n    title = \"{Top down approach to topological duality defects}\",\n    eprint = \"2212.09743\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1103/PhysRevD.108.046015\",\n    journal = \"Phys. Rev. D\",\n    volume = \"108\",\n    number = \"4\",\n    pages = \"046015\",\n    year = \"2023\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2212.09743/",
+    "topics": [
+      "branes",
+      "holography",
+      "symtft"
+    ],
+    "primary_topic": "branes",
+    "results": [
+      "r-2212-09743-1",
+      "r-2212-09743-2",
+      "r-2212-09743-3",
+      "r-2212-09743-4",
+      "r-2212-09743-5"
+    ],
+    "questions": [
+      "q-2212-09743-1",
+      "q-2212-09743-2",
+      "q-2212-09743-3",
+      "q-2212-09743-4",
+      "q-2212-09743-5",
+      "q-2212-09743-6",
+      "q-2212-09743-7"
+    ]
+  },
+  {
+    "id": "2209.03343",
+    "title": "The Branes Behind Generalized Symmetry Operators",
+    "arxiv_title": "The Branes Behind Generalized Symmetry Operators",
+    "journal_title_of_article": "The Branes Behind Generalized Symmetry Operators",
+    "authors": [
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres",
+      "Hao Y. Zhang"
+    ],
+    "submitted": "2022-09-07",
+    "version": "v4",
+    "version_dates": {
+      "v1": "2022-09-07",
+      "v2": "2022-09-22",
+      "v3": "2023-01-17",
+      "v4": "2023-08-08"
+    },
+    "pages": 34,
+    "abstract": "The modern approach to $m$-form global symmetries in a $d$-dimensional quantum field theory (QFT) entails specifying dimension $d-m-1$ topological generalized symmetry operators which non-trivially link with $m$-dimensional defect operators. In QFTs engineered via string constructions on a non-compact geometry $X$, these defects descend from branes wrapped on non-compact cycles which extend from a localized source / singularity to the boundary $\\partial X$. The generalized symmetry operators which link with these defects arise from magnetic dual branes wrapped on cycles in $\\partial X$. This provides a systematic way to read off various properties of such topological operators, including their worldvolume topological field theories, and the resulting fusion rules. We illustrate these general features in the context of 6D superconformal field theories, where we use the F-theory realization of these theories to read off the worldvolume theory on the generalized symmetry operators. Defects of dimension 3 which are charged under a suitable 3-form symmetry detect a non-invertible fusion rule for these operators. We also sketch how similar considerations hold for related systems.",
+    "journal": "Fortsch.Phys. 71 (2023), 2200180",
+    "published_date_parts": [
+      2022,
+      11,
+      12
+    ],
+    "doi": "10.1002/prop.202200180",
+    "inspire_id": "2148210",
+    "arxiv": "https://arxiv.org/abs/2209.03343",
+    "pdf": "https://arxiv.org/pdf/2209.03343",
+    "inspire": "https://inspirehep.net/literature/2148210",
+    "doi_url": "https://doi.org/10.1002/prop.202200180",
+    "bibtex": "@article{Heckman:2022muc,\n    author = {Heckman, Jonathan J. and H{\\\"u}bner, Max and Torres, Ethan and Zhang, Hao Y.},\n    title = \"{The Branes Behind Generalized Symmetry Operators}\",\n    eprint = \"2209.03343\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1002/prop.202200180\",\n    journal = \"Fortsch. Phys.\",\n    volume = \"71\",\n    number = \"1\",\n    pages = \"2200180\",\n    year = \"2023\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2209.03343/",
+    "topics": [
+      "branes",
+      "holography",
+      "symtft",
+      "g2"
+    ],
+    "primary_topic": "branes",
+    "results": [
+      "r-2209-03343-1",
+      "r-2209-03343-2",
+      "r-2209-03343-3",
+      "r-2209-03343-4"
+    ],
+    "questions": [
+      "q-2209-03343-1",
+      "q-2209-03343-2",
+      "q-2209-03343-3",
+      "q-2209-03343-4",
+      "q-2209-03343-5",
+      "q-2209-03343-6",
+      "q-2209-03343-7"
+    ]
+  },
+  {
+    "id": "2203.10102",
+    "title": "0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds",
+    "arxiv_title": "0-Form, 1-Form and 2-Group Symmetries via Cutting and Gluing of Orbifolds",
+    "journal_title_of_article": "0-form, 1-form, and 2-group symmetries via cutting and gluing of orbifolds",
+    "authors": [
+      "Mirjam Cvetič",
+      "Jonathan J. Heckman",
+      "Max Hübner",
+      "Ethan Torres"
+    ],
+    "submitted": "2022-03-18",
+    "version": "v4",
+    "version_dates": {
+      "v1": "2022-03-18",
+      "v2": "2022-05-27",
+      "v3": "2022-10-19",
+      "v4": "2023-06-09"
+    },
+    "pages": 78,
+    "abstract": "Orbifold singularities of M-theory constitute the building blocks of a broad class of supersymmetric quantum field theories (SQFTs). In this paper we show how the local data of these geometries determines global data on the resulting higher symmetries of these systems. In particular, via a process of cutting and gluing, we show how local orbifold singularities encode the 0-form, 1-form and 2-group symmetries of the resulting SQFTs. Geometrically, this is obtained from the possible singularities which extend to the boundary of the non-compact geometry. The resulting category of boundary conditions then captures these symmetries, and is equivalently specified by the orbifold homology of the boundary geometry. We illustrate these general points in the context of a number of examples, including 5D superconformal field theories engineered via orbifold singularities, 5D gauge theories engineered via singular elliptically fibered Calabi-Yau threefolds, as well as 4D SQCD-like theories engineered via M-theory on non-compact $G_2$ spaces.",
+    "journal": "Phys.Rev.D 106 (2022), 106003",
+    "published_date_parts": [
+      2022,
+      11,
+      10
+    ],
+    "doi": "10.1103/PhysRevD.106.106003",
+    "inspire_id": "2055761",
+    "arxiv": "https://arxiv.org/abs/2203.10102",
+    "pdf": "https://arxiv.org/pdf/2203.10102",
+    "inspire": "https://inspirehep.net/literature/2055761",
+    "doi_url": "https://doi.org/10.1103/PhysRevD.106.106003",
+    "bibtex": "@article{Cvetic:2022imb,\n    author = {Cveti{\\v{c}}, Mirjam and Heckman, Jonathan J. and H{\\\"u}bner, Max and Torres, Ethan},\n    title = \"{0-form, 1-form, and 2-group symmetries via cutting and gluing of orbifolds}\",\n    eprint = \"2203.10102\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    reportNumber = \"UPR-1317-T, CERN-TH-2022-053\",\n    doi = \"10.1103/PhysRevD.106.106003\",\n    journal = \"Phys. Rev. D\",\n    volume = \"106\",\n    number = \"10\",\n    pages = \"106003\",\n    year = \"2022\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2203.10102/",
+    "topics": [
+      "geometry",
+      "branes",
+      "symtft",
+      "g2"
+    ],
+    "primary_topic": "geometry",
+    "results": [
+      "r-2203-10102-1",
+      "r-2203-10102-2",
+      "r-2203-10102-3",
+      "r-2203-10102-4",
+      "r-2203-10102-5"
+    ],
+    "questions": [
+      "q-2203-10102-1",
+      "q-2203-10102-2",
+      "q-2203-10102-3",
+      "q-2203-10102-4",
+      "q-2203-10102-5",
+      "q-2203-10102-6",
+      "q-2203-10102-7"
+    ]
+  },
+  {
+    "id": "2203.10022",
+    "title": "Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations",
+    "arxiv_title": "Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations",
+    "journal_title_of_article": "Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations",
+    "authors": [
+      "Max Hübner",
+      "David R. Morrison",
+      "Sakura Schäfer-Nameki",
+      "Yi-Nan Wang"
+    ],
+    "submitted": "2022-03-18",
+    "version": "v3",
+    "version_dates": {
+      "v1": "2022-03-18",
+      "v2": "2022-04-23",
+      "v3": "2022-07-18"
+    },
+    "pages": 58,
+    "abstract": "We realize higher-form symmetries in F-theory compactifications on non-compact elliptically fibered Calabi-Yau manifolds. Central to this endeavour is the topology of the boundary of the non-compact elliptic fibration, as well as the explicit construction of relative 2-cycles in terms of Lefschetz thimbles. We apply the analysis to a variety of elliptic fibrations, including geometries where the discriminant of the elliptic fibration intersects the boundary. We provide a concrete realization of the 1-form symmetry group by constructing the associated charged line operator from the elliptic fibration. As an application we compute the symmetry topological field theories in the case of elliptic three-folds, which correspond to mixed anomalies in 5d and 6d theories.",
+    "journal": "SciPost Phys. 13 (2022), 030",
+    "published_date_parts": [
+      2022,
+      8,
+      19
+    ],
+    "doi": "10.21468/SciPostPhys.13.2.030",
+    "inspire_id": "2054744",
+    "arxiv": "https://arxiv.org/abs/2203.10022",
+    "pdf": "https://arxiv.org/pdf/2203.10022",
+    "inspire": "https://inspirehep.net/literature/2054744",
+    "doi_url": "https://doi.org/10.21468/SciPostPhys.13.2.030",
+    "bibtex": "@article{Hubner:2022kxr,\n    author = \"Hubner, Max and Morrison, David R. and Schafer-Nameki, Sakura and Wang, Yi-Nan\",\n    title = \"{Generalized Symmetries in F-theory and the Topology of Elliptic Fibrations}\",\n    eprint = \"2203.10022\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.21468/SciPostPhys.13.2.030\",\n    journal = \"SciPost Phys.\",\n    volume = \"13\",\n    number = \"2\",\n    pages = \"030\",\n    year = \"2022\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2203.10022/",
+    "topics": [
+      "geometry",
+      "class-s",
+      "branes"
+    ],
+    "primary_topic": "geometry",
+    "results": [
+      "r-2203-10022-1",
+      "r-2203-10022-2",
+      "r-2203-10022-3",
+      "r-2203-10022-4",
+      "r-2203-10022-5"
+    ],
+    "questions": [
+      "q-2203-10022-1",
+      "q-2203-10022-2",
+      "q-2203-10022-3",
+      "q-2203-10022-4",
+      "q-2203-10022-5",
+      "q-2203-10022-6",
+      "q-2203-10022-7"
+    ]
+  },
+  {
+    "id": "2201.00018",
+    "title": "Relative Defects in Relative Theories: Trapped Higher-Form Symmetries and Irregular Punctures in Class S",
+    "arxiv_title": "Relative Defects in Relative Theories: Trapped Higher-Form Symmetries and Irregular Punctures in Class S",
+    "journal_title_of_article": "Relative defects in relative theories: Trapped higher-form symmetries and irregular punctures in class S",
+    "authors": [
+      "Lakshya Bhardwaj",
+      "Simone Giacomelli",
+      "Max Hübner",
+      "Sakura Schäfer-Nameki"
+    ],
+    "submitted": "2021-12-31",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2021-12-31"
+    },
+    "pages": 125,
+    "abstract": "A relative theory is a boundary condition of a higher-dimensional topological quantum field theory (TQFT), and carries a non-trivial defect group formed by mutually non-local defects living in the relative theory. Prime examples are 6d N=(2,0) theories that are boundary conditions of 7d TQFTs, with the defect group arising from surface defects. In this paper, we study codimension-two defects in 6d N=(2,0) theories, and find that the line defects living inside these codimension-two defects are mutually non-local and hence also form a defect group. Thus, codimension-two defects in a 6d N=(2,0) theory are relative defects living inside a relative theory. These relative defects provide boundary conditions for topological defects of the 7d bulk TQFT. A codimension-two defect carrying a non-trivial defect group acts as an irregular puncture when used in the construction of 4d N=2 Class S theories. The defect group associated to such an irregular puncture provides extra \"trapped\" contributions to the 1-form symmetries of the resulting Class S theories. We determine the defect groups associated to large classes of both conformal and non-conformal irregular punctures. Along the way, we discover many new classes of irregular punctures. A key role in the analysis of defect groups is played by two different geometric descriptions of the punctures in Type IIB string theory: one provided by isolated hypersurface singularities in Calabi-Yau threefolds, and the other provided by ALE fibrations with monodromies.",
+    "journal": "SciPost Phys. 13 (2022), 101",
+    "published_date_parts": [
+      2022,
+      10,
+      26
+    ],
+    "doi": "10.21468/SciPostPhys.13.4.101",
+    "inspire_id": "1999694",
+    "arxiv": "https://arxiv.org/abs/2201.00018",
+    "pdf": "https://arxiv.org/pdf/2201.00018",
+    "inspire": "https://inspirehep.net/literature/1999694",
+    "doi_url": "https://doi.org/10.21468/SciPostPhys.13.4.101",
+    "bibtex": "@article{Bhardwaj:2021mzl,\n    author = {Bhardwaj, Lakshya and Giacomelli, Simone and H{\\\"u}bner, Max and Sch{\\\"a}fer-Nameki, Sakura},\n    title = \"{Relative defects in relative theories: Trapped higher-form symmetries and irregular punctures in class S}\",\n    eprint = \"2201.00018\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.21468/SciPostPhys.13.4.101\",\n    journal = \"SciPost Phys.\",\n    volume = \"13\",\n    number = \"4\",\n    pages = \"101\",\n    year = \"2022\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2201.00018/",
+    "topics": [
+      "class-s"
+    ],
+    "primary_topic": "class-s",
+    "results": [
+      "r-2201-00018-1",
+      "r-2201-00018-2",
+      "r-2201-00018-3",
+      "r-2201-00018-4",
+      "r-2201-00018-5",
+      "r-2201-00018-6"
+    ],
+    "questions": [
+      "q-2201-00018-1",
+      "q-2201-00018-2",
+      "q-2201-00018-3",
+      "q-2201-00018-4",
+      "q-2201-00018-5",
+      "q-2201-00018-6",
+      "q-2201-00018-7"
+    ]
+  },
+  {
+    "id": "2106.10265",
+    "title": "Liberating Confinement from Lagrangians: 1-form Symmetries and Lines in 4d N=1 from 6d N=(2,0)",
+    "arxiv_title": "Liberating Confinement from Lagrangians: 1-form Symmetries and Lines in 4d N=1 from 6d N=(2,0)",
+    "journal_title_of_article": "Liberating confinement from Lagrangians: 1-form symmetries and lines in 4d N=1 from 6d N=(2,0)",
+    "authors": [
+      "Lakshya Bhardwaj",
+      "Max Hübner",
+      "Sakura Schäfer-Nameki"
+    ],
+    "submitted": "2021-06-18",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2021-06-18",
+      "v2": "2021-07-07"
+    },
+    "pages": 87,
+    "abstract": "We study confinement in 4d N=1 theories obtained by deforming 4d N=2 theories of Class S. We argue that confinement in a vacuum of the N=1 theory is encoded in the 1-cycles of the associated N=1 curve. This curve is the spectral cover associated to a generalized Hitchin system describing the profiles of two Higgs fields over the Riemann surface upon which the 6d (2,0) theory is compactified. Using our method, we reproduce the expected properties of confinement in various classic examples, such as 4d N=1 pure Super-Yang-Mills theory and the Cachazo-Seiberg-Witten setup. More generally, this work can be viewed as providing tools for probing confinement in non-Lagrangian N=1 theories, which we illustrate by constructing an infinite class of non-Lagrangian N=1 theories that contain confining vacua. The simplest model in this class is an N=1 deformation of the N=2 theory obtained by gauging $SU(3)^3$ flavor symmetry of the $E_6$ Minahan-Nemeschansky theory.",
+    "journal": "SciPost Phys. 12 (2022), 040",
+    "published_date_parts": [
+      2022,
+      1,
+      26
+    ],
+    "doi": "10.21468/SciPostPhys.12.1.040",
+    "inspire_id": "1869291",
+    "arxiv": "https://arxiv.org/abs/2106.10265",
+    "pdf": "https://arxiv.org/pdf/2106.10265",
+    "inspire": "https://inspirehep.net/literature/1869291",
+    "doi_url": "https://doi.org/10.21468/SciPostPhys.12.1.040",
+    "bibtex": "@article{Bhardwaj:2021zrt,\n    author = \"Bhardwaj, Lakshya and Hubner, Max and Schafer-Nameki, Sakura\",\n    title = \"{Liberating confinement from Lagrangians: 1-form symmetries and lines in 4d N=1 from 6d N=(2,0)}\",\n    eprint = \"2106.10265\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.21468/SciPostPhys.12.1.040\",\n    journal = \"SciPost Phys.\",\n    volume = \"12\",\n    number = \"1\",\n    pages = \"040\",\n    year = \"2022\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2106.10265/",
+    "topics": [
+      "class-s"
+    ],
+    "primary_topic": "class-s",
+    "results": [
+      "r-2106-10265-1",
+      "r-2106-10265-2",
+      "r-2106-10265-3",
+      "r-2106-10265-4",
+      "r-2106-10265-5"
+    ],
+    "questions": [
+      "q-2106-10265-1",
+      "q-2106-10265-2",
+      "q-2106-10265-3",
+      "q-2106-10265-4",
+      "q-2106-10265-5",
+      "q-2106-10265-6",
+      "q-2106-10265-7"
+    ]
+  },
+  {
+    "id": "2102.01693",
+    "title": "1-form Symmetries of 4d N=2 Class S Theories",
+    "arxiv_title": "1-form Symmetries of 4d N=2 Class S Theories",
+    "journal_title_of_article": "1-form symmetries of 4d N=2 class S theories",
+    "authors": [
+      "Lakshya Bhardwaj",
+      "Max Hübner",
+      "Sakura Schäfer-Nameki"
+    ],
+    "submitted": "2021-02-02",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2021-02-02",
+      "v2": "2021-02-05"
+    },
+    "pages": 62,
+    "abstract": "We determine the 1-form symmetry group for any 4d N = 2 class S theory constructed by compactifying a 6d N=(2,0) SCFT on a Riemann surface with arbitrary regular untwisted and twisted punctures. The 6d theory has a group of mutually non-local dimension-2 surface operators, modulo screening. Compactifying these surface operators leads to a group of mutually non-local line operators in 4d, modulo screening and flavor charges. Complete specification of a 4d theory arising from such a compactification requires a choice of a maximal subgroup of mutually local line operators, and the 1-form symmetry group of the chosen 4d theory is identified as the Pontryagin dual of this maximal subgroup. We also comment on how to generalize our results to compactifications involving irregular punctures. Finally, to complement the analysis from 6d, we derive the 1-form symmetry from a Type IIB realization of class S theories.",
+    "journal": "SciPost Phys. 11 (2021), 096",
+    "published_date_parts": [
+      2021,
+      11,
+      24
+    ],
+    "doi": "10.21468/SciPostPhys.11.5.096",
+    "inspire_id": "1844570",
+    "arxiv": "https://arxiv.org/abs/2102.01693",
+    "pdf": "https://arxiv.org/pdf/2102.01693",
+    "inspire": "https://inspirehep.net/literature/1844570",
+    "doi_url": "https://doi.org/10.21468/SciPostPhys.11.5.096",
+    "bibtex": "@article{Bhardwaj:2021pfz,\n    author = \"Bhardwaj, Lakshya and Hubner, Max and Schafer-Nameki, Sakura\",\n    title = \"{1-form Symmetries of 4d N=2 Class S Theories}\",\n    eprint = \"2102.01693\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.21468/SciPostPhys.11.5.096\",\n    journal = \"SciPost Phys.\",\n    volume = \"11\",\n    pages = \"096\",\n    year = \"2021\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2102.01693/",
+    "topics": [
+      "class-s"
+    ],
+    "primary_topic": "class-s",
+    "results": [
+      "r-2102-01693-1",
+      "r-2102-01693-2",
+      "r-2102-01693-3",
+      "r-2102-01693-4",
+      "r-2102-01693-5"
+    ],
+    "questions": [
+      "q-2102-01693-1",
+      "q-2102-01693-2",
+      "q-2102-01693-3",
+      "q-2102-01693-4",
+      "q-2102-01693-5",
+      "q-2102-01693-6",
+      "q-2102-01693-7"
+    ]
+  },
+  {
+    "id": "2009.07136",
+    "title": "Local G₂-Manifolds, Higgs Bundles and a Colored Quantum Mechanics",
+    "arxiv_title": "Local $G_2$-Manifolds, Higgs Bundles and a Colored Quantum Mechanics",
+    "journal_title_of_article": "Local G2-manifolds, Higgs bundles and a colored quantum mechanics",
+    "authors": [
+      "Max Hübner"
+    ],
+    "submitted": "2020-09-15",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2020-09-15",
+      "v2": "2021-05-08"
+    },
+    "pages": 71,
+    "abstract": "M-theory on local $G_2$-manifolds engineers 4d minimally supersymmetric gauge theories. We consider ALE-fibered $G_2$-manifolds and study the 4d physics from the view point of a partially twisted 7d supersymmetric Yang-Mills theory and its Higgs bundle. Euclidean M2-brane instantons descend to non-perturbative effects of the 7d supersymmetric Yang-Mills theory, which are found to be in one to one correspondence with the instantons of a colored supersymmetric quantum mechanics. We compute the contributions of M2-brane instantons to the 4d superpotential in the effective 7d description via localization in the colored quantum mechanics. Further we consider non-split Higgs bundles and analyze their 4d spectrum.",
+    "journal": "JHEP 05 (2021), 002",
+    "published_date_parts": [
+      2021,
+      5
+    ],
+    "doi": "10.1007/JHEP05(2021)002",
+    "inspire_id": "1817350",
+    "arxiv": "https://arxiv.org/abs/2009.07136",
+    "pdf": "https://arxiv.org/pdf/2009.07136",
+    "inspire": "https://inspirehep.net/literature/1817350",
+    "doi_url": "https://doi.org/10.1007/JHEP05(2021)002",
+    "bibtex": "@article{Hubner:2020yde,\n    author = \"Hubner, Max\",\n    title = \"{Local G$_{2}$-manifolds, Higgs bundles and a colored quantum mechanics}\",\n    eprint = \"2009.07136\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1007/JHEP05(2021)002\",\n    journal = \"JHEP\",\n    volume = \"05\",\n    pages = \"002\",\n    year = \"2021\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2009.07136/",
+    "topics": [
+      "g2"
+    ],
+    "primary_topic": "g2",
+    "results": [
+      "r-2009-07136-1",
+      "r-2009-07136-2",
+      "r-2009-07136-3",
+      "r-2009-07136-4"
+    ],
+    "questions": [
+      "q-2009-07136-1",
+      "q-2009-07136-2",
+      "q-2009-07136-3",
+      "q-2009-07136-4",
+      "q-2009-07136-5",
+      "q-2009-07136-6",
+      "q-2009-07136-7"
+    ]
+  },
+  {
+    "id": "2006.01694",
+    "title": "5d SCFTs from (Eₙ,Eₘ) Conformal Matter",
+    "arxiv_title": "5d SCFTs from $(E_n,E_m)$ Conformal Matter",
+    "journal_title_of_article": "5d SCFTs from (En, Em) conformal matter",
+    "authors": [
+      "Max Hübner"
+    ],
+    "submitted": "2020-06-02",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2020-06-02"
+    },
+    "pages": 36,
+    "abstract": "We determine 5d $\\mathcal{N}=1$ SCFTs originating from 6d $(E_n,E_m)$ conformal matter theories with $n\\neq m$ by circle reduction and mass deformations. The marginal geometries are constructed and we derive their combined fiber diagrams (CFDs). The CFDs allow for an enumeration of descendant SCFTs obtained by decoupling matter hypermultiplets and a description of candidate weakly coupled quivers.",
+    "journal": "JHEP 12 (2020), 014",
+    "published_date_parts": [
+      2020,
+      12,
+      2
+    ],
+    "doi": "10.1007/JHEP12(2020)014",
+    "inspire_id": "1798960",
+    "arxiv": "https://arxiv.org/abs/2006.01694",
+    "pdf": "https://arxiv.org/pdf/2006.01694",
+    "inspire": "https://inspirehep.net/literature/1798960",
+    "doi_url": "https://doi.org/10.1007/JHEP12(2020)014",
+    "bibtex": "@article{Hubner:2020uvb,\n    author = \"Hubner, Max\",\n    title = \"{5d SCFTs from (E$_{n}$, E$_{m}$) conformal matter}\",\n    eprint = \"2006.01694\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1007/JHEP12(2020)014\",\n    journal = \"JHEP\",\n    volume = \"12\",\n    pages = \"014\",\n    year = \"2020\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/2006.01694/",
+    "topics": [
+      "geometry"
+    ],
+    "primary_topic": "geometry",
+    "results": [
+      "r-2006-01694-1",
+      "r-2006-01694-2",
+      "r-2006-01694-3",
+      "r-2006-01694-4"
+    ],
+    "questions": [
+      "q-2006-01694-1",
+      "q-2006-01694-2",
+      "q-2006-01694-3",
+      "q-2006-01694-4",
+      "q-2006-01694-5",
+      "q-2006-01694-6",
+      "q-2006-01694-7"
+    ]
+  },
+  {
+    "id": "1812.06072",
+    "title": "Higgs Bundles for M-theory on G₂-Manifolds",
+    "arxiv_title": "Higgs Bundles for M-theory on $G_2$-Manifolds",
+    "journal_title_of_article": "Higgs bundles for M-theory on G2-manifolds",
+    "authors": [
+      "Andreas P. Braun",
+      "Sebastjan Cizel",
+      "Max Hübner",
+      "Sakura Schäfer-Nameki"
+    ],
+    "submitted": "2018-12-14",
+    "version": "v2",
+    "version_dates": {
+      "v1": "2018-12-14",
+      "v2": "2019-01-29"
+    },
+    "pages": 82,
+    "abstract": "M-theory compactified on $G_2$-holonomy manifolds results in 4d $\\mathcal{N}=1$ supersymmetric gauge theories coupled to gravity. In this paper we focus on the gauge sector of such compactifications by studying the Higgs bundle obtained from a partially twisted 7d super Yang-Mills theory on a supersymmetric three-cycle $M_3$. We derive the BPS equations and find the massless spectrum for both abelian and non-abelian gauge groups in 4d. The mathematical tool that allows us to determine the spectrum is Morse theory, and more generally Morse-Bott theory. The latter generalization allows us to make contact with twisted connected sum (TCS) $G_2$-manifolds, which form the largest class of examples of compact $G_2$-manifolds. M-theory on TCS $G_2$-manifolds is known to result in a non-chiral 4d spectrum. We determine the Higgs bundle for this class of $G_2$-manifolds and provide a prescription for how to engineer singular transitions to models that have chiral matter in 4d.",
+    "journal": "JHEP 03 (2019), 199",
+    "published_date_parts": [
+      2019,
+      3
+    ],
+    "doi": "10.1007/JHEP03(2019)199",
+    "inspire_id": "1709192",
+    "arxiv": "https://arxiv.org/abs/1812.06072",
+    "pdf": "https://arxiv.org/pdf/1812.06072",
+    "inspire": "https://inspirehep.net/literature/1709192",
+    "doi_url": "https://doi.org/10.1007/JHEP03(2019)199",
+    "bibtex": "@article{Braun:2018vhk,\n    author = {Braun, Andreas P. and Cizel, Sebastjan and H{\\\"u}bner, Max and Sch{\\\"a}fer-Nameki, Sakura},\n    title = \"{Higgs bundles for M-theory on $G_{2}$-manifolds}\",\n    eprint = \"1812.06072\",\n    archivePrefix = \"arXiv\",\n    primaryClass = \"hep-th\",\n    doi = \"10.1007/JHEP03(2019)199\",\n    journal = \"JHEP\",\n    volume = \"03\",\n    pages = \"199\",\n    year = \"2019\"\n}",
+    "future_url": "https://www.max-hubner.com/papers/1812.06072/",
+    "topics": [
+      "g2"
+    ],
+    "primary_topic": "g2",
+    "results": [
+      "r-1812-06072-1",
+      "r-1812-06072-2",
+      "r-1812-06072-3",
+      "r-1812-06072-4"
+    ],
+    "questions": [
+      "q-1812-06072-1",
+      "q-1812-06072-2",
+      "q-1812-06072-3",
+      "q-1812-06072-4",
+      "q-1812-06072-5",
+      "q-1812-06072-6",
+      "q-1812-06072-7"
+    ]
+  }
+]
