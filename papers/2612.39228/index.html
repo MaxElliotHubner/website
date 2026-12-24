@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Type II on ℂ⁴/Γ: K-theory, Symmetries, and Strings | Max Hübner</title>
+<meta name="description" content="Why three order-two cohomology groups can give a charge of order eight, and how the McKay pairing describes both string creation and chiral operator products.">
+<link rel="canonical" href="https://www.max-hubner.com/papers/2612.39228/">
+<meta name="citation_title" content="Type II on ℂ⁴/Γ: K-theory, Symmetries, and Strings">
+<meta name="citation_author" content="Mirjam Cvetič">
+<meta name="citation_author" content="Max Hübner">
+<meta name="citation_author" content="Jiahua Tian">
+<meta name="citation_author" content="Yi-Nan Wang">
+<meta name="citation_author" content="Hao N. Zhang">
+<meta name="citation_publication_date" content="2026/12/23">
+<meta name="citation_arxiv_id" content="2612.39228">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2612.39228">
+<meta name="citation_language" content="en">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,400&amp;family=Saira+Extra+Condensed:wght@500;600;700&amp;display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+<link rel="stylesheet" href="../../css/research.css">
+<link rel="stylesheet" href="../../css/paper.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@id": "https://www.max-hubner.com/papers/2612.39228/#article", "@type": "ScholarlyArticle", "abstract": "We consider the 2D quantum field theories engineered by type II strings on the Calabi-Yau fourfold orbifolds $X=\\mathbb{C}^4/\\Gamma$ and derive their 3D symmetry theories from the equivariant differential K-theory of the asymptotic boundary $\\partial X=S^7/\\Gamma$. The K-theory of Calabi-Yau fourfolds can differ from their cohomology by non-trivial extension structures reflecting brane annihilation effects, resulting in a necessarily K-theoretic characterization of D-brane constructed defects. For isolated orbifolds we derive abelian BF theories in IIA and abelian spin Chern-Simons theories in IIB, including their quadratic refinements, using McKay quivers and $\\eta$-invariants. We incorporate R-symmetries and construct symmetry surfaces associated to half-BPS line operators in IIA. At terminal singularities the localized perturbative spectrum comprises RR flux sectors in IIA and chiral bosons in IIB, for which we propose a lattice vertex operator algebra description. The McKay Euler pairing determines both fundamental string creation in IIA and vertex operator OPE exponents in IIB. We classify polarizations for terminal cyclic quotients, finding that IIB polarizations exist precisely for groups of perfect-square order. For crepant resolutions we study the BPS spectrum of wrapped D-branes and discuss the M-theory origin of the K-theoretic extensions.", "author": [{"@type": "Person", "name": "Mirjam Cvetič"}, {"@id": "https://www.max-hubner.com/#max-huebner", "@type": "Person", "name": "Max Hübner"}, {"@type": "Person", "name": "Jiahua Tian"}, {"@type": "Person", "name": "Yi-Nan Wang"}, {"@type": "Person", "name": "Hao N. Zhang"}], "datePublished": "2026-12-23", "description": "Why three order-two cohomology groups can give a charge of order eight, and how the McKay pairing describes both string creation and chiral operator products.", "encoding": {"@type": "MediaObject", "contentUrl": "https://arxiv.org/pdf/2612.39228v1", "encodingFormat": "application/pdf"}, "headline": "Type II on ℂ⁴/Γ: K-theory, Symmetries, and Strings", "identifier": [{"@type": "PropertyValue", "propertyID": "arXiv", "value": "2612.39228"}], "inLanguage": "en", "name": "Type II on ℂ⁴/Γ: K-theory, Symmetries, and Strings", "sameAs": ["https://arxiv.org/abs/2612.39228"], "url": "https://www.max-hubner.com/papers/2612.39228/", "version": "arXiv:2612.39228v1"}</script>
+<script>
+window.MathJax={tex:{inlineMath:[['\\(','\\)'],['$','$']]},svg:{fontCache:'local'},options:{enableMenu:true,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg-full.js"></script>
+</head>
+<body class="reading publication" id="top">
+<a class="skip" href="#text">Skip to text</a>
+<aside class="rail">
+<a href="../../index.html" class="signature">Max Hübner</a>
+<nav aria-label="On this page">
+<a href="#top">Overview</a>
+<a href="#abstract">Original abstract</a>
+<a href="#charges"><span aria-hidden="true">01</span>K-theory extensions</a>
+<a href="#symmetry"><span aria-hidden="true">02</span>Symmetry theories</a>
+<a href="#strings"><span aria-hidden="true">03</span>String creation</a>
+<a href="#chiral"><span aria-hidden="true">04</span>Chiral bosons</a>
+<a href="#products"><span aria-hidden="true">05</span>Operator products</a>
+<a href="#polarization"><span aria-hidden="true">06</span>Polarizations</a>
+<a href="#quiver"><span aria-hidden="true">07</span>McKay quivers</a>
+<a href="#boundary"><span aria-hidden="true">08</span>Boundary data</a>
+<a href="#references">References</a>
+<a href="#citation">Cite this paper</a>
+</nav>
+<a href="../../research/index.html">Research notes →</a>
+</aside>
+<main id="text">
+<nav class="crumb" aria-label="Breadcrumb"><a href="../../index.html#Publications">Publications</a> <span>/</span> <a href="../../research/orbifolds/index.html#group-2612.39228">Orbifolds beyond supersymmetry</a></nav>
+<article>
+<header>
+<h1>Type II on ℂ⁴/Γ: K-theory, Symmetries, and Strings</h1>
+<p class="authors">Mirjam Cvetič, Max Hübner, Jiahua Tian, Yi-Nan Wang, Hao N. Zhang</p>
+<p class="journal">Preprint · 23 December 2026</p>
+<nav class="sources" aria-label="Paper and citation">
+<a href="https://arxiv.org/abs/2612.39228">arXiv:2612.39228</a>
+<a href="https://arxiv.org/pdf/2612.39228v1">PDF · v1</a>
+<a href="https://inspirehep.net/literature?q=arxiv%3A2612.39228">INSPIRE</a>
+<a href="#citation">BibTeX ↓</a>
+</nav>
+</header>
+<p class="contribution">What charges can a D-brane carry at an orbifold singularity? On the link of ℂ⁴/ℤ₂, three cohomology groups each contain a class of order two. A single D-brane charge can nevertheless have order eight. Mirjam Cvetič, Max Hübner, Jiahua Tian, Yi-Nan Wang and Hao N. Zhang explain how K-theory assembles these classes and use the result to derive the three-dimensional symmetry theories of two-dimensional type II compactifications. The same integer pairing counts strings created when particles pass one another in type IIA and fixes powers in chiral operator products in type IIB. For terminal cyclic quotients, the authors also determine exactly when the IIB theory admits a polarization.</p>
+<details class="contents">
+<summary>On this page</summary>
+<ol><li><a href="#charges">When does cohomology miss the order of a D-brane charge?</a></li><li><a href="#symmetry">How does the same orbifold give different symmetry theories in IIA and IIB?</a></li><li><a href="#strings">What determines how many strings appear when two particles cross?</a></li><li><a href="#chiral">Which perturbative fields remain localized at a terminal singularity?</a></li><li><a href="#products">How can a string creation calculation predict an OPE exponent?</a></li><li><a href="#polarization">When does a terminal cyclic quotient admit a type IIB polarization?</a></li><li><a href="#quiver">How does one compute the charge group from the orbifold action?</a></li><li><a href="#boundary">Why does the symmetry theory matter for the two-dimensional theory?</a></li></ol>
+<a href="#references">References</a> · <a href="#citation">Cite this paper</a>
+</details>
+<section class="original" aria-labelledby="abstract">
+<h2 id="abstract"><a href="#abstract">Original abstract</a></h2>
+<p class="version"><a href="https://arxiv.org/abs/2612.39228v1">arXiv:2612.39228v1</a> · <time datetime="2026-12-23">23 December 2026</time></p>
+<p>We consider the 2D quantum field theories engineered by type II strings on the Calabi-Yau fourfold orbifolds $X=\mathbb{C}^4/\Gamma$ and derive their 3D symmetry theories from the equivariant differential K-theory of the asymptotic boundary $\partial X=S^7/\Gamma$. The K-theory of Calabi-Yau fourfolds can differ from their cohomology by non-trivial extension structures reflecting brane annihilation effects, resulting in a necessarily K-theoretic characterization of D-brane constructed defects. For isolated orbifolds we derive abelian BF theories in IIA and abelian spin Chern-Simons theories in IIB, including their quadratic refinements, using McKay quivers and $\eta$-invariants. We incorporate R-symmetries and construct symmetry surfaces associated to half-BPS line operators in IIA. At terminal singularities the localized perturbative spectrum comprises RR flux sectors in IIA and chiral bosons in IIB, for which we propose a lattice vertex operator algebra description. The McKay Euler pairing determines both fundamental string creation in IIA and vertex operator OPE exponents in IIB. We classify polarizations for terminal cyclic quotients, finding that IIB polarizations exist precisely for groups of perfect-square order. For crepant resolutions we study the BPS spectrum of wrapped D-branes and discuss the M-theory origin of the K-theoretic extensions.</p>
+</section>
+<section aria-labelledby="charges">
+<h2 id="charges"><a href="#charges"><span class="num" aria-hidden="true">01</span>When does cohomology miss the order of a D-brane charge?</a></h2>
+<p>On ℝP⁷, the link of ℂ⁴/ℤ₂, the torsion in degrees two, four and six is ℤ₂ in each degree. The reduced complex K-group is cyclic of order eight.</p>
+<p>Write x for the complexified sign line minus the trivial line. Squaring the sign line gives the trivial line, so x² = −2x. The dimension of the link gives x⁴ = 0. Thus the successive layers are generated by x, −2x and 4x. Adding two copies of the first generator moves the charge into the next layer. Treating the layers as independent would erase this effect.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=83">Appendix A, pp. 82–87</a></p>
+</section>
+<section aria-labelledby="symmetry">
+<h2 id="symmetry"><a href="#symmetry"><span class="num" aria-hidden="true">02</span>How does the same orbifold give different symmetry theories in IIA and IIB?</a></h2>
+<p>Reducing the Ramond–Ramond sector on the link gives an abelian BF theory in IIA and an abelian spin Chern–Simons theory in IIB.</p>
+<p>The IIA theory pairs distinct electric and magnetic sectors. In IIB one must specify the self-pairing data, including a quadratic refinement. The paper compares the McKay description with η-invariants. For the role of spectral asymmetry in anomaly theories, see <a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a>.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=25">§§2.3, 3.1 and 4.1, pp. 24–26, 29–33 and 58–62</a></p>
+</section>
+<section aria-labelledby="strings">
+<h2 id="strings"><a href="#strings"><span class="num" aria-hidden="true">03</span>What determines how many strings appear when two particles cross?</a></h2>
+<p>The McKay Euler pairing of the two fractional brane charges gives the signed number of fundamental strings created in type IIA.</p>
+<p>In one spatial dimension the crossing reverses the order of the particles. A string stretched between them changes the energy as they separate. The signed count keeps track of orientation, while its magnitude gives the net multiplicity for a fixed orientation.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=42">§3.3.1, p. 41</a></p>
+</section>
+<section aria-labelledby="chiral">
+<h2 id="chiral"><a href="#chiral"><span class="num" aria-hidden="true">04</span>Which perturbative fields remain localized at a terminal singularity?</a></h2>
+<p>The localized Ramond–Ramond sector consists of flux sectors in IIA and chiral bosons in IIB. The authors propose a lattice vertex operator algebra for the IIB modes.</p>
+<p>A chiral boson admits vertex operators labelled by lattice vectors. This description separates the local oscillator excitations from the choice of charge sector. The proposed operator algebra gives a test of the identification through its short-distance products.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=68">§§3.3 and 4.3, pp. 36–49 and 67–72</a></p>
+</section>
+<section aria-labelledby="products">
+<h2 id="products"><a href="#products"><span class="num" aria-hidden="true">05</span>How can a string creation calculation predict an OPE exponent?</a></h2>
+<p>In the proposed IIB lattice description the exponent of the leading vertex operator product is the same bilinear pairing that counts IIA strings.</p>
+<p>For lattice labels n and m, the product contains a factor (z − w) raised to the power nᵀKm and a vertex with label n + m. A negative pairing gives a pole. The ℤ₅ example lets one compare the two calculations entry by entry.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=72">§§4.3–4.4, pp. 71–75</a></p>
+</section>
+<section aria-labelledby="polarization">
+<h2 id="polarization"><a href="#polarization"><span class="num" aria-hidden="true">06</span>When does a terminal cyclic quotient admit a type IIB polarization?</a></h2>
+<p>For an isolated terminal cyclic quotient of order N, an IIB polarization exists precisely when N is a perfect square.</p>
+<p>The defect group has order N³. A self-orthogonal subgroup equal to its orthogonal complement must have order √(N³), which explains necessity. Sufficiency requires a construction using the pairing. For instance, N = 4 admits a subgroup of order eight of the required kind, whereas N = 2 fails the order test.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=64">§4.2, pp. 63–66</a></p>
+</section>
+<section aria-labelledby="quiver">
+<h2 id="quiver"><a href="#quiver"><span class="num" aria-hidden="true">07</span>How does one compute the charge group from the orbifold action?</a></h2>
+<p>Use the irreducible representations of Γ as a basis and form the alternating sum of tensor products with exterior powers of the defining representation. The resulting integer matrix presents the K-group of the link.</p>
+<p>The regular representation supplies a free direction for an isolated quotient. Smith normal form separates this from the finite cyclic factors. For a different use of quivers, compare the <a href="../../research/orbifolds/index.html#probe">D0-brane probe</a> in the orbifold notes.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=11">§2.1, pp. 10–19</a></p>
+</section>
+<section aria-labelledby="boundary">
+<h2 id="boundary"><a href="#boundary"><span class="num" aria-hidden="true">08</span>Why does the symmetry theory matter for the two-dimensional theory?</a></h2>
+<p>The finite group records possible charges. A choice of topological boundary condition specifies which combinations can be treated together as genuine operators.</p>
+<p>The order-eight example shows why the extension matters before one attempts to choose a boundary condition. Compare the <a href="../../research/symtft/index.html#questions">questions on symmetry boundaries</a> and the <a href="../2611.25012/index.html">bordism construction of interfaces</a>, where a symmetry can act trivially on part of the spectrum.</p>
+<p class="source"><a href="https://arxiv.org/pdf/2612.39228v1#page=35">§§3.2 and 4.2, pp. 34–35 and 63–66</a></p>
+</section>
+<section class="endmatter" aria-labelledby="references">
+<h2 id="references"><a href="#references">References</a></h2>
+<p>Section, equation and page numbers refer to <a href="https://arxiv.org/pdf/2612.39228v1">arXiv:2612.39228v1</a>. The works below appear in the commentary.</p>
+<ol class="refs">
+<li><a href="../2512.17906/index.html">Extra-Dimensional η-Invariants and Anomaly Theories</a><br>Mirjam Cvetič, Ron Donagi, Jonathan J. Heckman, Max Hübner · <a href="https://arxiv.org/abs/2512.17906">arXiv:2512.17906</a></li>
+<li><a href="../2611.25012/index.html">Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms</a><br>Max Hübner, Ling Lin, Daniel Robbins, Subham Roy · <a href="https://arxiv.org/abs/2611.25012">arXiv:2611.25012</a></li>
+</ol>
+</section>
+<section class="endmatter" aria-labelledby="citation">
+<h2 id="citation"><a href="#citation">Cite this paper</a></h2>
+<p>Mirjam Cvetič, Max Hübner, Jiahua Tian, Yi-Nan Wang, Hao N. Zhang. <cite>Type II on ℂ⁴/Γ: K-theory, Symmetries, and Strings</cite>. <a href="https://arxiv.org/abs/2612.39228">arXiv:2612.39228</a> (2026).</p>
+<div class="citebar"><a href="2612.39228.bib" download>Download BibTeX</a>
+<button id="copy" type="button" hidden>Copy BibTeX</button><span id="status" role="status"></span></div>
+<pre tabindex="0" aria-label="BibTeX"><code id="bib">@article{Cvetic:2026TypeII,
+  author = {Cveti{\v c}, Mirjam and H{\&#34;u}bner, Max and Tian, Jiahua and Wang, Yi-Nan and Zhang, Hao N.},
+  title = {{Type II on $\mathbb{C}^4/\Gamma$: K-theory, Symmetries, and Strings}},
+  eprint = {2612.39228},
+  archivePrefix = {arXiv},
+  primaryClass = {hep-th},
+  month = {12},
+  year = {2026}
+}</code></pre>
+<p class="by">BibTeX based on arXiv metadata · First submitted <time datetime="2026-12-23">23 December 2026</time></p>
+</section>
+</article>
+<footer><a href="#top">Back to top ↑</a><a href="../../index.html#Publications">All publications →</a></footer>
+</main>
+<script>
+const button = document.getElementById('copy');
+button.hidden = false;
+button.addEventListener('click', async () => {
+ const node = document.getElementById('bib'), status = document.getElementById('status');
+ try {
+  await navigator.clipboard.writeText(node.textContent);
+  status.textContent = 'Copied';
+ } catch {
+  const range = document.createRange(), selection = window.getSelection();
+  range.selectNodeContents(node);
+  selection.removeAllRanges();
+  selection.addRange(range);
+  status.textContent = 'Selected. Press ⌘C or Ctrl+C.';
+ }
+});
+</script>
+</body></html>

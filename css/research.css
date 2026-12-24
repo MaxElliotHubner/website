@@ -68,3 +68,20 @@ body:not(.reading) .resume-section-content{min-width:0;overflow-wrap:anywhere}
 .rail a{font-weight:700}
 .rail{background:#a44d30}
 .reading main a:focus-visible{outline-offset:3px}
+
+/* Keep the portrait circular at both desktop sidebar heights. */
+@media (min-width:992px){
+  #sideNav .navbar-brand{margin-inline:auto}
+  #sideNav .navbar-brand .img-profile{
+    width:var(--portrait-size,9rem);
+    height:var(--portrait-size,9rem);
+    object-fit:cover;
+    object-position:50% 56%;
+    box-sizing:border-box;
+    border-width:.3rem;
+    box-shadow:0 0 0 .25rem #5C4033;
+  }
+}
+@media (min-width:992px) and (max-height:730px){
+  #sideNav{--portrait-size:5rem}
+}

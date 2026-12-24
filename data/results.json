@@ -3195,5 +3195,197 @@
     ],
     "applications": "Sections 7 and 8 treat local limits of twisted connected sums and exhibit a top Yukawa coupling and an SU(5) model with an extra multiplet. Hübner subsequently computed the signed flow-tree contribution to a cubic coupling in 2009.07136.",
     "outlook": "One can change the relative Euler characteristic by fusing source curves. Lifting such a local transition to a compact singular metric requires additional geometric input."
+  },
+  {
+    "statement": "On ℝP⁷, the link of ℂ⁴/ℤ₂, the torsion in degrees two, four and six is ℤ₂ in each degree. The reduced complex K-group is cyclic of order eight.",
+    "status": "derived",
+    "latex": "\\widetilde K^0(\\mathbb{RP}^7)=\\mathbb Z_8",
+    "scope": "Antipodal action on S⁷",
+    "source": "Appendix A, pp. 82–87",
+    "id": "r-2612-39228-1",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-1"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=83",
+    "verification": "arXiv v1",
+    "motivation": "When does cohomology miss the order of a D-brane charge?",
+    "setting": "Antipodal action on S⁷",
+    "methods": "K-theory extensions",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "K-theory extensions"
+    ],
+    "applications": "Why is the charge group ℤ₈ instead of three copies of ℤ₂?",
+    "outlook": ""
+  },
+  {
+    "statement": "Reducing the Ramond–Ramond sector on the link gives an abelian BF theory in IIA and an abelian spin Chern–Simons theory in IIB.",
+    "status": "derived",
+    "latex": "",
+    "scope": "Isolated Calabi–Yau fourfold orbifolds",
+    "source": "§§2.3, 3.1 and 4.1, pp. 24–26, 29–33 and 58–62",
+    "id": "r-2612-39228-2",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-2"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=25",
+    "verification": "arXiv v1",
+    "motivation": "How does the same orbifold give different symmetry theories in IIA and IIB?",
+    "setting": "Isolated Calabi–Yau fourfold orbifolds",
+    "methods": "Symmetry theories",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "Symmetry theories"
+    ],
+    "applications": "How is the SymTFT of a two-dimensional string compactification computed?",
+    "outlook": ""
+  },
+  {
+    "statement": "The McKay Euler pairing of the two fractional brane charges gives the signed number of fundamental strings created in type IIA.",
+    "status": "derived",
+    "latex": "n^{T}Km",
+    "scope": "Isolated terminal Calabi–Yau fourfold quotients",
+    "source": "§3.3.1, p. 41",
+    "id": "r-2612-39228-3",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-3"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=42",
+    "verification": "arXiv v1",
+    "motivation": "What determines how many strings appear when two particles cross?",
+    "setting": "Isolated terminal Calabi–Yau fourfold quotients",
+    "methods": "String creation",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "String creation"
+    ],
+    "applications": "How does the Hanany–Witten effect arise at a terminal fourfold singularity?",
+    "outlook": ""
+  },
+  {
+    "statement": "The localized Ramond–Ramond sector consists of flux sectors in IIA and chiral bosons in IIB. The authors propose a lattice vertex operator algebra for the IIB modes.",
+    "status": "spectrum and proposed algebra",
+    "latex": "",
+    "scope": "Isolated terminal Calabi–Yau fourfold quotients",
+    "source": "§§3.3 and 4.3, pp. 36–49 and 67–72",
+    "id": "r-2612-39228-4",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-4"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=68",
+    "verification": "arXiv v1",
+    "motivation": "Which perturbative fields remain localized at a terminal singularity?",
+    "setting": "Isolated terminal Calabi–Yau fourfold quotients",
+    "methods": "Chiral bosons",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "Chiral bosons"
+    ],
+    "applications": "What replaces blow-up modes at a terminal orbifold?",
+    "outlook": ""
+  },
+  {
+    "statement": "In the proposed IIB lattice description the exponent of the leading vertex operator product is the same bilinear pairing that counts IIA strings.",
+    "status": "within proposed lattice description",
+    "latex": "V_n(z)V_m(w)\\sim(z-w)^{n^TKm}V_{n+m}(w)",
+    "scope": "Isolated terminal Calabi–Yau fourfold quotients",
+    "source": "§§4.3–4.4, pp. 71–75",
+    "id": "r-2612-39228-5",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-5"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=72",
+    "verification": "arXiv v1",
+    "motivation": "How can a string creation calculation predict an OPE exponent?",
+    "setting": "Isolated terminal Calabi–Yau fourfold quotients",
+    "methods": "Operator products",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "Operator products"
+    ],
+    "applications": "What is the physical meaning of the McKay Euler form?",
+    "outlook": ""
+  },
+  {
+    "statement": "For an isolated terminal cyclic quotient of order N, an IIB polarization exists precisely when N is a perfect square.",
+    "status": "derived",
+    "latex": "|L|^2=N^3",
+    "scope": "Isolated terminal Calabi–Yau fourfold quotients with cyclic group",
+    "source": "§4.2, pp. 63–66",
+    "id": "r-2612-39228-6",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-6"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=64",
+    "verification": "arXiv v1",
+    "motivation": "When does a terminal cyclic quotient admit a type IIB polarization?",
+    "setting": "Isolated terminal Calabi–Yau fourfold quotients with cyclic group",
+    "methods": "Polarizations",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "Polarizations"
+    ],
+    "applications": "Does the order of the defect group obstruct a topological boundary condition?",
+    "outlook": ""
+  },
+  {
+    "statement": "Use the irreducible representations of Γ as a basis and form the alternating sum of tensor products with exterior powers of the defining representation. The resulting integer matrix presents the K-group of the link.",
+    "status": "derived",
+    "latex": "\\lambda_{-1}(V^*)=\\sum_j(-1)^j[\\wedge^jV^*]",
+    "scope": "Isolated Calabi–Yau fourfold orbifolds",
+    "source": "§2.1, pp. 10–19",
+    "id": "r-2612-39228-7",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-7"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=11",
+    "verification": "arXiv v1",
+    "motivation": "How does one compute the charge group from the orbifold action?",
+    "setting": "Isolated Calabi–Yau fourfold orbifolds",
+    "methods": "McKay quivers",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "McKay quivers"
+    ],
+    "applications": "How do McKay quivers encode torsion charges?",
+    "outlook": ""
+  },
+  {
+    "statement": "The finite group records possible charges. A choice of topological boundary condition specifies which combinations can be treated together as genuine operators.",
+    "status": "derived",
+    "latex": "",
+    "scope": "Isolated Calabi–Yau fourfold orbifolds",
+    "source": "§§3.2 and 4.2, pp. 34–35 and 63–66",
+    "id": "r-2612-39228-8",
+    "publication": "2612.39228",
+    "questions": [
+      "q-2612-39228-8"
+    ],
+    "source_url": "https://arxiv.org/pdf/2612.39228v1#page=35",
+    "verification": "arXiv v1",
+    "motivation": "Why does the symmetry theory matter for the two-dimensional theory?",
+    "setting": "Isolated Calabi–Yau fourfold orbifolds",
+    "methods": "Boundary data",
+    "terminology": [
+      "McKay correspondence",
+      "D-brane charges",
+      "Boundary data"
+    ],
+    "applications": "What data select an absolute theory?",
+    "outlook": ""
   }
 ]

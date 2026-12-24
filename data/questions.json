@@ -3382,5 +3382,193 @@
     "reason": "For D3-branes probing the order-three orbifold, a cubic type IIB coupling in the five-dimensional symmetry theory reproduces the known non-Abelian group Δ₂₇ as a central extension.",
     "source": "App. F, pp. 70–73, (F.5)–(F.12), refs. 92–94",
     "url": "https://www.max-hubner.com/research/symtft/#q-2603-12323-8"
+  },
+  {
+    "id": "q-2612-39228-1",
+    "question": "When does cohomology miss the order of a D-brane charge?",
+    "answer": "On ℝP⁷, the link of ℂ⁴/ℤ₂, the torsion in degrees two, four and six is ℤ₂ in each degree. The reduced complex K-group is cyclic of order eight.",
+    "level": "broad",
+    "primary": "2612.39228",
+    "secondary": [],
+    "alternatives": [
+      "Why is the charge group ℤ₈ instead of three copies of ℤ₂?"
+    ],
+    "results": [
+      "r-2612-39228-1"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "On ℝP⁷, the link of ℂ⁴/ℤ₂, the torsion in degrees two, four and six is ℤ₂ in each degree. The reduced complex K-group is cyclic of order eight.",
+    "source": "Appendix A, pp. 82–87",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-1"
+  },
+  {
+    "id": "q-2612-39228-2",
+    "question": "How does the same orbifold give different symmetry theories in IIA and IIB?",
+    "answer": "Reducing the Ramond–Ramond sector on the link gives an abelian BF theory in IIA and an abelian spin Chern–Simons theory in IIB.",
+    "level": "broad",
+    "primary": "2612.39228",
+    "secondary": [
+      "2512.17906"
+    ],
+    "alternatives": [
+      "How is the SymTFT of a two-dimensional string compactification computed?"
+    ],
+    "results": [
+      "r-2612-39228-2"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "Reducing the Ramond–Ramond sector on the link gives an abelian BF theory in IIA and an abelian spin Chern–Simons theory in IIB.",
+    "source": "§§2.3, 3.1 and 4.1, pp. 24–26, 29–33 and 58–62",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-2"
+  },
+  {
+    "id": "q-2612-39228-3",
+    "question": "What determines how many strings appear when two particles cross?",
+    "answer": "The McKay Euler pairing of the two fractional brane charges gives the signed number of fundamental strings created in type IIA.",
+    "level": "broad",
+    "primary": "2612.39228",
+    "secondary": [],
+    "alternatives": [
+      "How does the Hanany–Witten effect arise at a terminal fourfold singularity?"
+    ],
+    "results": [
+      "r-2612-39228-3"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "The McKay Euler pairing of the two fractional brane charges gives the signed number of fundamental strings created in type IIA.",
+    "source": "§3.3.1, p. 41",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-3"
+  },
+  {
+    "id": "q-2612-39228-4",
+    "question": "Which perturbative fields remain localized at a terminal singularity?",
+    "answer": "The localized Ramond–Ramond sector consists of flux sectors in IIA and chiral bosons in IIB. The authors propose a lattice vertex operator algebra for the IIB modes.",
+    "level": "technical",
+    "primary": "2612.39228",
+    "secondary": [],
+    "alternatives": [
+      "What replaces blow-up modes at a terminal orbifold?"
+    ],
+    "results": [
+      "r-2612-39228-4"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "The localized Ramond–Ramond sector consists of flux sectors in IIA and chiral bosons in IIB. The authors propose a lattice vertex operator algebra for the IIB modes.",
+    "source": "§§3.3 and 4.3, pp. 36–49 and 67–72",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-4"
+  },
+  {
+    "id": "q-2612-39228-5",
+    "question": "How can a string creation calculation predict an OPE exponent?",
+    "answer": "In the proposed IIB lattice description the exponent of the leading vertex operator product is the same bilinear pairing that counts IIA strings.",
+    "level": "technical",
+    "primary": "2612.39228",
+    "secondary": [],
+    "alternatives": [
+      "What is the physical meaning of the McKay Euler form?"
+    ],
+    "results": [
+      "r-2612-39228-5"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "In the proposed IIB lattice description the exponent of the leading vertex operator product is the same bilinear pairing that counts IIA strings.",
+    "source": "§§4.3–4.4, pp. 71–75",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-5"
+  },
+  {
+    "id": "q-2612-39228-6",
+    "question": "When does a terminal cyclic quotient admit a type IIB polarization?",
+    "answer": "For an isolated terminal cyclic quotient of order N, an IIB polarization exists precisely when N is a perfect square.",
+    "level": "technical",
+    "primary": "2612.39228",
+    "secondary": [],
+    "alternatives": [
+      "Does the order of the defect group obstruct a topological boundary condition?"
+    ],
+    "results": [
+      "r-2612-39228-6"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "For an isolated terminal cyclic quotient of order N, an IIB polarization exists precisely when N is a perfect square.",
+    "source": "§4.2, pp. 63–66",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-6"
+  },
+  {
+    "id": "q-2612-39228-7",
+    "question": "How does one compute the charge group from the orbifold action?",
+    "answer": "Use the irreducible representations of Γ as a basis and form the alternating sum of tensor products with exterior powers of the defining representation. The resulting integer matrix presents the K-group of the link.",
+    "level": "technical",
+    "primary": "2612.39228",
+    "secondary": [],
+    "alternatives": [
+      "How do McKay quivers encode torsion charges?"
+    ],
+    "results": [
+      "r-2612-39228-7"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "Use the irreducible representations of Γ as a basis and form the alternating sum of tensor products with exterior powers of the defining representation. The resulting integer matrix presents the K-group of the link.",
+    "source": "§2.1, pp. 10–19",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-7"
+  },
+  {
+    "id": "q-2612-39228-8",
+    "question": "Why does the symmetry theory matter for the two-dimensional theory?",
+    "answer": "The finite group records possible charges. A choice of topological boundary condition specifies which combinations can be treated together as genuine operators.",
+    "level": "technical",
+    "primary": "2612.39228",
+    "secondary": [
+      "2611.25012"
+    ],
+    "alternatives": [
+      "What data select an absolute theory?"
+    ],
+    "results": [
+      "r-2612-39228-8"
+    ],
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "reason": "The finite group records possible charges. A choice of topological boundary condition specifies which combinations can be treated together as genuine operators.",
+    "source": "§§3.2 and 4.2, pp. 34–35 and 63–66",
+    "url": "https://www.max-hubner.com/research/orbifolds/#q-2612-39228-8"
   }
 ]

@@ -1,5 +1,62 @@
 [
   {
+    "id": "2612.39228",
+    "title": "Type II on ℂ⁴/Γ: K-theory, Symmetries, and Strings",
+    "arxiv_title": "Type II on $\\mathbb{C}^4/\\Gamma$: K-theory, Symmetries, and Strings",
+    "journal_title_of_article": null,
+    "authors": [
+      "Mirjam Cvetič",
+      "Max Hübner",
+      "Jiahua Tian",
+      "Yi-Nan Wang",
+      "Hao N. Zhang"
+    ],
+    "submitted": "2026-12-23",
+    "version": "v1",
+    "version_dates": {
+      "v1": "2026-12-23"
+    },
+    "pages": 110,
+    "abstract": "We consider the 2D quantum field theories engineered by type II strings on the Calabi-Yau fourfold orbifolds $X=\\mathbb{C}^4/\\Gamma$ and derive their 3D symmetry theories from the equivariant differential K-theory of the asymptotic boundary $\\partial X=S^7/\\Gamma$. The K-theory of Calabi-Yau fourfolds can differ from their cohomology by non-trivial extension structures reflecting brane annihilation effects, resulting in a necessarily K-theoretic characterization of D-brane constructed defects. For isolated orbifolds we derive abelian BF theories in IIA and abelian spin Chern-Simons theories in IIB, including their quadratic refinements, using McKay quivers and $\\eta$-invariants. We incorporate R-symmetries and construct symmetry surfaces associated to half-BPS line operators in IIA. At terminal singularities the localized perturbative spectrum comprises RR flux sectors in IIA and chiral bosons in IIB, for which we propose a lattice vertex operator algebra description. The McKay Euler pairing determines both fundamental string creation in IIA and vertex operator OPE exponents in IIB. We classify polarizations for terminal cyclic quotients, finding that IIB polarizations exist precisely for groups of perfect-square order. For crepant resolutions we study the BPS spectrum of wrapped D-branes and discuss the M-theory origin of the K-theoretic extensions.",
+    "journal": null,
+    "published_date_parts": null,
+    "doi": null,
+    "inspire_id": "",
+    "arxiv": "https://arxiv.org/abs/2612.39228",
+    "pdf": "https://arxiv.org/pdf/2612.39228",
+    "inspire": "https://inspirehep.net/literature?q=arxiv%3A2612.39228",
+    "doi_url": null,
+    "bibtex": "@article{Cvetic:2026TypeII,\n  author = {Cveti{\\v c}, Mirjam and H{\\\"u}bner, Max and Tian, Jiahua and Wang, Yi-Nan and Zhang, Hao N.},\n  title = {{Type II on $\\mathbb{C}^4/\\Gamma$: K-theory, Symmetries, and Strings}},\n  eprint = {2612.39228},\n  archivePrefix = {arXiv},\n  primaryClass = {hep-th},\n  month = {12},\n  year = {2026}\n}",
+    "future_url": "https://www.max-hubner.com/papers/2612.39228/",
+    "topics": [
+      "orbifolds",
+      "symtft",
+      "geometry",
+      "branes"
+    ],
+    "primary_topic": "orbifolds",
+    "results": [
+      "r-2612-39228-1",
+      "r-2612-39228-2",
+      "r-2612-39228-3",
+      "r-2612-39228-4",
+      "r-2612-39228-5",
+      "r-2612-39228-6",
+      "r-2612-39228-7",
+      "r-2612-39228-8"
+    ],
+    "questions": [
+      "q-2612-39228-1",
+      "q-2612-39228-2",
+      "q-2612-39228-3",
+      "q-2612-39228-4",
+      "q-2612-39228-5",
+      "q-2612-39228-6",
+      "q-2612-39228-7",
+      "q-2612-39228-8"
+    ]
+  },
+  {
     "id": "2611.25012",
     "title": "Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms",
     "arxiv_title": "Coupling of TQFTs to QFTs and SymTFT interfaces from bordisms",

@@ -882,5 +882,31 @@
     },
     "basis": "explicit",
     "significance": "medium"
+  },
+  {
+    "id": "link-2512.17906-2612.39228",
+    "first": "2512.17906",
+    "second": "2612.39228",
+    "category": "methodological",
+    "explanation": "The two papers use η-invariants to extract anomaly data. The fourfold example applies them to quadratic refinements in IIB.",
+    "sources": {
+      "2512.17906": "Introduction",
+      "2612.39228": "§4.1"
+    },
+    "basis": "inferred",
+    "significance": "Shared methods"
+  },
+  {
+    "id": "link-2611.25012-2612.39228",
+    "first": "2611.25012",
+    "second": "2612.39228",
+    "category": "methodological",
+    "explanation": "Both papers study which operators reach a boundary. One treats a bordism interface and the other studies polarizations of the IIB defect group.",
+    "sources": {
+      "2611.25012": "§3",
+      "2612.39228": "§4.2"
+    },
+    "basis": "inferred",
+    "significance": "Shared methods"
   }
 ]
